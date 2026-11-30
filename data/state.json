@@ -1,10 +1,10 @@
 {
-  "runs": 70,
+  "runs": 71,
   "spend": {
     "2026-10": 4.3578,
     "2026-11": 18.6748
   },
-  "discovery_cursor": 7,
+  "discovery_cursor": 17,
   "review": [
     {
       "company": "xAI",
@@ -168,6 +168,13 @@
       "source": "Ashby (sandboxaq)"
     },
     {
+      "company": "NVIDIA",
+      "title": "Research Scientist, AI and Systems Security - PhD New College Grad 2026",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-MA-Westford/Research-Scientist--AI-and-Systems-Security---PhD-New-College-Grad-2026_JR2025894",
+      "location": "2 Locations",
+      "source": "Workday (NVIDIA)"
+    },
+    {
       "company": "Google",
       "title": "Research Scientist, Climate and Energy",
       "url": "https://www.google.com/about/careers/applications/jobs/results/98942829060858566-research-scientist-climate-and-energy",
@@ -186,13 +193,6 @@
       "title": "Research Scientist - Neutral Atoms - Quantum AI",
       "url": "https://www.google.com/about/careers/applications/jobs/results/79694460677432006",
       "location": "Boulder, CO",
-      "source": "speedyapply 2027 AI new-grad list"
-    },
-    {
-      "company": "NVIDIA",
-      "title": "Research Scientist - AI and Systems Security - PhD New College Grad 2026",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-MA-Westford/Research-Scientist--AI-and-Systems-Security---PhD-New-College-Grad-2026_JR2025894",
-      "location": "Westford, MA +1",
       "source": "speedyapply 2027 AI new-grad list"
     },
     {
@@ -385,20 +385,6 @@
       "source": "Simplify new-grad list"
     },
     {
-      "company": "Ayo Semiconductor",
-      "title": "Machine Learning Researcher",
-      "url": "https://jobs.ashbyhq.com/ayosemi/25ce1f36-356a-4a0e-95e0-24c3babb34ff/application?embed=true",
-      "location": "Boston, MA",
-      "source": "Simplify new-grad list"
-    },
-    {
-      "company": "Ayo Semiconductor",
-      "title": "Machine Learning Engineer",
-      "url": "https://jobs.ashbyhq.com/ayosemi/cc1d3968-2b15-4442-828c-7950077c3a8a/application?embed=true",
-      "location": "Boston, MA",
-      "source": "Simplify new-grad list"
-    },
-    {
       "company": "Scout AI",
       "title": "AI Engineer New Grad - AI/ML and Agent Harnessing",
       "url": "https://jobs.ashbyhq.com/scout-ai/ad3dd69f-f568-4a7c-abbf-280424bc63ed/application?embed=true",
@@ -418,7 +404,14 @@
       "url": "https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/Associate-Data-Scientist---Delivery-Data-Science_Req198509",
       "location": "Atlanta, GA",
       "source": "Simplify new-grad list"
+    },
+    {
+      "company": "Fifth Third Bank",
+      "title": "Data Scientist New Grad - Decision Sciences Group",
+      "url": "https://fifththird.wd5.myworkdayjobs.com/en-US/53careers/job/Cincinnati-OH/Data-Scientist--Decision-Sciences-Group--Graduate-Program-_R75599",
+      "location": "Cincinnati, OH",
+      "source": "Simplify new-grad list"
     }
   ],
-  "last_run": "2026-11-30 08:36 UTC"
+  "last_run": "2026-11-30 18:42 UTC"
 }
