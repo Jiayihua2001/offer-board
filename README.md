@@ -24,6 +24,22 @@ A GitHub Action rebuilds this board twice a day. Each run:
 
 If the commit step fails with a 403 error, open **Settings → Actions → General → Workflow permissions** and choose **Read and write permissions**.
 
+## Signing in without an API key (workload identity federation)
+
+The workflow can sign in to the Claude API with GitHub's own identity token, so no key is stored anywhere.
+
+1. In the Claude Console, open **Settings → Workload identity → Connect workload → GitHub Actions**. Enter:
+   - repository: `YOUR-USERNAME/offer-board`
+   - branch: `main` (the subject becomes `repo:YOUR-USERNAME/offer-board:ref:refs/heads/main`)
+   - audience: `https://api.anthropic.com`
+   - workspace: your `offer-board` workspace
+2. Copy the rule ID (`fdrl_...`) and service account ID (`svac_...`) the wizard shows, and your organization ID from **Settings → Organization**.
+3. In the repo, open **Settings → Secrets and variables → Actions → Variables** and add `ANTHROPIC_FEDERATION_RULE_ID`, `ANTHROPIC_ORGANIZATION_ID` and `ANTHROPIC_SERVICE_ACCOUNT_ID`.
+4. Run the workflow. The log should say `Claude auth: workload identity federation (GitHub OIDC)`.
+5. Delete the `ANTHROPIC_API_KEY` secret, then delete the key in the Console.
+
+When the three variables are set, the workflow uses federation and ignores any API key. If a run reports `Authentication failed`, the Console's **Workload identity → History** tab shows which check failed.
+
 ## Running it with Claude Code instead of an API key
 
 The repo also works with Claude Code cloud sessions and routines.

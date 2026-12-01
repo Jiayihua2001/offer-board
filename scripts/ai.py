@@ -18,7 +18,8 @@ class AI:
 
         self.cfg, self.state, self.log = cfg, state, log
         self.ai_cfg = cfg["ai"]
-        self.client = anthropic.Anthropic(max_retries=3, timeout=180)
+        self.client, how = make_client(anthropic)
+        log.info(f"Claude auth: {how}")
         self.month = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m")
         self.state.setdefault("spend", {}).setdefault(self.month, 0.0)
         self.run_cost = 0.0
@@ -153,5 +154,48 @@ Field rules: open is false if the text says the posting is closed or no longer a
         return r if isinstance(r, dict) else None
 
 
+def _federation_configured() -> bool:
+    return bool(os.environ.get("ANTHROPIC_FEDERATION_RULE_ID") and os.environ.get("ANTHROPIC_ORGANIZATION_ID"))
+
+
+def github_oidc_token() -> str:
+    """Ask GitHub Actions for a fresh identity token for this workflow run.
+
+    GitHub's tokens last about five minutes and can be exchanged only once, so a
+    new one is requested every time the SDK needs to refresh its access token.
+    """
+    import requests
+
+    url, bearer = os.environ["ACTIONS_ID_TOKEN_REQUEST_URL"], os.environ["ACTIONS_ID_TOKEN_REQUEST_TOKEN"]
+    r = requests.get(url, params={"audience": "https://api.anthropic.com"},
+                     headers={"Authorization": f"Bearer {bearer}"}, timeout=30)
+    r.raise_for_status()
+    return r.json()["value"]
+
+
+def make_client(anthropic):
+    """Return (client, description). Workload identity federation is used when it
+    is configured; otherwise the SDK falls back to ANTHROPIC_API_KEY."""
+    opts = {"max_retries": 3, "timeout": 180}
+    if _federation_configured():
+        os.environ.pop("ANTHROPIC_API_KEY", None)  # a leftover key would silently win
+        if os.environ.get("ACTIONS_ID_TOKEN_REQUEST_URL"):
+            creds = anthropic.WorkloadIdentityCredentials(
+                identity_token_provider=github_oidc_token,
+                federation_rule_id=os.environ["ANTHROPIC_FEDERATION_RULE_ID"],
+                organization_id=os.environ["ANTHROPIC_ORGANIZATION_ID"],
+                service_account_id=os.environ.get("ANTHROPIC_SERVICE_ACCOUNT_ID") or None,
+                workspace_id=os.environ.get("ANTHROPIC_WORKSPACE_ID") or None,
+            )
+            return anthropic.Anthropic(credentials=creds, **opts), "workload identity federation (GitHub OIDC)"
+        # Outside GitHub Actions the SDK reads ANTHROPIC_IDENTITY_TOKEN_FILE itself.
+        return anthropic.Anthropic(**opts), "workload identity federation (identity token file)"
+    if not os.environ.get("ANTHROPIC_API_KEY"):
+        os.environ.pop("ANTHROPIC_API_KEY", None)
+    return anthropic.Anthropic(**opts), "API key"
+
+
 def ai_available(cfg: dict) -> bool:
-    return bool(cfg.get("ai", {}).get("enabled")) and bool(os.environ.get("ANTHROPIC_API_KEY"))
+    if not cfg.get("ai", {}).get("enabled"):
+        return False
+    return bool(os.environ.get("ANTHROPIC_API_KEY")) or _federation_configured()

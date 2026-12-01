@@ -1,6 +1,6 @@
 """Run one board update.
 
-    python -m scripts.update              # full run (needs ANTHROPIC_API_KEY for the AI steps)
+    python -m scripts.update              # full run (needs Claude API access: federation or ANTHROPIC_API_KEY)
     python -m scripts.update --no-ai      # free sources + link checks only
     python -m scripts.update --no-collect # only re-check links and re-render
 
