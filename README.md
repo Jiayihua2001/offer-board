@@ -97,7 +97,7 @@ ANTHROPIC_API_KEY=... python -m scripts.update
 
 <!-- BOARD:START -->
 
-**81 open roles** · 1 new this week · 21 above your $300K line · 60 near it · last run 2026-12-01 01:58 UTC · AI spend this month $0.00 of $100
+**79 open roles** · 1 new this week · 20 above your $300K line · 59 near it · last run 2026-12-01 16:13 UTC · AI spend this month $0.00 of $100
 
 Roles the board added in the last 7 days come first; the rest follow by pay tier.
 
@@ -119,7 +119,6 @@ Roles the board added in the last 7 days come first; the rest follow by pay tier
 | Character.AI | [Research Engineer, Post-Training (All Industry Levels)](https://jobs.ashbyhq.com/character/449bf7c1-41d7-47a4-89a7-0ee0b31f5918) | Redwood City, CA or New York, NY | $280K–$450K (+22%) | ●●●● | **ask first** | 2024-01-24 |
 | Periodic Labs | [Research Scientist, Data](https://jobs.ashbyhq.com/periodic-labs/d039ec58-a97d-47e1-b1e5-db003d772f77) | Menlo Park, CA | $280K–$420K (+17%) | ●●●● | says it sponsors | 2026-07-25 |
 | ByteDance | [Research Scientist in Large Language Model (LLM) - Seed - Graduates - 2027 Start (PhD)](https://www.indeed.com/q-llm-researcher-jobs.html) not confirmed open lately | San Jose, CA | $250K–$450K (+17%) | ●●●● | sponsors |  |
-| xAI (SpaceXSI) | [Post-Training and RL](https://job-boards.greenhouse.io/xai/jobs/5114737007) | Palo Alto, CA | $260K–$420K (+13%) | ●●●● | **ask first** |  |
 | Thinking Machines Lab | [Research, Finetuning Science](https://jobs.ashbyhq.com/thinkingmachines/0a71cb88-068b-4ac6-9912-e498c49b1343) | San Francisco, CA | $370K–$520K (+48%) | ●●● | says it sponsors | 2026-09-16 |
 | Thinking Machines Lab | [Research, Pre-Training Data](https://jobs.ashbyhq.com/thinkingmachines/27ec4240-9f70-4ebe-abc0-a7336358a9a4) | San Francisco, CA | $370K–$520K (+48%) | ●●● | says it sponsors | 2026-08-04 |
 | Anthropic | [Research Scientist, Life Sciences (Computational Chemistry)](https://job-boards.greenhouse.io/anthropic/jobs/5461863008) | San Francisco, CA | $340K–$460K (+33%) | ●●● | says it sponsors | 2026-10-25 |
@@ -167,7 +166,6 @@ Roles the board added in the last 7 days come first; the rest follow by pay tier
 | TikTok | [Machine Learning Engineer Graduate (E-Commerce Recommendation Foundation)- 2027 Start (PhD)](https://lifeattiktok.com/search/7672879948538284341) | San Jose, CA; Seattle, WA | $250K–$400K (+8%) | ●●● | sponsors | 2026-08-13 |
 | Chai Discovery | [Forward-Deployed Scientist](https://jobs.ashbyhq.com/chaidiscovery/e60e0d79-622d-4251-b056-d380484d9dab) | San Francisco, CA (office) | $250K–$400K (+8%) | ●●● | **ask first** | 2026-03-05 |
 | ByteDance (Seed) | [Research Scientist Graduate (Seed Model-Alignment&Preparedness) - 2027 Start (PhD)](https://seed.bytedance.com/en/career) | San Jose, CA | $250K–$400K (+8%) | ●●● | sponsors |  |
-| xAI (SpaceXSI) | [Mid-training](https://job-boards.greenhouse.io/xai/jobs/4965893007) | Palo Alto, CA | $250K–$380K (+5%) | ●●● | **ask first** |  |
 | TikTok | [Research Engineer Graduate (Monetization Technology - Business Integrity) - 2027 Start (PhD)](https://lifeattiktok.com/search/7667767820142643461) | San Jose, CA | $260K–$360K (+3%) | ●●● | sponsors | 2026-08-03 |
 | ByteDance | [Machine Learning Engineer Graduate (E-Commerce Risk Control) - 2027 Start (PhD)](https://jobs.bytedance.com/en/position/7675473897004861749/detail) | San Jose, CA | $210K–$400K (+2%) | ●●● | sponsors | 2026-08-25 |
 | NVIDIA | [Research Scientist, ML Systems - PhD New College Grad 2026](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--ML-Systems---New-College-Grad-2026_JR2010161) | Santa Clara, CA (also Westford, MA; Austin, TX; Seattle, WA) | $260K–$350K (+2%) | ●●● | sponsors | 2026-01-09 |
@@ -255,16 +253,21 @@ These passed the keyword filters but weren't screened (AI off or the monthly bud
 | X Development | [AI/ML Engineer & Applied Researcher - Early Stage Projects](https://x.company/careers/8959513002?gh_jid=8959513002) | Mountain View, CA | Simplify new-grad list |
 | Scout AI | [AI Engineer New Grad - AI/ML and Agent Harnessing](https://jobs.ashbyhq.com/scout-ai/ad3dd69f-f568-4a7c-abbf-280424bc63ed/application?embed=true) | Sunnyvale, CA | Simplify new-grad list |
 | Viridien | [Machine Learning Researcher - Seismic Foundation Models](https://cgg.wd103.myworkdayjobs.com/viridiencareers/job/Houston-United-States-of-America/Machine-Learning-Researcher---Seismic-Foundation-Models_JR101586) | Houston, TX | Simplify new-grad list |
-| Fifth Third Bank | [Data Scientist New Grad - Decision Sciences Group](https://fifththird.wd5.myworkdayjobs.com/en-US/53careers/job/Cincinnati-OH/Data-Scientist--Decision-Sciences-Group--Graduate-Program-_R75599) | Cincinnati, OH | Simplify new-grad list |
+| NVIDIA | [Deep Learning Software Engineer New Grad - Inference and Model Optimization](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928) | Remote in USA; United States | Simplify new-grad list |
+| TikTok | [Data Scientist Graduate - Product](https://lifeattiktok.com/search/7714180602812221701) | San Jose, CA | Simplify new-grad list |
 
 ### Closed recently
 
+- xAI (SpaceXSI), Mid-training (2026-12-01)
+- xAI (SpaceXSI), Post-Training and RL (2026-12-01)
 - Google Research, Research Scientist, Science AI (2026-11-23)
 - Meta, Research Scientist, Systems for ML (PhD) (2026-11-21)
 - Google, Research Scientist, Science AI, Google Research (2026-11-21)
 
-<details><summary>Screened out (250)</summary>
+<details><summary>Screened out (252)</summary>
 
+- [xAI (SpaceXSI), Mid-training](https://job-boards.greenhouse.io/xai/jobs/4965893007): Closed: the posting stopped showing as open (checked 2026-12-01).
+- [xAI (SpaceXSI), Post-Training and RL](https://job-boards.greenhouse.io/xai/jobs/5114737007): Closed: the posting stopped showing as open (checked 2026-12-01).
 - [Philips, Full Time- Graduate Development Program-AI & Analytics Associate-Nashville - TN or Cambridge - MA-2027](https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Nashville-Tennessee-United-States/Full-Time--Graduate-Development-Program-AI---Analytics-Associate-Nashville--TN-or-Cambridge--MA-2026_587083): Estimated $115K–$150K, below your line.
 - [GlobalFoundries, Corporate Application Engineer - Physical AI - 2027 New College Graduate](https://globalfoundries.wd1.myworkdayjobs.com/en-US/external/job/Richardson/Corporate-Application-Engineer--Physical-AI--2027-New-College-Graduate-_JR-2605627): Estimated $110K–$150K, below your line.
 - [Adobe, 2027 University Graduate - Research Scientist](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist_R173584): Estimated $215K–$270K, below your line.
@@ -463,8 +466,6 @@ These passed the keyword filters but weren't screened (AI off or the monthly bud
 - [CuspAI, Research Engineer (Materials Foundation Models)](https://jobs.ashbyhq.com/cuspai/db0dfa5a-1556-4c60-bc94-ab41a087ab69): Cambridge, UK, outside the US. CuspAI's US (West Coast / USA) openings are only Scientific Developer Relations, Ecosystem, Labs Ecosystem and Partnerships manager roles.
 - [D. E. Shaw Research, LLM Researcher and Engineer](https://apply.deshawresearch.com/careers/Register?pipelineId=921&source=DESRES+Website): $450K-$1M base, but asks for deep expertise in large-scale ML systems and LLM architecture/pre-training; the candidate's LLM routing and evaluation work is post-training-adjacent rather than large-scale training, so this reads as an experienced-hire req.
 - [Iambic Therapeutics, Research Scientist II/Senior, Discovery Machine Learning](https://jobs.ashbyhq.com/iambic-therapeutics/9ddc2691-8f3d-491e-ab10-3a96fe32600a): Posted base $146.4K-$183K (RS II) / $162.8K-$203.5K (Senior) and wants 3+ yrs of drug-discovery experience; below the line.
-- [Iambic Therapeutics, Machine Learning Scientist - Large Multimodal Models (Post-Training)](https://jobs.ashbyhq.com/iambic-therapeutics/50be2fab-54c1-4310-8cec-3fe6123b8a8f): Welcomes 'recent PhD graduates' (RLHF/GRPO post-training for the Enchant model; remote or Boston) but prints no pay; Iambic's sibling ML Scientist reqs print $146K-$204K base, so est. $170K-$260K total, below the line.
-- [Chai Discovery, Research Engineer](https://jobs.ashbyhq.com/chaidiscovery/64fcb54e-d008-4551-858a-5c0f3b48f270): Asks for 'deep industry experience working with top AI/ML teams' and ownership of the distributed-training stack (parallelism, quantization, kernels); infra-leaning, experienced-hire profile.
 
 </details>
 

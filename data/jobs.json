@@ -554,39 +554,6 @@
     "stale": false
   },
   {
-    "company": "xAI (SpaceXSI)",
-    "role": "Post-Training and RL",
-    "est": [
-      260,
-      420
-    ],
-    "id": "xai-spacexsi-post-training-and-rl-d1088d",
-    "track": "llm",
-    "location": "Palo Alto, CA",
-    "base": "$180,000 - $600,000 base plus equity",
-    "fit": 4,
-    "why": "Reward modeling, RLHF/DPO and RL for reasoning; the req says prior post-training experience is a plus but not required, and the candidate's LLM router, cross-attention quality estimators and calibration work are directly relevant.",
-    "caveat": "Posting is branded SpaceXSI (xAI inside SpaceX); SpaceX roles usually require US-person status under ITAR and this req is silent on sponsorship, so confirm visa policy before applying; the base band is extremely wide and a new PhD would land near its bottom.",
-    "posted": "",
-    "source": "Claude Code sweep 2026-10-26",
-    "url": "https://job-boards.greenhouse.io/xai/jobs/5114737007",
-    "visa": [
-      "ask",
-      "The posting doesn’t say; ask the recruiter."
-    ],
-    "ats": {
-      "type": "greenhouse",
-      "token": "xai",
-      "id": "5114737007"
-    },
-    "added": "2026-10-26",
-    "first_seen": "2026-10-26",
-    "last_checked": "2026-12-01",
-    "last_open": "2026-11-30",
-    "check_failures": 1,
-    "stale": false
-  },
-  {
     "company": "Chai Discovery",
     "role": "Research Scientist",
     "est": [
@@ -1205,39 +1172,6 @@
     "last_checked": "2026-12-01",
     "last_open": "2026-12-01",
     "check_failures": 0,
-    "stale": false
-  },
-  {
-    "company": "xAI (SpaceXSI)",
-    "role": "Mid-training",
-    "est": [
-      250,
-      380
-    ],
-    "id": "xai-spacexsi-mid-training-5fb531",
-    "track": "llm",
-    "location": "Palo Alto, CA",
-    "base": "$180,000 - $440,000 base plus equity",
-    "fit": 3,
-    "why": "Synthetic-data scaling, distillation, data-mixture optimization and checkpoint evaluation; overlaps with the candidate's LLM data-quality and evaluation work and Spark/Ray-style large-scale processing.",
-    "caveat": "Posting is branded SpaceXSI (xAI inside SpaceX); SpaceX roles usually require US-person status under ITAR and this req is silent on sponsorship, so confirm visa policy before applying; the base band is extremely wide and a new PhD would land near its bottom.",
-    "posted": "",
-    "source": "Claude Code sweep 2026-10-26",
-    "url": "https://job-boards.greenhouse.io/xai/jobs/4965893007",
-    "visa": [
-      "ask",
-      "The posting doesn’t say; ask the recruiter."
-    ],
-    "ats": {
-      "type": "greenhouse",
-      "token": "xai",
-      "id": "4965893007"
-    },
-    "added": "2026-10-26",
-    "first_seen": "2026-10-26",
-    "last_checked": "2026-12-01",
-    "last_open": "2026-11-30",
-    "check_failures": 1,
     "stale": false
   },
   {
@@ -1879,7 +1813,7 @@
     "added": "2026-10-27",
     "first_seen": "2026-10-27",
     "last_checked": "2026-12-01",
-    "last_open": "2026-11-30",
+    "last_open": "2026-12-01",
     "check_failures": 0,
     "stale": false
   },
