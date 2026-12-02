@@ -97,7 +97,7 @@ ANTHROPIC_API_KEY=... python -m scripts.update
 
 <!-- BOARD:START -->
 
-**79 open roles** · 1 new this week · 20 above your $300K line · 59 near it · last run 2026-12-01 16:13 UTC · AI spend this month $0.00 of $100
+**79 open roles** · 1 new this week · 20 above your $300K line · 59 near it · last run 2026-12-02 10:49 UTC · AI spend this month $0.00 of $100
 
 Roles the board added in the last 7 days come first; the rest follow by pay tier.
 
@@ -205,6 +205,7 @@ These passed the keyword filters but weren't screened (AI off or the monthly bud
 | Schrödinger | [Computational Materials Scientist, Atomic Layer Processing and Chemical Reactivity](https://job-boards.greenhouse.io/schrdinger/jobs/8086074003) | New York; Portland | Greenhouse (schrdinger) |
 | Samsung Semiconductor | [Vice President, Architecture Research Lab ](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208431003) | San Jose, California, United States | Greenhouse (samsungsemiconductor) |
 | Lila Sciences | [Machine Learning Research Scientist, Open-Endedness](https://job-boards.greenhouse.io/lilasciences/jobs/4215959009) | San Francisco, CA USA | Greenhouse (lilasciences) |
+| Lila Sciences | [Machine Learning Scientist, Protein Design](https://job-boards.greenhouse.io/lilasciences/jobs/4505107009) | San Francisco, CA USA | Greenhouse (lilasciences) |
 | Lila Sciences | [Member of Technical Staff, AI Security](https://job-boards.greenhouse.io/lilasciences/jobs/4403714009) | Cambridge, MA USA | Greenhouse (lilasciences) |
 | Lila Sciences | [ML Research Engineer, Performance Optimization](https://job-boards.greenhouse.io/lilasciences/jobs/4455701009) | Cambridge, MA USA; San Francisco, CA USA | Greenhouse (lilasciences) |
 | Lila Sciences | [ML Research Scientist, Environments & Harnesses](https://job-boards.greenhouse.io/lilasciences/jobs/4462270009) | Cambridge, MA USA; London, UK; San Francisco, CA USA | Greenhouse (lilasciences) |
@@ -221,12 +222,15 @@ These passed the keyword filters but weren't screened (AI off or the monthly bud
 | SandboxAQ | [Machine Learning Scientist, Generative Molecular Design (Material Discovery)](https://jobs.ashbyhq.com/sandboxaq/8579117b-a05a-4b64-9595-58fb5e83c685) | United States | Ashby (sandboxaq) |
 | SandboxAQ | [Computational Chemist - Machine Learned Force Fields, Material Discovery](https://jobs.ashbyhq.com/sandboxaq/b33383d4-18c9-4eea-acab-6fdd713f5174) | United States | Ashby (sandboxaq) |
 | SandboxAQ | [Machine Learning Scientist - Molecular Force Fields](https://jobs.ashbyhq.com/sandboxaq/2ecf82f8-6bab-48d5-b34a-e1c745b7fc60) | United States | Ashby (sandboxaq) |
+| NVIDIA | [Research Scientist, AI and Systems Security - PhD New College Grad 2026](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-MA-Westford/Research-Scientist--AI-and-Systems-Security---PhD-New-College-Grad-2026_JR2025894) | 2 Locations | Workday (NVIDIA) |
 | Google | [Research Scientist, Climate and Energy](https://www.google.com/about/careers/applications/jobs/results/98942829060858566-research-scientist-climate-and-energy) | United States | Google careers search |
+| Google | [Research Scientist, Quantum Error Correction Experiments, Quantum AI](https://www.google.com/about/careers/applications/jobs/results/141343429106770630-research-scientist-quantum-error-correction-experiments-quantum-ai) | United States | Google careers search |
+| TikTok | [Data Scientist Graduate - TikTok Product - 2027 Start - PhD](https://lifeattiktok.com/search/7714180602812221701) | San Jose, CA | speedyapply 2027 AI new-grad list |
 | Rivian | [Early Career - AI Platform - Autonomy](https://us-careers-rivian.icims.com/jobs/37688/job) | Palo Alto, CA | speedyapply 2027 AI new-grad list |
 | Google | [Research Scientist - Neutral Atoms - Quantum AI](https://www.google.com/about/careers/applications/jobs/results/79694460677432006) | Boulder, CO | speedyapply 2027 AI new-grad list |
 | Google | [Research Scientist - Quantum Error Correction - Quantum AI](https://www.google.com/about/careers/applications/jobs/results/80321648309215942) | Goleta, CA +3 | speedyapply 2027 AI new-grad list |
-| NVIDIA | [Research Scientist - AI and Systems Security - PhD New College Grad 2026](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-MA-Westford/Research-Scientist--AI-and-Systems-Security---PhD-New-College-Grad-2026_JR2025894) | Westford, MA +1 | speedyapply 2027 AI new-grad list |
-| TikTok | [Data Scientist Graduate - TikTok Product - 2027 Start](https://lifeattiktok.com/search/7669654422861383941) | San Jose, CA | speedyapply 2027 AI new-grad list |
+| Persimmons | [Silicon Design Engineer - New Grad - AI-Driven](https://apply.workable.com/persimmons-ai/j/36B8626D97/) | San Jose, CA | speedyapply 2027 AI new-grad list |
+| Vertex | [High Throughput Biology Research Scientist](https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/San-Diego-CA/High-Throughput-Biology-Research-Scientist_REQ-30701) | San Diego, CA | speedyapply 2027 AI new-grad list |
 | Astera Institute | [Research Scientist - Viral and Molecular Tools](https://jobs.ashbyhq.com/astera/e9cd3171-fa3f-44ec-af69-7dedeeac02b5) | Alameda, CA | speedyapply 2027 AI new-grad list |
 | Guidehouse | [Neuroscience Data Scientist](https://guidehouse.wd1.myworkdayjobs.com/en-US/external/job/US---MD-Bethesda/Neuroscience-Data-Scientist_46996) | Bethesda, MD | speedyapply 2027 AI new-grad list |
 | Northeastern University | [ML Performance Engineer - Agentic Systems and Physical AI](https://northeastern.wd1.myworkdayjobs.com/en-US/careers/job/Boston-MA-Main-Campus/ML-Performance-Engineer--Agentic-Systems-and-Physical-AI_R143498) | Boston, MA | speedyapply 2027 AI new-grad list |
@@ -254,7 +258,8 @@ These passed the keyword filters but weren't screened (AI off or the monthly bud
 | Scout AI | [AI Engineer New Grad - AI/ML and Agent Harnessing](https://jobs.ashbyhq.com/scout-ai/ad3dd69f-f568-4a7c-abbf-280424bc63ed/application?embed=true) | Sunnyvale, CA | Simplify new-grad list |
 | Viridien | [Machine Learning Researcher - Seismic Foundation Models](https://cgg.wd103.myworkdayjobs.com/viridiencareers/job/Houston-United-States-of-America/Machine-Learning-Researcher---Seismic-Foundation-Models_JR101586) | Houston, TX | Simplify new-grad list |
 | NVIDIA | [Deep Learning Software Engineer New Grad - Inference and Model Optimization](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928) | Remote in USA; United States | Simplify new-grad list |
-| TikTok | [Data Scientist Graduate - Product](https://lifeattiktok.com/search/7714180602812221701) | San Jose, CA | Simplify new-grad list |
+| Pfizer | [Data Science Associate - Global Commercial Analytics](https://pfizer.wd1.myworkdayjobs.com/internaljobs/job/United-States---New-York---New-York-City/Data-Science-Associate--Global-Commercial-Analytics_4968708) | NYC | Simplify new-grad list |
+| SpaceX | [AI Tutor](https://job-boards.greenhouse.io/spacexglobal/jobs/8966645002) | Remote in USA; Remote in UK; Remote in Australia; Remote in Canada | Simplify new-grad list |
 
 ### Closed recently
 

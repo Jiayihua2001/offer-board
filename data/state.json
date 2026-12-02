@@ -1,11 +1,11 @@
 {
-  "runs": 73,
+  "runs": 74,
   "spend": {
     "2026-10": 4.3578,
     "2026-11": 18.6748,
     "2026-12": 0.0
   },
-  "discovery_cursor": 16,
+  "discovery_cursor": 5,
   "review": [
     {
       "company": "Schrödinger",
@@ -39,6 +39,13 @@
       "company": "Lila Sciences",
       "title": "Machine Learning Research Scientist, Open-Endedness",
       "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4215959009",
+      "location": "San Francisco, CA USA",
+      "source": "Greenhouse (lilasciences)"
+    },
+    {
+      "company": "Lila Sciences",
+      "title": "Machine Learning Scientist, Protein Design",
+      "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4505107009",
       "location": "San Francisco, CA USA",
       "source": "Greenhouse (lilasciences)"
     },
@@ -155,11 +162,32 @@
       "source": "Ashby (sandboxaq)"
     },
     {
+      "company": "NVIDIA",
+      "title": "Research Scientist, AI and Systems Security - PhD New College Grad 2026",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-MA-Westford/Research-Scientist--AI-and-Systems-Security---PhD-New-College-Grad-2026_JR2025894",
+      "location": "2 Locations",
+      "source": "Workday (NVIDIA)"
+    },
+    {
       "company": "Google",
       "title": "Research Scientist, Climate and Energy",
       "url": "https://www.google.com/about/careers/applications/jobs/results/98942829060858566-research-scientist-climate-and-energy",
       "location": "United States",
       "source": "Google careers search"
+    },
+    {
+      "company": "Google",
+      "title": "Research Scientist, Quantum Error Correction Experiments, Quantum AI",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/141343429106770630-research-scientist-quantum-error-correction-experiments-quantum-ai",
+      "location": "United States",
+      "source": "Google careers search"
+    },
+    {
+      "company": "TikTok",
+      "title": "Data Scientist Graduate - TikTok Product - 2027 Start - PhD",
+      "url": "https://lifeattiktok.com/search/7714180602812221701",
+      "location": "San Jose, CA",
+      "source": "speedyapply 2027 AI new-grad list"
     },
     {
       "company": "Rivian",
@@ -183,17 +211,17 @@
       "source": "speedyapply 2027 AI new-grad list"
     },
     {
-      "company": "NVIDIA",
-      "title": "Research Scientist - AI and Systems Security - PhD New College Grad 2026",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-MA-Westford/Research-Scientist--AI-and-Systems-Security---PhD-New-College-Grad-2026_JR2025894",
-      "location": "Westford, MA +1",
+      "company": "Persimmons",
+      "title": "Silicon Design Engineer - New Grad - AI-Driven",
+      "url": "https://apply.workable.com/persimmons-ai/j/36B8626D97/",
+      "location": "San Jose, CA",
       "source": "speedyapply 2027 AI new-grad list"
     },
     {
-      "company": "TikTok",
-      "title": "Data Scientist Graduate - TikTok Product - 2027 Start",
-      "url": "https://lifeattiktok.com/search/7669654422861383941",
-      "location": "San Jose, CA",
+      "company": "Vertex",
+      "title": "High Throughput Biology Research Scientist",
+      "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/San-Diego-CA/High-Throughput-Biology-Research-Scientist_REQ-30701",
+      "location": "San Diego, CA",
       "source": "speedyapply 2027 AI new-grad list"
     },
     {
@@ -386,12 +414,26 @@
       "source": "Simplify new-grad list"
     },
     {
-      "company": "TikTok",
-      "title": "Data Scientist Graduate - Product",
-      "url": "https://lifeattiktok.com/search/7714180602812221701",
-      "location": "San Jose, CA",
+      "company": "Pfizer",
+      "title": "Data Science Associate - Global Commercial Analytics",
+      "url": "https://pfizer.wd1.myworkdayjobs.com/internaljobs/job/United-States---New-York---New-York-City/Data-Science-Associate--Global-Commercial-Analytics_4968708",
+      "location": "NYC",
+      "source": "Simplify new-grad list"
+    },
+    {
+      "company": "SpaceX",
+      "title": "AI Tutor",
+      "url": "https://job-boards.greenhouse.io/spacexglobal/jobs/8966645002",
+      "location": "Remote in USA; Remote in UK; Remote in Australia; Remote in Canada",
+      "source": "Simplify new-grad list"
+    },
+    {
+      "company": "SpaceX",
+      "title": "AI Tutor – Math",
+      "url": "https://job-boards.greenhouse.io/spacexglobal/jobs/8966555002",
+      "location": "Remote in India; Remote in USA; Remote in UK; Remote in Australia; Remote in Canada",
       "source": "Simplify new-grad list"
     }
   ],
-  "last_run": "2026-12-01 16:13 UTC"
+  "last_run": "2026-12-02 10:49 UTC"
 }
