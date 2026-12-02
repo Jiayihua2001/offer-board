@@ -38,6 +38,16 @@ The workflow can sign in to the Claude API with GitHub's own identity token, so 
    created after 2026-07-15 this "immutable" subject with the owner and repository IDs, the wizard
    still suggests `repo:YOUR-USERNAME/offer-board:ref:refs/heads/main`, and the match is exact, so
    with the old form every run reports `Authentication failed`.
+
+   Two more things to fix on the same rule page:
+   - Delete the two **Additional claim conditions** the wizard adds (`repository`,
+     `repository_owner`). It writes them in lowercase, GitHub's token carries your username in its
+     exact case, and the match is exact (History reason `match_claim_value_mismatch`). The subject
+     already pins the repository and the branch.
+   - Switch **Enable in all workspaces** off and pick the workspace this repository bills. With the
+     toggle on, every request has to name a workspace (History reason `workspace_id_required`); the
+     alternative is the repository variable `ANTHROPIC_WORKSPACE_ID` set to that workspace's
+     `wrkspc_...` ID.
    - audience: `https://api.anthropic.com`
    - workspace: your `offer-board` workspace
 2. Copy the rule ID (`fdrl_...`) and service account ID (`svac_...`) the wizard shows, and your organization ID from **Settings → Organization**.
@@ -46,7 +56,7 @@ The workflow can sign in to the Claude API with GitHub's own identity token, so 
    workflow then signs in the same way (its log shows no `WARN: screening failed ... WorkloadIdentityError` lines).
 5. Delete the `ANTHROPIC_API_KEY` secret, then delete the key in the Console.
 
-When the three variables are set, the workflow uses federation and ignores any API key. If a run reports `Authentication failed`, the Console's **Workload identity → History** tab shows which check failed: `match_subject_prefix` means the rule's subject is not the string the check prints; no attempt listed at all means `ANTHROPIC_ORGANIZATION_ID` is not this organization's ID.
+When the three variables are set, the workflow uses federation and ignores any API key. If a run reports `Authentication failed`, the Console's **Workload identity → History** tab shows which check failed: `match_subject_prefix` means the rule's subject is not the string the check prints, `match_claim_value_mismatch` means the lowercase claim conditions are still on the rule, `workspace_id_required` means the rule is enabled in all workspaces; no attempt listed at all means `ANTHROPIC_ORGANIZATION_ID` is not this organization's ID.
 
 ## Running it with Claude Code instead of an API key
 
