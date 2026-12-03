@@ -3371,5 +3371,95 @@
     "decision": "added",
     "reason": "",
     "tkey": "bytedance|research-scientist-graduate-seed-ai-foundation-model-infrastructure-phd"
+  },
+  "https://job-boards.greenhouse.io/anthropic/jobs/5490502008": {
+    "date": "2026-12-03",
+    "decision": "screened",
+    "reason": "needs more experience than a new PhD",
+    "tkey": "anthropic|life-sciences-operator-external-research"
+  },
+  "https://apply.workable.com/datavisor-jobs/j/26662D53C4": {
+    "date": "2026-12-03",
+    "decision": "screened",
+    "reason": "estimated $130K–$180K, below your line",
+    "tkey": "datavisor|data-scientist-entry-level-llms-for-fraud-detection"
+  },
+  "https://apply.workable.com/persimmons-ai/j/36B8626D97": {
+    "date": "2026-12-03",
+    "decision": "screened",
+    "reason": "estimated $180K–$250K, below your line",
+    "tkey": "persimmons|silicon-design-engineer-new-grad-ai-driven"
+  },
+  "https://jobs.ashbyhq.com/astera/e9cd3171-fa3f-44ec-af69-7dedeeac02b5": {
+    "date": "2026-12-03",
+    "decision": "screened",
+    "reason": "estimated $140K–$190K, below your line",
+    "tkey": "astera-institute|research-scientist-viral-and-molecular-tools"
+  },
+  "https://guidehouse.wd1.myworkdayjobs.com/en-US/external/job/US---MD-Bethesda/Neuroscience-Data-Scientist_46996": {
+    "date": "2026-12-03",
+    "decision": "screened",
+    "reason": "estimated $120K–$160K, below your line",
+    "tkey": "guidehouse|neuroscience-data-scientist"
+  },
+  "https://northeastern.wd1.myworkdayjobs.com/en-US/careers/job/Boston-MA-Main-Campus/ML-Performance-Engineer--Agentic-Systems-and-Physical-AI_R143498": {
+    "date": "2026-12-03",
+    "decision": "screened",
+    "reason": "estimated $140K–$185K, below your line",
+    "tkey": "northeastern-university|ml-performance-engineer-agentic-systems-and-physical-ai"
+  },
+  "https://msd.wd5.myworkdayjobs.com/en-US/searchjobs/job/USA---New-Jersey---Rahway/XMLNAME-2027-Future-Talent-Program---Finance-Leadership-Development-Program--Audit-Specialist_R415343-1": {
+    "date": "2026-12-03",
+    "decision": "screened",
+    "reason": "estimated $95K–$125K, below your line",
+    "tkey": "msd|2027-future-talent-program-internal-audit-specialist-information-technology-cybersecurity-ai"
+  },
+  "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/72880": {
+    "date": "2026-12-03",
+    "decision": "screened",
+    "reason": "estimated $110K–$145K, below your line",
+    "tkey": "ford-motor-company|supply-chain-program-management-ai-tool-creation-early-career-program-advanced-ev"
+  },
+  "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Nashville-Tennessee-United-States/Full-Time--Graduate-Development-Program-AI---Analytics-Associate-Nashville--TN-or-Cambridge--MA-2026_587083": {
+    "date": "2026-12-03",
+    "decision": "screened",
+    "reason": "estimated $115K–$145K, below your line",
+    "tkey": "philips|ai-analytics-associate-graduate-development-program"
+  },
+  "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/New-College-Grad---AI-Innovation-Research-Engineer_JR108594": {
+    "date": "2026-12-03",
+    "decision": "screened",
+    "reason": "estimated $150K–$200K, below your line",
+    "tkey": "micron-technology|ai-innovation-research-engineer-new-grad"
+  },
+  "https://jobs.ashbyhq.com/scout-ai/ad3dd69f-f568-4a7c-abbf-280424bc63ed?embed=true": {
+    "date": "2026-12-03",
+    "decision": "screened",
+    "reason": "estimated $200K–$260K, below your line",
+    "tkey": "scout-ai|ai-engineer-new-grad-ai-ml-and-agent-harnessing"
+  },
+  "https://cgg.wd103.myworkdayjobs.com/viridiencareers/job/Houston-United-States-of-America/Machine-Learning-Researcher---Seismic-Foundation-Models_JR101586": {
+    "date": "2026-12-03",
+    "decision": "screened",
+    "reason": "estimated $140K–$190K, below your line",
+    "tkey": "viridien|machine-learning-researcher-seismic-foundation-models"
+  },
+  "https://pfizer.wd1.myworkdayjobs.com/internaljobs/job/United-States---New-York---New-York-City/Data-Science-Associate--Global-Commercial-Analytics_4968708": {
+    "date": "2026-12-03",
+    "decision": "screened",
+    "reason": "estimated $120K–$160K, below your line",
+    "tkey": "pfizer|data-science-associate-global-commercial-analytics"
+  },
+  "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Applied-Scientist_R173577": {
+    "date": "2026-12-03",
+    "decision": "screened",
+    "reason": "estimated $200K–$270K, below your line",
+    "tkey": "adobe|applied-scientist"
+  },
+  "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173600": {
+    "date": "2026-12-03",
+    "decision": "screened",
+    "reason": "estimated $200K–$280K, below your line",
+    "tkey": "adobe|research-scientist-engineer-new-grad"
   }
 }

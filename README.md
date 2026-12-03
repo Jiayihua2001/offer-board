@@ -115,15 +115,13 @@ ANTHROPIC_API_KEY=... python -m scripts.update
 
 <!-- BOARD:START -->
 
-**79 open roles** · 1 new this week · 20 above your $300K line · 59 near it · last run 2026-12-02 21:41 UTC · AI spend this month $0.00 of $100
+**79 open roles** · 0 new this week · 20 above your $300K line · 59 near it · last run 2026-12-03 15:12 UTC · AI spend this month $0.41 of $100
 
 Roles the board added in the last 7 days come first; the rest follow by pay tier.
 
 ### New this week
 
-| Added | Company | Role | Location | Est. year-1 pay (vs offer) | Fit | H-1B | Posted |
-|---|---|---|---|---|---|---|---|
-| Nov 25 | ByteDance | [Research Scientist Graduate - Seed AI Foundation Model Infrastructure - PhD](https://jobs.bytedance.com/en/position/7673264681083898165/detail) | San Jose, CA | $250K–$400K (+8%) | ●●●● | sponsors | 2026-08-13 |
+Nothing added since Nov 26.
 
 ### Above your offer line
 
@@ -169,6 +167,7 @@ Roles the board added in the last 7 days come first; the rest follow by pay tier
 | ByteDance | [Research Scientist Graduate (Seed Model - LLM) - 2027 Start (PhD)](https://zapply.jobs/jobs/8c4759dd-7347-4a8c-89ae-43b6f8af8c98/) | California (team also covers San Jose and Seattle) | $250K–$400K (+8%) | ●●●● | sponsors | 2026-10-25 |
 | TikTok (ByteDance) | [Research Scientist – TikTok Recommendation (NextGen LLM), 2027 Start (PhD)](https://www.indeed.com/q-artificial-intelligence-scientist-jobs.html) not confirmed open lately | San Jose, CA | $250K–$400K (+8%) | ●●●● | sponsors |  |
 | Chai Discovery | [Research Scientist, Applied Research](https://jobs.ashbyhq.com/chaidiscovery/4b3b298d-f284-4a2a-80a1-868ddec8d9a9) | San Francisco office | $250K–$400K (+8%) | ●●●● | **ask first** | 2026-11-04 |
+| ByteDance | [Research Scientist Graduate - Seed AI Foundation Model Infrastructure - PhD](https://jobs.bytedance.com/en/position/7673264681083898165/detail) | San Jose, CA | $250K–$400K (+8%) | ●●●● | sponsors | 2026-08-13 |
 | ByteDance | [Agent Evaluation & Evolution Researcher Graduate - Applied Machine Learning Ark](https://jobs.bytedance.com/en/position/7672391176102676741/detail) | Seattle, WA | $280K–$360K (+7%) | ●●●● | sponsors | 2026-08-11 |
 | ByteDance | [Agent Evaluation & Evolution Researcher Graduate (AML-Ark-US) - 2027 Start (PhD)](https://jobs.bytedance.com/en/position/7671095905295075637/detail) | San Jose, CA | $210K–$410K (+3%) | ●●●● | sponsors | 2026-08-10 |
 | Meta | [Research Scientist - Central Applied Science](https://www.metacareers.com/jobs/1768080781159715) | Menlo Park, CA | $260K–$360K (+3%) | ●●●● | sponsors | 2026-11-05 |
@@ -230,9 +229,10 @@ These passed the keyword filters but weren't screened (AI off or the monthly bud
 | Lila Sciences | [ML Research Scientist, Scientific Evaluations](https://job-boards.greenhouse.io/lilasciences/jobs/4472554009) | Cambridge, MA USA; London, UK; San Francisco, CA USA | Greenhouse (lilasciences) |
 | Lila Sciences | [ML Scientist, Retrieval & RAG for Scientific Literature](https://job-boards.greenhouse.io/lilasciences/jobs/4477299009) | Cambridge, MA USA; San Francisco, CA USA | Greenhouse (lilasciences) |
 | Lila Sciences | [Scientist II/ Senior ML Scientist,  Multimodal Scientific Data Extraction & Understanding](https://job-boards.greenhouse.io/lilasciences/jobs/4477297009) | Cambridge, MA USA; San Francisco, CA USA | Greenhouse (lilasciences) |
-| Anthropic | [Life Sciences Operator, External Research](https://job-boards.greenhouse.io/anthropic/jobs/5490502008) | San Francisco, CA | Greenhouse (anthropic) |
 | Anthropic | [Research Scientist, Discovery (Engineering & Applied Sciences)](https://job-boards.greenhouse.io/anthropic/jobs/5468937008) | San Francisco, CA | Greenhouse (anthropic) |
 | Anthropic | [Research Scientist, Life Sciences (Large Molecules, Process Development) ](https://job-boards.greenhouse.io/anthropic/jobs/5467099008) | San Francisco, CA | Greenhouse (anthropic) |
+| OpenAI | [Applied Scientist, Life Sciences](https://jobs.ashbyhq.com/openai/a984559b-a1b7-49d3-9610-8f9b84fac656) | San Francisco | Ashby (openai) |
+| OpenAI | [Research Engineer / Research Scientist, Life Sciences](https://jobs.ashbyhq.com/openai/445b8437-ce19-4344-8cd8-fafab39dda80) | San Francisco | Ashby (openai) |
 | Achira | [Machine Learning Research Engineer (MLRE) - GPUs](https://jobs.ashbyhq.com/achira/f7893ad8-8da1-4ae3-b56b-151feb17d324) | San Francisco Office | Ashby (achira) |
 | Achira | [Machine Learning Research Engineer (MLRE) - Workflows/Systems](https://jobs.ashbyhq.com/achira/bb70d7b1-6da0-4271-85b6-caec85254dea) | San Francisco Office | Ashby (achira) |
 | Chai Discovery | [Scientist, Protein Design](https://jobs.ashbyhq.com/chaidiscovery/9cc94a28-cac9-48a4-a44c-685a870b6288) | San Francisco office | Ashby (chaidiscovery) |
@@ -242,28 +242,23 @@ These passed the keyword filters but weren't screened (AI off or the monthly bud
 | SandboxAQ | [Machine Learning Scientist - Molecular Force Fields](https://jobs.ashbyhq.com/sandboxaq/2ecf82f8-6bab-48d5-b34a-e1c745b7fc60) | United States | Ashby (sandboxaq) |
 | Google | [Research Scientist, Climate and Energy](https://www.google.com/about/careers/applications/jobs/results/98942829060858566-research-scientist-climate-and-energy) | United States | Google careers search |
 | Google | [Research Scientist, Quantum Error Correction Experiments, Quantum AI](https://www.google.com/about/careers/applications/jobs/results/141343429106770630-research-scientist-quantum-error-correction-experiments-quantum-ai) | United States | Google careers search |
+| Google | [Research Scientist, Materials and TLS, Quantum AI](https://www.google.com/about/careers/applications/jobs/results/141493043218784966-research-scientist-materials-and-tls-quantum-ai) | United States | Google careers search |
+| Adobe | [2027 University Graduate - Applied Scientist](https://zapply.jobs/jobs/c5a29c6a-30bc-48a9-a49f-45d681a8b58c/) | Seattle, WA | Claude web search: Snap OR Adobe OR Netflix research scientist PhD 2027 |
+| Amphiform | [Computational Materials Scientist for Machine-Learned Interatomic Potentials (MD/DFT)](https://freehire.me/jobs/computational-materials-scientist-for-machine-learned-interatomic-potentials-md-dft-in-united-energy-jobline-zr-ds2crl4q) | Unclear in listing (aggregator shows 'United, US') | Claude web search: materials informatics machine learning scientist job United  |
+| Freudenberg Home and Cleaning Solutions (Chem-Trend) | [Materials Informatics Scientist](https://workopia.io/jobs/a80ce95c8be4b3262ee7301c1212e824) | Plymouth, MI | Claude web search: materials informatics machine learning scientist job United  |
 | TikTok | [Data Scientist Graduate - TikTok Product - 2027 Start - PhD](https://lifeattiktok.com/search/7714180602812221701) | San Jose, CA | speedyapply 2027 AI new-grad list |
 | Rivian | [Early Career - AI Platform - Autonomy](https://us-careers-rivian.icims.com/jobs/37688/job) | Palo Alto, CA | speedyapply 2027 AI new-grad list |
 | Google | [Research Scientist - Neutral Atoms - Quantum AI](https://www.google.com/about/careers/applications/jobs/results/79694460677432006) | Boulder, CO | speedyapply 2027 AI new-grad list |
 | NVIDIA | [Research Scientist - AI and Systems Security - PhD New College Grad 2026](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-MA-Westford/Research-Scientist--AI-and-Systems-Security---PhD-New-College-Grad-2026_JR2025894) | Westford, MA +1 | speedyapply 2027 AI new-grad list |
 | Google | [Research Scientist - Quantum Error Correction - Quantum AI](https://www.google.com/about/careers/applications/jobs/results/80321648309215942) | Goleta, CA +3 | speedyapply 2027 AI new-grad list |
-| Persimmons | [Silicon Design Engineer - New Grad - AI-Driven](https://apply.workable.com/persimmons-ai/j/36B8626D97/) | San Jose, CA | speedyapply 2027 AI new-grad list |
 | Vertex | [High Throughput Biology Research Scientist](https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/San-Diego-CA/High-Throughput-Biology-Research-Scientist_REQ-30701) | San Diego, CA | speedyapply 2027 AI new-grad list |
-| Astera Institute | [Research Scientist - Viral and Molecular Tools](https://jobs.ashbyhq.com/astera/e9cd3171-fa3f-44ec-af69-7dedeeac02b5) | Alameda, CA | speedyapply 2027 AI new-grad list |
-| Guidehouse | [Neuroscience Data Scientist](https://guidehouse.wd1.myworkdayjobs.com/en-US/external/job/US---MD-Bethesda/Neuroscience-Data-Scientist_46996) | Bethesda, MD | speedyapply 2027 AI new-grad list |
-| Northeastern University | [ML Performance Engineer - Agentic Systems and Physical AI](https://northeastern.wd1.myworkdayjobs.com/en-US/careers/job/Boston-MA-Main-Campus/ML-Performance-Engineer--Agentic-Systems-and-Physical-AI_R143498) | Boston, MA | speedyapply 2027 AI new-grad list |
-| MSD | [2027 Future Talent Program - Internal Audit Specialist - Information Technology - Cybersecurity & AI](https://msd.wd5.myworkdayjobs.com/en-US/searchjobs/job/USA---New-Jersey---Rahway/XMLNAME-2027-Future-Talent-Program---Finance-Leadership-Development-Program--Audit-Specialist_R415343-1) | Rahway, NJ | speedyapply 2027 AI new-grad list |
 | Lockheed Martin | [AI Research Engineer Entry Level](https://lockheedmartin.eightfold.ai/careers/job/996477907742) | Manassas, VA | speedyapply 2027 AI new-grad list |
-| Samsung AI Research Center | [2027 Health AI Scholar - Digital Health Algorithms Team](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8918278002) | Mountain View, CA | speedyapply 2027 AI new-grad list |
-| Ford Motor Company | [Supply Chain Program Management & AI Tool Creation - Early Career Program - Advanced EV](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/72880) | Long Beach, CA | speedyapply 2027 AI new-grad list |
 | SharkNinja | [Applied AI & Analytics Spring Opportunities - Jan-Jun 2027](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4713793006) | Miami, FL +2 | speedyapply 2027 AI new-grad list |
 | Lockheed Martin | [Research Scientist for Directed Energy Beam Control](https://lockheedmartin.eightfold.ai/careers/job/996476892246) | Sunnyvale, CA | speedyapply 2027 AI new-grad list |
 | TikTok | [Machine Learning Engineer Graduate - E-Commerce Recommendation/Search Alliance](https://lifeattiktok.com/search/7669910326745434421) | Seattle, WA | Simplify new-grad list |
 | TikTok | [Machine Learning Engineer Graduate - E-Commerce Recommendation Live](https://lifeattiktok.com/search/7670285495593273605) | San Jose, CA | Simplify new-grad list |
 | TikTok | [Multimodal Generative AI Research Scientist - Intelligent Creation](https://lifeattiktok.com/search/7668206857737455877) | Seattle, WA | Simplify new-grad list |
-| Philips | [AI & Analytics Associate - Graduate Development Program](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Nashville-Tennessee-United-States/Full-Time--Graduate-Development-Program-AI---Analytics-Associate-Nashville--TN-or-Cambridge--MA-2026_587083) | Nashville, TN | Simplify new-grad list |
 | ByteDance | [AI/LLM Network Software Development Engineer Graduate - High Speed Network - PhD](https://jobs.bytedance.com/en/position/7668855566150732037/detail) | Seattle, WA | Simplify new-grad list |
-| Micron Technology | [AI Innovation Research Engineer New Grad](https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/New-College-Grad---AI-Innovation-Research-Engineer_JR108594) | San Jose, CA | Simplify new-grad list |
 | TikTok | [World Model Research Scientist - Intelligent Creation - Multiple Teams](https://lifeattiktok.com/search/7668207217544677685) | San Jose, CA | Simplify new-grad list |
 | TikTok | [Machine Learning Engineer Graduate - E-Commerce User Growth](https://lifeattiktok.com/search/7694353236283935029) | Seattle, WA | Simplify new-grad list |
 | ByteDance | [Research Scientist](https://jobs.bytedance.com/en/position/7698902624389482757/detail) | San Jose, CA | Simplify new-grad list |
@@ -273,11 +268,11 @@ These passed the keyword filters but weren't screened (AI off or the monthly bud
 | Qualcomm | [Machine Learning Compiler Engineer - Machine Learning Engineering](https://qualcomm.eightfold.ai/careers/job/446722177119) | Austin, TX; Raleigh, NC; NYC; San Diego, CA | Simplify new-grad list |
 | Atoms | [AI Researcher New Grad](https://job-boards.greenhouse.io/atoms/jobs/8948841002) | SF; Mountain View, CA | Simplify new-grad list |
 | X Development | [AI/ML Engineer & Applied Researcher - Early Stage Projects](https://x.company/careers/8959513002?gh_jid=8959513002) | Mountain View, CA | Simplify new-grad list |
-| Scout AI | [AI Engineer New Grad - AI/ML and Agent Harnessing](https://jobs.ashbyhq.com/scout-ai/ad3dd69f-f568-4a7c-abbf-280424bc63ed/application?embed=true) | Sunnyvale, CA | Simplify new-grad list |
-| Viridien | [Machine Learning Researcher - Seismic Foundation Models](https://cgg.wd103.myworkdayjobs.com/viridiencareers/job/Houston-United-States-of-America/Machine-Learning-Researcher---Seismic-Foundation-Models_JR101586) | Houston, TX | Simplify new-grad list |
 | NVIDIA | [Deep Learning Software Engineer New Grad - Inference and Model Optimization](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928) | Remote in USA; United States | Simplify new-grad list |
-| Pfizer | [Data Science Associate - Global Commercial Analytics](https://pfizer.wd1.myworkdayjobs.com/internaljobs/job/United-States---New-York---New-York-City/Data-Science-Associate--Global-Commercial-Analytics_4968708) | NYC | Simplify new-grad list |
 | SpaceX | [AI Tutor](https://job-boards.greenhouse.io/spacexglobal/jobs/8966645002) | Remote in USA; Remote in UK; Remote in Australia; Remote in Canada | Simplify new-grad list |
+| SpaceX | [AI Tutor – Math](https://job-boards.greenhouse.io/spacexglobal/jobs/8966555002) | Remote in India; Remote in USA; Remote in UK; Remote in Australia; Remote in Canada | Simplify new-grad list |
+| Scout AI | [Research Engineer - Simulation](https://jobs.ashbyhq.com/scout-ai/3000d62c-3ae4-4136-9da4-21034a56beac/application?embed=true) | Sunnyvale, CA | Simplify new-grad list |
+| SpaceX | [AI Tutor – Applied Math](https://job-boards.greenhouse.io/spacexglobal/jobs/8968065002) | Remote in India; Remote in USA; Remote in UK; Remote in Australia; Remote in Canada | Simplify new-grad list |
 
 ### Closed recently
 
@@ -287,8 +282,17 @@ These passed the keyword filters but weren't screened (AI off or the monthly bud
 - Meta, Research Scientist, Systems for ML (PhD) (2026-11-21)
 - Google, Research Scientist, Science AI, Google Research (2026-11-21)
 
-<details><summary>Screened out (252)</summary>
+<details><summary>Screened out (261)</summary>
 
+- [Adobe, Research Scientist/Engineer New Grad](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173600): Estimated $200K–$280K, below your line.
+- [Adobe, Applied Scientist](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Applied-Scientist_R173577): Estimated $200K–$270K, below your line.
+- [Viridien, Machine Learning Researcher - Seismic Foundation Models](https://cgg.wd103.myworkdayjobs.com/viridiencareers/job/Houston-United-States-of-America/Machine-Learning-Researcher---Seismic-Foundation-Models_JR101586): Estimated $140K–$190K, below your line.
+- [Scout AI, AI Engineer New Grad - AI/ML and Agent Harnessing](https://jobs.ashbyhq.com/scout-ai/ad3dd69f-f568-4a7c-abbf-280424bc63ed/application?embed=true): Estimated $200K–$260K, below your line.
+- [Micron Technology, AI Innovation Research Engineer New Grad](https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/New-College-Grad---AI-Innovation-Research-Engineer_JR108594): Estimated $150K–$200K, below your line.
+- [Philips, AI & Analytics Associate - Graduate Development Program](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Nashville-Tennessee-United-States/Full-Time--Graduate-Development-Program-AI---Analytics-Associate-Nashville--TN-or-Cambridge--MA-2026_587083): Estimated $115K–$145K, below your line.
+- [Northeastern University, ML Performance Engineer - Agentic Systems and Physical AI](https://northeastern.wd1.myworkdayjobs.com/en-US/careers/job/Boston-MA-Main-Campus/ML-Performance-Engineer--Agentic-Systems-and-Physical-AI_R143498): Estimated $140K–$185K, below your line.
+- [Persimmons, Silicon Design Engineer - New Grad - AI-Driven](https://apply.workable.com/persimmons-ai/j/36B8626D97/): Estimated $180K–$250K, below your line.
+- [DataVisor, Data Scientist - Entry Level - LLMs for Fraud Detection](https://apply.workable.com/datavisor-jobs/j/26662D53C4/): Estimated $130K–$180K, below your line.
 - [xAI (SpaceXSI), Mid-training](https://job-boards.greenhouse.io/xai/jobs/4965893007): Closed: the posting stopped showing as open (checked 2026-12-01).
 - [xAI (SpaceXSI), Post-Training and RL](https://job-boards.greenhouse.io/xai/jobs/5114737007): Closed: the posting stopped showing as open (checked 2026-12-01).
 - [Philips, Full Time- Graduate Development Program-AI & Analytics Associate-Nashville - TN or Cambridge - MA-2027](https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Nashville-Tennessee-United-States/Full-Time--Graduate-Development-Program-AI---Analytics-Associate-Nashville--TN-or-Cambridge--MA-2026_587083): Estimated $115K–$150K, below your line.
@@ -480,15 +484,6 @@ These passed the keyword filters but weren't screened (AI off or the monthly bud
 - [Thinking Machines Lab, Research, Safety](https://jobs.ashbyhq.com/thinkingmachines/01aba71c-b55f-4df5-b803-dc545e6a9434): Required qualification is a hands-on AI-safety research background (RLHF/RLAIF, red-teaming); the candidate's safety-adjacent work is policy classification, not safety research.
 - [Thinking Machines Lab, Research, General Agents](https://jobs.ashbyhq.com/thinkingmachines/885f32cc-5b1c-465c-af5a-e88634065bc6): Same terms; agentic RL infrastructure and synthetic environments, fit 2-3; apply only after the post-training reqs.
 - [Thinking Machines Lab, Research, RL Scaling](https://jobs.ashbyhq.com/thinkingmachines/0871bc29-7ca0-4906-a674-7b32527617ab): Same terms as the added reqs but wants deep async-RL and inference-systems expertise (quantization, KV cache, MoE serving); fit 2 for this profile.
-- [Thinking Machines Lab, Research, Mid Training](https://jobs.ashbyhq.com/thinkingmachines/f9c03f58-c968-492c-b40c-fbc46a38ce05): Same evergreen terms ($350K-$475K base) as the added Thinking Machines reqs; data-mix/annealing focus is a weaker fit than the post-training and evals reqs already added.
-- [Applied Materials, 2026 New College Grad - Computational Chemist / Materials Scientist (Machine Learning - Reactive MLIPs)](https://jobs.appliedmaterials.com/job/santa-clara/2026-new-college-grad-computational-chemist-materials-scientist-machine-learning-reactive-mlips-doc/95/95324722656): Posting removed (404; the site search for 'MLIPs' returns 0 jobs); sibling 2026 new-college-grad doctorate reqs print $138K-$190K base, below the line anyway.
-- [Meta Reality Labs Research, AI Research Scientist - Agentic AI for Materials Discovery](https://jobs.accel.com/companies/facebook-2-07d2eb1b-d3ad-4084-93df-74a124ac9233/jobs/77325766-ai-research-scientist-agentic-ai-for-materials-discovery): Closed on the mirror (posted 2026-05-05, Pasadena); wanted 2+ yrs with LLM/agentic frameworks and printed $184K-$257K base + bonus + equity. Crystal structure prediction was a preferred qualification, so watch metacareers.com for a re-post.
-- [Meta Reality Labs Research, AI Research Scientist - Generative AI for Materials Discovery](https://jobs.accel.com/companies/facebook-2-07d2eb1b-d3ad-4084-93df-74a124ac9233/jobs/80247076-ai-research-scientist-generative-ai-for-materials-discovery): Closed: the mirror says 'no longer accepting applications' (posted 2026-05-24, Pasadena); it wanted 3+ yrs of generative-modeling research and printed $154K-$217K base + bonus + equity.
-- [Isomorphic Labs, Research Leader / Senior Scientist (Computational Drug Design), Cambridge, MA](https://job-boards.greenhouse.io/isomorphiclabs/jobs/6140838004): Wants 8+ / 5+ years of professional computational-chemistry drug-design experience; Isomorphic's ML Research Scientist/Engineer reqs are London-only and its other Cambridge, MA reqs are clinical, pharmacology and operations.
-- [Orbital Industries (formerly Orbital Materials), Machine Learning Research Engineer](https://jobs.ashbyhq.com/orbitalindustries/0405b3d7-c134-43e4-a7af-a9763a5bf3d9): London, UK, outside the US. Orbital Materials rebranded to Orbital Industries (AI for data-center cooling and industrial products); its only US opening is a Test Engineer in San Francisco.
-- [CuspAI, Research Engineer (Materials Foundation Models)](https://jobs.ashbyhq.com/cuspai/db0dfa5a-1556-4c60-bc94-ab41a087ab69): Cambridge, UK, outside the US. CuspAI's US (West Coast / USA) openings are only Scientific Developer Relations, Ecosystem, Labs Ecosystem and Partnerships manager roles.
-- [D. E. Shaw Research, LLM Researcher and Engineer](https://apply.deshawresearch.com/careers/Register?pipelineId=921&source=DESRES+Website): $450K-$1M base, but asks for deep expertise in large-scale ML systems and LLM architecture/pre-training; the candidate's LLM routing and evaluation work is post-training-adjacent rather than large-scale training, so this reads as an experienced-hire req.
-- [Iambic Therapeutics, Research Scientist II/Senior, Discovery Machine Learning](https://jobs.ashbyhq.com/iambic-therapeutics/9ddc2691-8f3d-491e-ab10-3a96fe32600a): Posted base $146.4K-$183K (RS II) / $162.8K-$203.5K (Senior) and wants 3+ yrs of drug-discovery experience; below the line.
 
 </details>
 
