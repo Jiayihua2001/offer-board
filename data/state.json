@@ -1,11 +1,11 @@
 {
-  "runs": 76,
+  "runs": 77,
   "spend": {
     "2026-10": 4.3578,
     "2026-11": 18.6748,
-    "2026-12": 0.406
+    "2026-12": 0.7994
   },
-  "discovery_cursor": 4,
+  "discovery_cursor": 14,
   "review": [
     {
       "company": "Schrödinger",
@@ -190,25 +190,18 @@
       "source": "Google careers search"
     },
     {
-      "company": "Adobe",
-      "title": "2027 University Graduate - Applied Scientist",
-      "url": "https://zapply.jobs/jobs/c5a29c6a-30bc-48a9-a49f-45d681a8b58c/",
-      "location": "Seattle, WA",
-      "source": "Claude web search: Snap OR Adobe OR Netflix research scientist PhD 2027"
+      "company": "Radical AI",
+      "title": "AI Research Scientist - Agentic Systems",
+      "url": "https://jobright.ai/jobs/info/68cd78e9b2a74e1837ed747e",
+      "location": "New York, NY",
+      "source": "Claude web search: agentic AI for science research scientist job United States"
     },
     {
-      "company": "Amphiform",
-      "title": "Computational Materials Scientist for Machine-Learned Interatomic Potentials (MD/DFT)",
-      "url": "https://freehire.me/jobs/computational-materials-scientist-for-machine-learned-interatomic-potentials-md-dft-in-united-energy-jobline-zr-ds2crl4q",
-      "location": "Unclear in listing (aggregator shows 'United, US')",
-      "source": "Claude web search: materials informatics machine learning scientist job United "
-    },
-    {
-      "company": "Freudenberg Home and Cleaning Solutions (Chem-Trend)",
-      "title": "Materials Informatics Scientist",
-      "url": "https://workopia.io/jobs/a80ce95c8be4b3262ee7301c1212e824",
-      "location": "Plymouth, MI",
-      "source": "Claude web search: materials informatics machine learning scientist job United "
+      "company": "Knowtex",
+      "title": "AI Infra Engineer Graduate (Recommendation & LLM) - 2027 Start",
+      "url": "https://www.indeed.com/q-llm-optimization-jobs.html",
+      "location": "Not stated in snippet (verify)",
+      "source": "Claude web search: agentic AI for science research scientist job United States"
     },
     {
       "company": "TikTok",
@@ -243,13 +236,6 @@
       "title": "Research Scientist - Quantum Error Correction - Quantum AI",
       "url": "https://www.google.com/about/careers/applications/jobs/results/80321648309215942",
       "location": "Goleta, CA +3",
-      "source": "speedyapply 2027 AI new-grad list"
-    },
-    {
-      "company": "Vertex",
-      "title": "High Throughput Biology Research Scientist",
-      "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/San-Diego-CA/High-Throughput-Biology-Research-Scientist_REQ-30701",
-      "location": "San Diego, CA",
       "source": "speedyapply 2027 AI new-grad list"
     },
     {
@@ -386,19 +372,26 @@
       "source": "Simplify new-grad list"
     },
     {
-      "company": "Scout AI",
-      "title": "Research Engineer - Simulation",
-      "url": "https://jobs.ashbyhq.com/scout-ai/3000d62c-3ae4-4136-9da4-21034a56beac/application?embed=true",
-      "location": "Sunnyvale, CA",
-      "source": "Simplify new-grad list"
-    },
-    {
       "company": "SpaceX",
       "title": "AI Tutor – Applied Math",
       "url": "https://job-boards.greenhouse.io/spacexglobal/jobs/8968065002",
       "location": "Remote in India; Remote in USA; Remote in UK; Remote in Australia; Remote in Canada",
       "source": "Simplify new-grad list"
+    },
+    {
+      "company": "Oshkosh",
+      "title": "Engineer Data Science",
+      "url": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/US-MD-Hagerstown-Fountainhead/Engineer---Data-Science_R50362",
+      "location": "Hagerstown, MD",
+      "source": "Simplify new-grad list"
+    },
+    {
+      "company": "NVIDIA",
+      "title": "AI and Quant Devtech Engineer New Grad",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-and-Quant-DevTech-Engineer---New-College-Grad-2027_JR2030894",
+      "location": "California; NYC",
+      "source": "Simplify new-grad list"
     }
   ],
-  "last_run": "2026-12-03 15:12 UTC"
+  "last_run": "2026-12-04 01:19 UTC"
 }

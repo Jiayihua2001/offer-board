@@ -3461,5 +3461,17 @@
     "decision": "screened",
     "reason": "estimated $200K–$280K, below your line",
     "tkey": "adobe|research-scientist-engineer-new-grad"
+  },
+  "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/San-Diego-CA/High-Throughput-Biology-Research-Scientist_REQ-30701": {
+    "date": "2026-12-04",
+    "decision": "screened",
+    "reason": "estimated $150K–$200K, below your line",
+    "tkey": "vertex|high-throughput-biology-research-scientist"
+  },
+  "https://jobs.ashbyhq.com/scout-ai/3000d62c-3ae4-4136-9da4-21034a56beac?embed=true": {
+    "date": "2026-12-04",
+    "decision": "screened",
+    "reason": "estimated $190K–$260K, below your line",
+    "tkey": "scout-ai|research-engineer-simulation"
   }
 }
