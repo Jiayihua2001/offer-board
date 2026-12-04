@@ -3473,5 +3473,23 @@
     "decision": "screened",
     "reason": "estimated $190K–$260K, below your line",
     "tkey": "scout-ai|research-engineer-simulation"
+  },
+  "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-and-Quant-DevTech-Engineer---New-College-Grad-2027_JR2030894": {
+    "date": "2026-12-04",
+    "decision": "screened",
+    "reason": "quant or trading role",
+    "tkey": "nvidia|ai-and-quant-devtech-engineer-new-college-grad-2027"
+  },
+  "https://dreamworkhq.com/job/269c9653-0ccd-46a7-9669-c82e405ca0fd": {
+    "date": "2026-12-04",
+    "decision": "screened",
+    "reason": "estimated $200K–$280K, below your line",
+    "tkey": "profluent|machine-learning-scientist-biomolecular-structure-prediction"
+  },
+  "https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Data-Science-Associate--Climate-Institute_JR35901": {
+    "date": "2026-12-04",
+    "decision": "screened",
+    "reason": "estimated $70K–$95K, below your line",
+    "tkey": "university-of-chicago|data-science-associate"
   }
 }
