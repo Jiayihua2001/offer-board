@@ -1,11 +1,11 @@
 {
-  "runs": 78,
+  "runs": 79,
   "spend": {
     "2026-10": 4.3578,
     "2026-11": 18.6748,
-    "2026-12": 1.1821
+    "2026-12": 1.5786
   },
-  "discovery_cursor": 3,
+  "discovery_cursor": 13,
   "review": [
     {
       "company": "Schrödinger",
@@ -141,6 +141,13 @@
       "source": "Ashby (achira)"
     },
     {
+      "company": "Achira",
+      "title": "Machine Learning Research Engineer (MLRE) — Data",
+      "url": "https://jobs.ashbyhq.com/achira/b555c17a-789e-445c-95e4-dd1ebf83f0d6",
+      "location": "San Francisco Office",
+      "source": "Ashby (achira)"
+    },
+    {
       "company": "Chai Discovery",
       "title": "Scientist, Protein Design",
       "url": "https://jobs.ashbyhq.com/chaidiscovery/9cc94a28-cac9-48a4-a44c-685a870b6288",
@@ -176,34 +183,6 @@
       "source": "Ashby (sandboxaq)"
     },
     {
-      "company": "NVIDIA",
-      "title": "Research Scientist, AI and Systems Security - PhD New College Grad 2026",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-MA-Westford/Research-Scientist--AI-and-Systems-Security---PhD-New-College-Grad-2026_JR2025894",
-      "location": "2 Locations",
-      "source": "Workday (NVIDIA)"
-    },
-    {
-      "company": "NVIDIA",
-      "title": "Deep Learning Software Engineer, Inference and Model Optimization - New College Grad 2027",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928",
-      "location": "2 Locations",
-      "source": "Workday (NVIDIA)"
-    },
-    {
-      "company": "Adobe",
-      "title": "2027 University Graduate - Applied Scientist",
-      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Applied-Scientist_R173577",
-      "location": "Seattle",
-      "source": "Workday (Adobe)"
-    },
-    {
-      "company": "Adobe",
-      "title": "2027 University Graduate - Research Scientist/Engineer",
-      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173600",
-      "location": "San Francisco",
-      "source": "Workday (Adobe)"
-    },
-    {
       "company": "Google",
       "title": "Research Scientist, Climate and Energy",
       "url": "https://www.google.com/about/careers/applications/jobs/results/98942829060858566-research-scientist-climate-and-energy",
@@ -225,32 +204,25 @@
       "source": "Google careers search"
     },
     {
+      "company": "ByteDance",
+      "title": "Research Scientist Graduate (AI Compute Inference Infra) - 2027 Start (PhD)",
+      "url": "https://zapply.jobs/jobs/a7e1f6f0-3bf8-48ab-918d-99412a8fafa4/",
+      "location": "Washington, US",
+      "source": "Claude web search: \"2027 Start (PhD)\" research scientist AI for Science ByteDan"
+    },
+    {
       "company": "Amphiform",
       "title": "Computational Materials Scientist for Machine-Learned Interatomic Potentials (MD/DFT)",
       "url": "https://freehire.me/jobs/computational-materials-scientist-for-machine-learned-interatomic-potentials-md-dft-in-united-energy-jobline-zr-ds2crl4q",
-      "location": "United States (listing text truncated; verify)",
-      "source": "Claude web search: quantum chemistry machine learning research scientist job Un"
+      "location": "United, US (listing is ambiguous; not verified)",
+      "source": "Claude web search: Microsoft Research AI for Science researcher United States"
     },
     {
-      "company": "Schrödinger",
-      "title": "Machine Learning Force Fields Scientist (Materials Science)",
-      "url": "https://boards.greenhouse.io/schrdinger/jobs/5025072003",
-      "location": "New York, NY",
-      "source": "Claude web search: machine learning interatomic potential research scientist jo"
-    },
-    {
-      "company": "Lila Sciences",
-      "title": "Research Scientist, Photonic Materials Discovery",
-      "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4377093009",
-      "location": "Cambridge, MA",
-      "source": "Claude web search: machine learning interatomic potential research scientist jo"
-    },
-    {
-      "company": "Lila Sciences",
-      "title": "Machine Learning Scientist I/II, Decision Making for Physical Sciences",
-      "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4116470009",
-      "location": "Cambridge, MA, USA",
-      "source": "Claude web search: machine learning interatomic potential research scientist jo"
+      "company": "ByteDance (Seed AI for Science)",
+      "title": "AI Molecular Dynamics Algorithm Researcher Graduate (Atomistic AI) - 2027 Start (PhD)",
+      "url": "https://www.indeed.com/q-ai-$145,000-%22materials-science%22-jobs.html",
+      "location": "Seattle, WA",
+      "source": "Claude web search: Microsoft Research AI for Science researcher United States"
     },
     {
       "company": "TikTok",
@@ -271,6 +243,13 @@
       "title": "Research Scientist - Neutral Atoms - Quantum AI",
       "url": "https://www.google.com/about/careers/applications/jobs/results/79694460677432006",
       "location": "Boulder, CO",
+      "source": "speedyapply 2027 AI new-grad list"
+    },
+    {
+      "company": "NVIDIA",
+      "title": "Research Scientist - AI and Systems Security - PhD New College Grad 2026",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-MA-Westford/Research-Scientist--AI-and-Systems-Security---PhD-New-College-Grad-2026_JR2025894",
+      "location": "Westford, MA +1",
       "source": "speedyapply 2027 AI new-grad list"
     },
     {
@@ -309,17 +288,17 @@
       "source": "Simplify new-grad list"
     },
     {
+      "company": "TikTok",
+      "title": "Machine Learning Engineer Graduate - E-Commerce User Growth",
+      "url": "https://lifeattiktok.com/search/7694353236283935029",
+      "location": "Seattle, WA",
+      "source": "Simplify new-grad list"
+    },
+    {
       "company": "ByteDance",
       "title": "Research Scientist",
       "url": "https://jobs.bytedance.com/en/position/7698902624389482757/detail",
       "location": "San Jose, CA",
-      "source": "Simplify new-grad list"
-    },
-    {
-      "company": "Network Bio",
-      "title": "AI Scientist",
-      "url": "https://job-boards.greenhouse.io/networkbio/jobs/5445891008",
-      "location": "Palo Alto, CA; Seattle, WA",
       "source": "Simplify new-grad list"
     },
     {
@@ -358,6 +337,13 @@
       "source": "Simplify new-grad list"
     },
     {
+      "company": "NVIDIA",
+      "title": "Deep Learning Software Engineer New Grad - Inference and Model Optimization",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928",
+      "location": "Remote in USA; United States",
+      "source": "Simplify new-grad list"
+    },
+    {
       "company": "SpaceX",
       "title": "AI Tutor",
       "url": "https://job-boards.greenhouse.io/spacexglobal/jobs/8966645002",
@@ -379,13 +365,6 @@
       "source": "Simplify new-grad list"
     },
     {
-      "company": "Oshkosh",
-      "title": "Engineer Data Science",
-      "url": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/US-MD-Hagerstown-Fountainhead/Engineer---Data-Science_R50362",
-      "location": "Hagerstown, MD",
-      "source": "Simplify new-grad list"
-    },
-    {
       "company": "Flagship Pioneering",
       "title": "AI Research Scientist",
       "url": "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8968702002",
@@ -393,5 +372,5 @@
       "source": "Simplify new-grad list"
     }
   ],
-  "last_run": "2026-12-04 20:55 UTC"
+  "last_run": "2026-12-05 08:05 UTC"
 }
