@@ -115,7 +115,7 @@ ANTHROPIC_API_KEY=... python -m scripts.update
 
 <!-- BOARD:START -->
 
-**79 open roles** · 0 new this week · 20 above your $300K line · 59 near it · last run 2026-12-05 08:05 UTC · AI spend this month $1.58 of $100
+**79 open roles** · 0 new this week · 20 above your $300K line · 59 near it · last run 2026-12-05 20:34 UTC · AI spend this month $1.97 of $100
 
 Roles the board added in the last 7 days come first; the rest follow by pay tier.
 
@@ -242,18 +242,20 @@ These passed the keyword filters but weren't screened (AI off or the monthly bud
 | SandboxAQ | [Machine Learning Scientist, Generative Molecular Design (Material Discovery)](https://jobs.ashbyhq.com/sandboxaq/8579117b-a05a-4b64-9595-58fb5e83c685) | United States | Ashby (sandboxaq) |
 | SandboxAQ | [Computational Chemist - Machine Learned Force Fields, Material Discovery](https://jobs.ashbyhq.com/sandboxaq/b33383d4-18c9-4eea-acab-6fdd713f5174) | United States | Ashby (sandboxaq) |
 | SandboxAQ | [Machine Learning Scientist - Molecular Force Fields](https://jobs.ashbyhq.com/sandboxaq/2ecf82f8-6bab-48d5-b34a-e1c745b7fc60) | United States | Ashby (sandboxaq) |
+| Adobe | [2027 University Graduate - Applied Scientist](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Applied-Scientist_R173577) | Seattle | Workday (Adobe) |
 | Google | [Research Scientist, Climate and Energy](https://www.google.com/about/careers/applications/jobs/results/98942829060858566-research-scientist-climate-and-energy) | United States | Google careers search |
 | Google | [Research Scientist, Quantum Error Correction Experiments, Quantum AI](https://www.google.com/about/careers/applications/jobs/results/141343429106770630-research-scientist-quantum-error-correction-experiments-quantum-ai) | United States | Google careers search |
 | Google | [Research Scientist, Materials and TLS, Quantum AI](https://www.google.com/about/careers/applications/jobs/results/141493043218784966-research-scientist-materials-and-tls-quantum-ai) | United States | Google careers search |
-| ByteDance | [Research Scientist Graduate (AI Compute Inference Infra) - 2027 Start (PhD)](https://zapply.jobs/jobs/a7e1f6f0-3bf8-48ab-918d-99412a8fafa4/) | Washington, US | Claude web search: "2027 Start (PhD)" research scientist AI for Science ByteDan |
-| Amphiform | [Computational Materials Scientist for Machine-Learned Interatomic Potentials (MD/DFT)](https://freehire.me/jobs/computational-materials-scientist-for-machine-learned-interatomic-potentials-md-dft-in-united-energy-jobline-zr-ds2crl4q) | United, US (listing is ambiguous; not verified) | Claude web search: Microsoft Research AI for Science researcher United States |
-| ByteDance (Seed AI for Science) | [AI Molecular Dynamics Algorithm Researcher Graduate (Atomistic AI) - 2027 Start (PhD)](https://www.indeed.com/q-ai-$145,000-%22materials-science%22-jobs.html) | Seattle, WA | Claude web search: Microsoft Research AI for Science researcher United States |
+| Applied Materials | [Physicist/Scientist, Doctorate Degree, New College Grad (Spring 2027)](https://freehire.me/jobs/physicist-scientist-doctorate-degree-new-college-grad-spring-2027-applied-materials-veetucwr) | Santa Clara, CA | Claude web search: quantum chemistry machine learning research scientist job Un |
+| Amphiform | [Computational Materials Scientist for Machine-Learned Interatomic Potentials (MD/DFT)](https://freehire.me/jobs/computational-materials-scientist-for-machine-learned-interatomic-potentials-md-dft-in-united-energy-jobline-zr-ds2crl4q) | US (listed as 'United, US'; exact city unclear) | Claude web search: quantum chemistry machine learning research scientist job Un |
+| Universal Display Corporation | [Research Scientist (machine-learned interatomic potentials)](https://www.ziprecruiter.com/Jobs/Theoretical-Computational-Chemistry/-in-Philadelphia,PA) | Philadelphia, PA | Claude web search: LLM evaluation OR post-training research scientist PhD new g |
+| Johns Hopkins Applied Physics Laboratory | [2027 PhD Graduate – Artificial Intelligence and Machine Learning (AI/ML) Research Scientist](https://jobright.ai/jobs/research-scientist-graduate-(seed---llm)---2026-start-(phd)-jobs-in-united-states) | Laurel, MD | Claude web search: LLM evaluation OR post-training research scientist PhD new g |
+| Freudenberg Home and Cleaning Solutions (Chem-Trend) | [Materials Informatics Scientist](https://workopia.io/jobs/a80ce95c8be4b3262ee7301c1212e824) | Plymouth, MI | Claude web search: materials informatics machine learning scientist job United  |
 | TikTok | [Data Scientist Graduate - TikTok Product - 2027 Start - PhD](https://lifeattiktok.com/search/7714180602812221701) | San Jose, CA | speedyapply 2027 AI new-grad list |
 | Rivian | [Early Career - AI Platform - Autonomy](https://us-careers-rivian.icims.com/jobs/37688/job) | Palo Alto, CA | speedyapply 2027 AI new-grad list |
 | Google | [Research Scientist - Neutral Atoms - Quantum AI](https://www.google.com/about/careers/applications/jobs/results/79694460677432006) | Boulder, CO | speedyapply 2027 AI new-grad list |
 | NVIDIA | [Research Scientist - AI and Systems Security - PhD New College Grad 2026](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-MA-Westford/Research-Scientist--AI-and-Systems-Security---PhD-New-College-Grad-2026_JR2025894) | Westford, MA +1 | speedyapply 2027 AI new-grad list |
 | Google | [Research Scientist - Quantum Error Correction - Quantum AI](https://www.google.com/about/careers/applications/jobs/results/80321648309215942) | Goleta, CA +3 | speedyapply 2027 AI new-grad list |
-| Lockheed Martin | [AI Research Engineer Entry Level](https://lockheedmartin.eightfold.ai/careers/job/996477907742) | Manassas, VA | speedyapply 2027 AI new-grad list |
 | SharkNinja | [Applied AI & Analytics Spring Opportunities - Jan-Jun 2027](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4713793006) | Miami, FL +2 | speedyapply 2027 AI new-grad list |
 | Lockheed Martin | [Research Scientist for Directed Energy Beam Control](https://lockheedmartin.eightfold.ai/careers/job/996476892246) | Sunnyvale, CA | speedyapply 2027 AI new-grad list |
 | ByteDance | [AI/LLM Network Software Development Engineer Graduate - High Speed Network - PhD](https://jobs.bytedance.com/en/position/7668855566150732037/detail) | Seattle, WA | Simplify new-grad list |
@@ -278,8 +280,10 @@ These passed the keyword filters but weren't screened (AI off or the monthly bud
 - Meta, Research Scientist, Systems for ML (PhD) (2026-11-21)
 - Google, Research Scientist, Science AI, Google Research (2026-11-21)
 
-<details><summary>Screened out (267)</summary>
+<details><summary>Screened out (269)</summary>
 
+- [Abaka AI, Researcher - Multimodal](https://jobs.ashbyhq.com/abaka.ai/77036e34-8a1f-4124-bbc2-03ee9a7504df/application?embed=true): Estimated $180K–$250K, below your line.
+- [Elanco, Research Scientist - Computational Protein Design](https://elanco.wd5.myworkdayjobs.com/en-US/external_career/job/Indianapolis-IN/Research-Scientist---Computational-Protein-Design_R0028227-1): Estimated $120K–$155K, below your line.
 - [Abaka AI, Researcher - Coding and Agents](https://jobs.ashbyhq.com/abaka.ai/c14c69bb-f460-48fe-aeae-e30795059ec1/application?embed=true): Estimated $180K–$260K, below your line.
 - [Abaka AI, Researcher - AI for Science](https://jobs.ashbyhq.com/abaka.ai/b98c5e70-8dc8-4879-8400-08f629b107c5/application?embed=true): Estimated $180K–$260K, below your line.
 - [Network Bio, AI Scientist](https://job-boards.greenhouse.io/networkbio/jobs/5445891008): Estimated $145K–$190K, below your line.
@@ -478,8 +482,6 @@ These passed the keyword filters but weren't screened (AI off or the monthly bud
 - [Cohere, Member of Technical Staff - Post-training (Data Infrastructure)](https://jobs.ashbyhq.com/cohere/eef82766-7e31-430f-a102-bc33a5022597): Data-pipeline engineering role (distributed processing, inference at scale) rather than research; the CA$295K-CA$535K band is a multi-level, multi-currency range, and no US figure is given.
 - [Cerebras Systems, ML Research Scientist - Inference ML](https://jobs.ashbyhq.com/cerebras/cb57dac6-84cc-4860-9732-39c60514a2ab): Requires a PhD plus 3+ years of relevant research or industry experience; no pay posted.
 - [Mistral AI, AI Scientist](https://jobs.ashbyhq.com/mistral.ai/9fc579c8-784c-4b91-bcd0-392f35d13100): Palo Alto req whose required list includes audio/speech processing experience and training large transformers in a distributed setting; speech-focused, fit 2; no pay posted.
-- [Reka, Member of Technical Staff (ML)](https://jobs.ashbyhq.com/reka/731e2ebc-2e66-458a-9962-0bc880016941): No pay posted, remote-first (US/UK/Remote) and wants a proven track record of shipping ML at scale; a new-PhD package at a ~$1B startup likely lands $200K-$290K, below the line.
-- [Liquid AI, Member of Technical Staff - ML Research Engineer, Data](https://jobs.ashbyhq.com/liquid-ai/c7251e1b-d7bf-4d03-8b9e-1382743bef2c): Requires 1+ year post-PhD (or 3+ with MS); a May 2027 graduate has 0 years; no pay posted.
 
 </details>
 

@@ -3527,5 +3527,17 @@
     "decision": "screened",
     "reason": "estimated $180K–$260K, below your line",
     "tkey": "abaka-ai|researcher-coding-and-agents"
+  },
+  "https://elanco.wd5.myworkdayjobs.com/en-US/external_career/job/Indianapolis-IN/Research-Scientist---Computational-Protein-Design_R0028227-1": {
+    "date": "2026-12-05",
+    "decision": "screened",
+    "reason": "estimated $120K–$155K, below your line",
+    "tkey": "elanco|research-scientist-computational-protein-design"
+  },
+  "https://jobs.ashbyhq.com/abaka.ai/77036e34-8a1f-4124-bbc2-03ee9a7504df?embed=true": {
+    "date": "2026-12-05",
+    "decision": "screened",
+    "reason": "estimated $180K–$250K, below your line",
+    "tkey": "abaka-ai|researcher-multimodal"
   }
 }
