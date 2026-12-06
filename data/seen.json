@@ -3539,5 +3539,17 @@
     "decision": "screened",
     "reason": "estimated $180K–$250K, below your line",
     "tkey": "abaka-ai|researcher-multimodal"
+  },
+  "https://ziprecruiter.com/Jobs/Theoretical-Computational-Chemistry/-in-Philadelphia,PA": {
+    "date": "2026-12-06",
+    "decision": "screened",
+    "reason": "estimated $125K–$165K, below your line",
+    "tkey": "universal-display-corporation|research-scientist-machine-learned-interatomic-potentials"
+  },
+  "https://jobs.ashbyhq.com/sentilink/cbe2397c-5e7a-4649-a8c0-07e5d1204e82": {
+    "date": "2026-12-06",
+    "decision": "screened",
+    "reason": "estimated $180K–$260K, below your line",
+    "tkey": "sentilink|applied-scientist-phd-new-grad"
   }
 }

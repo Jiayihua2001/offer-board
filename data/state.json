@@ -1,11 +1,11 @@
 {
-  "runs": 80,
+  "runs": 81,
   "spend": {
     "2026-10": 4.3578,
     "2026-11": 18.6748,
-    "2026-12": 1.9698
+    "2026-12": 2.3656
   },
-  "discovery_cursor": 2,
+  "discovery_cursor": 12,
   "review": [
     {
       "company": "Schrödinger",
@@ -183,13 +183,6 @@
       "source": "Ashby (sandboxaq)"
     },
     {
-      "company": "Adobe",
-      "title": "2027 University Graduate - Applied Scientist",
-      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Applied-Scientist_R173577",
-      "location": "Seattle",
-      "source": "Workday (Adobe)"
-    },
-    {
       "company": "Google",
       "title": "Research Scientist, Climate and Energy",
       "url": "https://www.google.com/about/careers/applications/jobs/results/98942829060858566-research-scientist-climate-and-energy",
@@ -212,38 +205,10 @@
     },
     {
       "company": "Applied Materials",
-      "title": "Physicist/Scientist, Doctorate Degree, New College Grad (Spring 2027)",
+      "title": "New College Grad - Physicist/Scientist, Doctorate Degree (Spring 2027)",
       "url": "https://freehire.me/jobs/physicist-scientist-doctorate-degree-new-college-grad-spring-2027-applied-materials-veetucwr",
       "location": "Santa Clara, CA",
-      "source": "Claude web search: quantum chemistry machine learning research scientist job Un"
-    },
-    {
-      "company": "Amphiform",
-      "title": "Computational Materials Scientist for Machine-Learned Interatomic Potentials (MD/DFT)",
-      "url": "https://freehire.me/jobs/computational-materials-scientist-for-machine-learned-interatomic-potentials-md-dft-in-united-energy-jobline-zr-ds2crl4q",
-      "location": "US (listed as 'United, US'; exact city unclear)",
-      "source": "Claude web search: quantum chemistry machine learning research scientist job Un"
-    },
-    {
-      "company": "Universal Display Corporation",
-      "title": "Research Scientist (machine-learned interatomic potentials)",
-      "url": "https://www.ziprecruiter.com/Jobs/Theoretical-Computational-Chemistry/-in-Philadelphia,PA",
-      "location": "Philadelphia, PA",
-      "source": "Claude web search: LLM evaluation OR post-training research scientist PhD new g"
-    },
-    {
-      "company": "Johns Hopkins Applied Physics Laboratory",
-      "title": "2027 PhD Graduate – Artificial Intelligence and Machine Learning (AI/ML) Research Scientist",
-      "url": "https://jobright.ai/jobs/research-scientist-graduate-(seed---llm)---2026-start-(phd)-jobs-in-united-states",
-      "location": "Laurel, MD",
-      "source": "Claude web search: LLM evaluation OR post-training research scientist PhD new g"
-    },
-    {
-      "company": "Freudenberg Home and Cleaning Solutions (Chem-Trend)",
-      "title": "Materials Informatics Scientist",
-      "url": "https://workopia.io/jobs/a80ce95c8be4b3262ee7301c1212e824",
-      "location": "Plymouth, MI",
-      "source": "Claude web search: materials informatics machine learning scientist job United "
+      "source": "Claude web search: LLM applied scientist PhD new grad 2027 United States"
     },
     {
       "company": "TikTok",
@@ -386,5 +351,5 @@
       "source": "Simplify new-grad list"
     }
   ],
-  "last_run": "2026-12-05 20:34 UTC"
+  "last_run": "2026-12-06 07:50 UTC"
 }
