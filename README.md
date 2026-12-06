@@ -115,13 +115,15 @@ ANTHROPIC_API_KEY=... python -m scripts.update
 
 <!-- BOARD:START -->
 
-**79 open roles** · 0 new this week · 20 above your $300K line · 59 near it · last run 2026-12-06 07:50 UTC · AI spend this month $2.37 of $100
+**80 open roles** · 1 new this week · 20 above your $300K line · 60 near it · last run 2026-12-06 20:36 UTC · AI spend this month $2.75 of $100
 
 Roles the board added in the last 7 days come first; the rest follow by pay tier.
 
 ### New this week
 
-Nothing added since Nov 29.
+| Added | Company | Role | Location | Est. year-1 pay (vs offer) | Fit | H-1B | Posted |
+|---|---|---|---|---|---|---|---|
+| Dec 6 | ByteDance / TikTok (Global Frontier Tech Recruitment Program) | [Research Scientist - Quantum Chemistry - 2027 Start (PhD)](https://www.glassdoor.com/Job/research-scientist-phd-jobs-SRCH_KO0,22.htm) | San Jose, CA | $220K–$330K (-8%) | ●●●● | sponsors |  |
 
 ### Above your offer line
 
@@ -245,7 +247,9 @@ These passed the keyword filters but weren't screened (AI off or the monthly bud
 | Google | [Research Scientist, Climate and Energy](https://www.google.com/about/careers/applications/jobs/results/98942829060858566-research-scientist-climate-and-energy) | United States | Google careers search |
 | Google | [Research Scientist, Quantum Error Correction Experiments, Quantum AI](https://www.google.com/about/careers/applications/jobs/results/141343429106770630-research-scientist-quantum-error-correction-experiments-quantum-ai) | United States | Google careers search |
 | Google | [Research Scientist, Materials and TLS, Quantum AI](https://www.google.com/about/careers/applications/jobs/results/141493043218784966-research-scientist-materials-and-tls-quantum-ai) | United States | Google careers search |
-| Applied Materials | [New College Grad - Physicist/Scientist, Doctorate Degree (Spring 2027)](https://freehire.me/jobs/physicist-scientist-doctorate-degree-new-college-grad-spring-2027-applied-materials-veetucwr) | Santa Clara, CA | Claude web search: LLM applied scientist PhD new grad 2027 United States |
+| Adobe | [2027 University Graduate - Applied Scientist](https://zapply.jobs/jobs/c5a29c6a-30bc-48a9-a49f-45d681a8b58c/) | Seattle, WA | Claude web search: Snap OR Adobe OR Netflix research scientist PhD 2027 |
+| Johns Hopkins Applied Physics Laboratory | [2027 PhD Graduate - Artificial Intelligence and Machine Learning (AI/ML) Research Scientist](https://jobright.ai/jobs/research-scientist-graduate-(seed---llm)---2026-start-(phd)-jobs-in-united-states) | Laurel, MD | Claude web search: LLM evaluation OR post-training research scientist PhD new g |
+| Flagship Pioneering | [Machine Learning Scientist, Large Language Models for Materials](https://www.linkedin.com/jobs/phd-machine-learning-jobs) | Cambridge, MA | Claude web search: materials informatics machine learning scientist job United  |
 | TikTok | [Data Scientist Graduate - TikTok Product - 2027 Start - PhD](https://lifeattiktok.com/search/7714180602812221701) | San Jose, CA | speedyapply 2027 AI new-grad list |
 | Rivian | [Early Career - AI Platform - Autonomy](https://us-careers-rivian.icims.com/jobs/37688/job) | Palo Alto, CA | speedyapply 2027 AI new-grad list |
 | Google | [Research Scientist - Neutral Atoms - Quantum AI](https://www.google.com/about/careers/applications/jobs/results/79694460677432006) | Boulder, CO | speedyapply 2027 AI new-grad list |

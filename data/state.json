@@ -1,11 +1,11 @@
 {
-  "runs": 81,
+  "runs": 82,
   "spend": {
     "2026-10": 4.3578,
     "2026-11": 18.6748,
-    "2026-12": 2.3656
+    "2026-12": 2.7509
   },
-  "discovery_cursor": 12,
+  "discovery_cursor": 1,
   "review": [
     {
       "company": "Schrödinger",
@@ -204,11 +204,25 @@
       "source": "Google careers search"
     },
     {
-      "company": "Applied Materials",
-      "title": "New College Grad - Physicist/Scientist, Doctorate Degree (Spring 2027)",
-      "url": "https://freehire.me/jobs/physicist-scientist-doctorate-degree-new-college-grad-spring-2027-applied-materials-veetucwr",
-      "location": "Santa Clara, CA",
-      "source": "Claude web search: LLM applied scientist PhD new grad 2027 United States"
+      "company": "Adobe",
+      "title": "2027 University Graduate - Applied Scientist",
+      "url": "https://zapply.jobs/jobs/c5a29c6a-30bc-48a9-a49f-45d681a8b58c/",
+      "location": "Seattle, WA",
+      "source": "Claude web search: Snap OR Adobe OR Netflix research scientist PhD 2027"
+    },
+    {
+      "company": "Johns Hopkins Applied Physics Laboratory",
+      "title": "2027 PhD Graduate - Artificial Intelligence and Machine Learning (AI/ML) Research Scientist",
+      "url": "https://jobright.ai/jobs/research-scientist-graduate-(seed---llm)---2026-start-(phd)-jobs-in-united-states",
+      "location": "Laurel, MD",
+      "source": "Claude web search: LLM evaluation OR post-training research scientist PhD new g"
+    },
+    {
+      "company": "Flagship Pioneering",
+      "title": "Machine Learning Scientist, Large Language Models for Materials",
+      "url": "https://www.linkedin.com/jobs/phd-machine-learning-jobs",
+      "location": "Cambridge, MA",
+      "source": "Claude web search: materials informatics machine learning scientist job United "
     },
     {
       "company": "TikTok",
@@ -351,5 +365,5 @@
       "source": "Simplify new-grad list"
     }
   ],
-  "last_run": "2026-12-06 07:50 UTC"
+  "last_run": "2026-12-06 20:36 UTC"
 }

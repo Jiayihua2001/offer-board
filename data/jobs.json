@@ -2430,5 +2430,33 @@
     "last_open": "2026-12-06",
     "check_failures": 0,
     "stale": false
+  },
+  {
+    "company": "ByteDance / TikTok (Global Frontier Tech Recruitment Program)",
+    "role": "Research Scientist - Quantum Chemistry - 2027 Start (PhD)",
+    "est": [
+      220,
+      330
+    ],
+    "id": "bytedance-tiktok-global--research-scientist-quantum-chemi-65e573",
+    "track": "science",
+    "location": "San Jose, CA",
+    "base": "Pay not listed in the posting",
+    "fit": 4,
+    "why": "Quantum chemistry and computational materials work align with the candidate's lead development of GAtor 2.0, which uses ML interatomic potentials (UMA, MACE, AIMNet2) for crystal structure prediction, and their large-scale Slurm/MPI computing experience. Strong PyTorch and ML skills also suit ML-driven simulation research.",
+    "caveat": "The posting text was unavailable, so the role scope, sponsorship policy, and pay are unverified. The estimate is based on typical ByteDance PhD new-grad research scientist pay in the Bay Area, and the 2027 start date suits a May 2027 graduation.",
+    "posted": "",
+    "source": "Claude web search: LLM evaluation OR post-training research scientist PhD new g",
+    "url": "https://www.glassdoor.com/Job/research-scientist-phd-jobs-SRCH_KO0,22.htm",
+    "visa": [
+      "yes",
+      "Files H-1B petitions regularly (public Department of Labor data)."
+    ],
+    "ats": null,
+    "added": "2026-12-06",
+    "first_seen": "2026-12-06",
+    "last_checked": "2026-12-06",
+    "last_open": "2026-12-06",
+    "check_failures": 0
   }
 ]
