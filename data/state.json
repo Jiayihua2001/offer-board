@@ -1,11 +1,11 @@
 {
-  "runs": 85,
+  "runs": 86,
   "spend": {
     "2026-10": 4.3578,
     "2026-11": 18.6748,
-    "2026-12": 3.8988
+    "2026-12": 4.2866
   },
-  "discovery_cursor": 10,
+  "discovery_cursor": 20,
   "review": [
     {
       "company": "Schrödinger",
@@ -75,6 +75,13 @@
       "title": "Scientist II/ Senior ML Scientist,  Multimodal Scientific Data Extraction & Understanding",
       "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4477297009",
       "location": "Cambridge, MA USA; San Francisco, CA USA",
+      "source": "Greenhouse (lilasciences)"
+    },
+    {
+      "company": "Lila Sciences",
+      "title": "Senior Research Associate/ Associate Scientist, Vacuum Synthesis",
+      "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4535355009",
+      "location": "Cambridge, MA USA",
       "source": "Greenhouse (lilasciences)"
     },
     {
@@ -169,13 +176,6 @@
       "source": "Ashby (sandboxaq)"
     },
     {
-      "company": "Mistral AI",
-      "title": "AI Deployment Strategist, Physics, Palo Alto",
-      "url": "https://jobs.ashbyhq.com/mistral.ai/196d6d6c-94fc-4bea-af95-0f410da90ff7",
-      "location": "Palo Alto",
-      "source": "Ashby (mistral.ai)"
-    },
-    {
       "company": "Google",
       "title": "Research Scientist, Climate and Energy",
       "url": "https://www.google.com/about/careers/applications/jobs/results/98942829060858566-research-scientist-climate-and-energy",
@@ -197,32 +197,18 @@
       "source": "Google careers search"
     },
     {
-      "company": "Applied Materials",
-      "title": "Physicist/Scientist, Doctorate Degree, New College Grad (Spring 2027)",
-      "url": "https://freehire.me/jobs/physicist-scientist-doctorate-degree-new-college-grad-spring-2027-applied-materials-veetucwr",
-      "location": "Santa Clara, CA",
-      "source": "Claude web search: AI for materials discovery research scientist new grad PhD 2"
+      "company": "TikTok",
+      "title": "Agent Evaluation & Evolution Researcher Graduate (AML-Ark-US) - 2027 Start (PhD)",
+      "url": "https://career.virginia.edu/jobs/tiktok-inc-agent-evaluation-evolution-researcher-graduate-aml-ark-us-2027-start-phd/",
+      "location": "San Jose, CA (Seattle, WA also listed)",
+      "source": "Claude web search: LLM evaluation OR post-training research scientist PhD new g"
     },
     {
-      "company": "Amphiform",
-      "title": "Computational Materials Scientist for Machine-Learned Interatomic Potentials (MD/DFT)",
-      "url": "https://freehire.me/jobs/computational-materials-scientist-for-machine-learned-interatomic-potentials-md-dft-in-united-energy-jobline-zr-ds2crl4q",
-      "location": "United, US (as listed)",
-      "source": "Claude web search: AI for materials discovery research scientist new grad PhD 2"
-    },
-    {
-      "company": "ByteDance",
-      "title": "Research Scientist Graduate (AI Compute Inference Infra) - 2027 Start (PhD)",
-      "url": "https://zapply.jobs/jobs/a7e1f6f0-3bf8-48ab-918d-99412a8fafa4/",
-      "location": "Washington (state; Seattle area likely)",
-      "source": "Claude web search: \"2027 Start (PhD)\" research scientist AI for Science ByteDan"
-    },
-    {
-      "company": "Radical AI",
-      "title": "AI Research Scientist - Agentic Systems",
-      "url": "https://jobright.ai/jobs/info/68cd78e9b2a74e1837ed747e",
-      "location": "New York, NY",
-      "source": "Claude web search: agentic AI for science research scientist job United States"
+      "company": "Freudenberg Home and Cleaning Solutions (ChemTrend)",
+      "title": "Materials Informatics Scientist",
+      "url": "https://workopia.io/jobs/a80ce95c8be4b3262ee7301c1212e824",
+      "location": "Plymouth, MI, US (hybrid)",
+      "source": "Claude web search: materials informatics machine learning scientist job United "
     },
     {
       "company": "TikTok",
@@ -243,6 +229,13 @@
       "title": "Research Scientist - Neutral Atoms - Quantum AI",
       "url": "https://www.google.com/about/careers/applications/jobs/results/79694460677432006",
       "location": "Boulder, CO",
+      "source": "speedyapply 2027 AI new-grad list"
+    },
+    {
+      "company": "AstraZeneca",
+      "title": "Research and Development - R&D Graduate programme - Data Sciences & AI - US - Gaithersburg - MD",
+      "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/careers/job/US---Gaithersburg---MD/Research-and-Development--R-D--Graduate-programme---Data-Sciences---AI---US---Gaithersburg--MD_R-265959",
+      "location": "Gaithersburg, MD",
       "source": "speedyapply 2027 AI new-grad list"
     },
     {
@@ -337,5 +330,5 @@
       "source": "Simplify new-grad list"
     }
   ],
-  "last_run": "2026-12-08 11:07 UTC"
+  "last_run": "2026-12-08 23:39 UTC"
 }

@@ -795,7 +795,7 @@
     "first_seen": "2026-10-26",
     "last_checked": "2026-12-08",
     "last_open": "2026-12-08",
-    "check_failures": 0,
+    "check_failures": 1,
     "stale": false
   },
   {
@@ -2490,6 +2490,7 @@
     "first_seen": "2026-12-08",
     "last_checked": "2026-12-08",
     "last_open": "2026-12-08",
-    "check_failures": 0
+    "check_failures": 0,
+    "stale": false
   }
 ]

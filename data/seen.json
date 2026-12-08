@@ -3617,5 +3617,23 @@
     "decision": "screened",
     "reason": "estimated $210K–$260K, below your line",
     "tkey": "adobe|research-scientist-engineer"
+  },
+  "https://jobs.ashbyhq.com/mistral.ai/196d6d6c-94fc-4bea-af95-0f410da90ff7": {
+    "date": "2026-12-08",
+    "decision": "screened",
+    "reason": "needs more experience than a new PhD",
+    "tkey": "mistral-ai|ai-deployment-strategist-physics-palo-alto"
+  },
+  "https://astrazeneca.wd3.myworkdayjobs.com/en-US/careers/job/US---Cambridge-Kendall-SQ---MA/Research-and-Development--R-D--Graduate-programme---Data-Sciences---AI---US---Cambridge--MA_R-265958": {
+    "date": "2026-12-08",
+    "decision": "screened",
+    "reason": "estimated $150K–$200K, below your line",
+    "tkey": "astrazeneca|research-and-development-r-d-graduate-programme-data-sciences-ai-us-cambridge-ma"
+  },
+  "https://rollsroyce.wd3.myworkdayjobs.com/Intern_Graduate/job/Indianapolis/Junior-Machine-Learning-Engineering_JR6160142": {
+    "date": "2026-12-08",
+    "decision": "screened",
+    "reason": "estimated $110K–$140K, below your line",
+    "tkey": "rolls-royce|junior-machine-learning-engineer"
   }
 }
