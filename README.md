@@ -115,7 +115,7 @@ ANTHROPIC_API_KEY=... python -m scripts.update
 
 <!-- BOARD:START -->
 
-**80 open roles** · 1 new this week · 20 above your $300K line · 60 near it · last run 2026-12-07 08:33 UTC · AI spend this month $3.14 of $100
+**80 open roles** · 1 new this week · 20 above your $300K line · 60 near it · last run 2026-12-08 02:05 UTC · AI spend this month $3.53 of $100
 
 Roles the board added in the last 7 days come first; the rest follow by pay tier.
 
@@ -222,7 +222,6 @@ These passed the keyword filters but weren't screened (AI off or the monthly bud
 | Schrödinger | [Computational Chemist](https://job-boards.greenhouse.io/schrdinger/jobs/8045317003) | New York; Cambridge, MA; San Diego; Portland | Greenhouse (schrdinger) |
 | Schrödinger | [Computational Chemist, Target Druggability and Structure-Based Design](https://job-boards.greenhouse.io/schrdinger/jobs/8045314003) | New York; Cambridge, MA; San Diego; Portland | Greenhouse (schrdinger) |
 | Schrödinger | [Computational Materials Scientist, Atomic Layer Processing and Chemical Reactivity](https://job-boards.greenhouse.io/schrdinger/jobs/8086074003) | New York; Portland | Greenhouse (schrdinger) |
-| Samsung Semiconductor | [Vice President, Architecture Research Lab ](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208431003) | San Jose, California, United States | Greenhouse (samsungsemiconductor) |
 | Lila Sciences | [Machine Learning Research Scientist, Open-Endedness](https://job-boards.greenhouse.io/lilasciences/jobs/4215959009) | San Francisco, CA USA | Greenhouse (lilasciences) |
 | Lila Sciences | [Machine Learning Scientist, Protein Design](https://job-boards.greenhouse.io/lilasciences/jobs/4505107009) | San Francisco, CA USA | Greenhouse (lilasciences) |
 | Lila Sciences | [Member of Technical Staff, AI Security](https://job-boards.greenhouse.io/lilasciences/jobs/4403714009) | Cambridge, MA USA | Greenhouse (lilasciences) |
@@ -237,25 +236,23 @@ These passed the keyword filters but weren't screened (AI off or the monthly bud
 | OpenAI | [Research Engineer / Research Scientist, Life Sciences](https://jobs.ashbyhq.com/openai/445b8437-ce19-4344-8cd8-fafab39dda80) | San Francisco | Ashby (openai) |
 | Achira | [Machine Learning Research Engineer (MLRE) - GPUs](https://jobs.ashbyhq.com/achira/f7893ad8-8da1-4ae3-b56b-151feb17d324) | San Francisco Office | Ashby (achira) |
 | Achira | [Machine Learning Research Engineer (MLRE) - Workflows/Systems](https://jobs.ashbyhq.com/achira/bb70d7b1-6da0-4271-85b6-caec85254dea) | San Francisco Office | Ashby (achira) |
+| Achira | [Machine Learning Research Engineer (MLRE) — Data](https://jobs.ashbyhq.com/achira/9cfb0ced-5b1a-4e2c-b4a4-5b0c4cb0675f) | San Francisco Office | Ashby (achira) |
 | Achira | [Machine Learning Research Scientist (MLRS) - AI for Chemistry ](https://jobs.ashbyhq.com/achira/498866ec-90a2-4240-81f0-d180d6335ed0) | San Francisco Office | Ashby (achira) |
-| Achira | [Machine Learning Research Engineer (MLRE) — Data](https://jobs.ashbyhq.com/achira/b555c17a-789e-445c-95e4-dd1ebf83f0d6) | San Francisco Office | Ashby (achira) |
 | Chai Discovery | [Scientist, Protein Design](https://jobs.ashbyhq.com/chaidiscovery/9cc94a28-cac9-48a4-a44c-685a870b6288) | San Francisco office | Ashby (chaidiscovery) |
 | SandboxAQ | [Machine Learning Scientist – Generative Molecular Design](https://jobs.ashbyhq.com/sandboxaq/f6d8bdb1-75e5-4abe-94ea-285a7c2aa359) | United States | Ashby (sandboxaq) |
 | SandboxAQ | [Machine Learning Scientist, Generative Molecular Design (Material Discovery)](https://jobs.ashbyhq.com/sandboxaq/8579117b-a05a-4b64-9595-58fb5e83c685) | United States | Ashby (sandboxaq) |
 | SandboxAQ | [Computational Chemist - Machine Learned Force Fields, Material Discovery](https://jobs.ashbyhq.com/sandboxaq/b33383d4-18c9-4eea-acab-6fdd713f5174) | United States | Ashby (sandboxaq) |
 | SandboxAQ | [Machine Learning Scientist - Molecular Force Fields](https://jobs.ashbyhq.com/sandboxaq/2ecf82f8-6bab-48d5-b34a-e1c745b7fc60) | United States | Ashby (sandboxaq) |
-| NVIDIA | [Research Scientist, AI and Systems Security - PhD New College Grad 2026](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-MA-Westford/Research-Scientist--AI-and-Systems-Security---PhD-New-College-Grad-2026_JR2025894) | 2 Locations | Workday (NVIDIA) |
+| NVIDIA | [Deep Learning Software Engineer, Inference and Model Optimization - New College Grad 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928) | 2 Locations | Workday (NVIDIA) |
 | Google | [Research Scientist, Climate and Energy](https://www.google.com/about/careers/applications/jobs/results/98942829060858566-research-scientist-climate-and-energy) | United States | Google careers search |
 | Google | [Research Scientist, Quantum Error Correction Experiments, Quantum AI](https://www.google.com/about/careers/applications/jobs/results/141343429106770630-research-scientist-quantum-error-correction-experiments-quantum-ai) | United States | Google careers search |
 | Google | [Research Scientist, Materials and TLS, Quantum AI](https://www.google.com/about/careers/applications/jobs/results/141493043218784966-research-scientist-materials-and-tls-quantum-ai) | United States | Google careers search |
-| Amphiform | [Computational Materials Scientist for Machine-Learned Interatomic Potentials (MD/DFT)](https://freehire.me/jobs/computational-materials-scientist-for-machine-learned-interatomic-potentials-md-dft-in-united-energy-jobline-zr-ds2crl4q) | Listed as 'United, US' (unclear) | Claude web search: crystal structure prediction machine learning job |
-| Google DeepMind | [Research Scientist, Deep Learning, DeepMind](https://www.google.com/about/careers/applications/jobs/results/132522703104942790-research-scientist/) | Mountain View, CA, USA | Claude web search: research scientist PhD university graduate 2027 machine lear |
-| Applied Materials | [Physicist/Scientist, Doctorate Degree, New College Grad (Spring 2027)](https://zapply.jobs/jobs/801c691c-b56c-4e91-8ae8-921974385b5d/) | CA (city not stated in listing) | Claude web search: agentic AI for science research scientist job United States |
-| Radical AI | [AI Research Scientist - Agentic Systems](https://jobright.ai/jobs/info/68cd78e9b2a74e1837ed747e) | New York, NY | Claude web search: agentic AI for science research scientist job United States |
+| Amphiform | [Computational Materials Scientist for Machine-Learned Interatomic Potentials (MD/DFT)](https://freehire.me/jobs/computational-materials-scientist-for-machine-learned-interatomic-potentials-md-dft-in-united-energy-jobline-zr-ds2crl4q) | Unverified (listing truncated at 'United') | Claude web search: Microsoft Research AI for Science researcher United States |
+| Adobe | [2027 University Graduate - Applied Scientist](https://zapply.jobs/jobs/c5a29c6a-30bc-48a9-a49f-45d681a8b58c/) | Seattle, WA | Claude web search: Snap OR Adobe OR Netflix research scientist PhD 2027 |
+| Freudenberg Home and Cleaning Solutions | [Materials Informatics Scientist](https://workopia.io/jobs/a80ce95c8be4b3262ee7301c1212e824) | Plymouth, MI | Claude web search: materials informatics machine learning scientist job United  |
 | TikTok | [Data Scientist Graduate - TikTok Product - 2027 Start - PhD](https://lifeattiktok.com/search/7714180602812221701) | San Jose, CA | speedyapply 2027 AI new-grad list |
 | Rivian | [Early Career - AI Platform - Autonomy](https://us-careers-rivian.icims.com/jobs/37688/job) | Palo Alto, CA | speedyapply 2027 AI new-grad list |
 | Google | [Research Scientist - Neutral Atoms - Quantum AI](https://www.google.com/about/careers/applications/jobs/results/79694460677432006) | Boulder, CO | speedyapply 2027 AI new-grad list |
-| Google | [Research Scientist - Quantum Error Correction - Quantum AI](https://www.google.com/about/careers/applications/jobs/results/80321648309215942) | Goleta, CA +3 | speedyapply 2027 AI new-grad list |
 | SharkNinja | [Applied AI & Analytics Spring Opportunities - Jan-Jun 2027](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4713793006) | Miami, FL +2 | speedyapply 2027 AI new-grad list |
 | Lockheed Martin | [Research Scientist for Directed Energy Beam Control](https://lockheedmartin.eightfold.ai/careers/job/996476892246) | Sunnyvale, CA | speedyapply 2027 AI new-grad list |
 | ByteDance | [AI/LLM Network Software Development Engineer Graduate - High Speed Network - PhD](https://jobs.bytedance.com/en/position/7668855566150732037/detail) | Seattle, WA | Simplify new-grad list |
@@ -266,20 +263,19 @@ These passed the keyword filters but weren't screened (AI off or the monthly bud
 | Qualcomm | [Machine Learning Compiler Engineer - Machine Learning Engineering](https://qualcomm.eightfold.ai/careers/job/446722177119) | Austin, TX; Raleigh, NC; NYC; San Diego, CA | Simplify new-grad list |
 | Atoms | [AI Researcher New Grad](https://job-boards.greenhouse.io/atoms/jobs/8948841002) | SF; Mountain View, CA | Simplify new-grad list |
 | X Development | [AI/ML Engineer & Applied Researcher - Early Stage Projects](https://x.company/careers/8959513002?gh_jid=8959513002) | Mountain View, CA | Simplify new-grad list |
-| NVIDIA | [Deep Learning Software Engineer New Grad - Inference and Model Optimization](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928) | Remote in USA; United States | Simplify new-grad list |
 | SpaceX | [AI Tutor](https://job-boards.greenhouse.io/spacexglobal/jobs/8966645002) | Remote in USA; Remote in UK; Remote in Australia; Remote in Canada | Simplify new-grad list |
-| SpaceX | [AI Tutor – Math](https://job-boards.greenhouse.io/spacexglobal/jobs/8966555002) | Remote in India; Remote in USA; Remote in UK; Remote in Australia; Remote in Canada | Simplify new-grad list |
-| SpaceX | [AI Tutor – Applied Math](https://job-boards.greenhouse.io/spacexglobal/jobs/8968065002) | Remote in India; Remote in USA; Remote in UK; Remote in Australia; Remote in Canada | Simplify new-grad list |
 | Flagship Pioneering | [AI Research Scientist](https://boards.greenhouse.io/flagshippioneeringinc/jobs/8968702002) | Cambridge, MA | Simplify new-grad list |
 
 ### Closed recently
 
 - xAI (SpaceXSI), Mid-training (2026-12-01)
 - xAI (SpaceXSI), Post-Training and RL (2026-12-01)
-- Google Research, Research Scientist, Science AI (2026-11-23)
 
-<details><summary>Screened out (272)</summary>
+<details><summary>Screened out (275)</summary>
 
+- [AstraZeneca, Research and Development Graduate Programme - R&D - Data Sciences & AI](https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Cambridge-Kendall-SQ---MA/Research-and-Development--R-D--Graduate-programme---Data-Sciences---AI---US---Cambridge--MA_R-265958): Estimated $160K–$205K, below your line.
+- [Adobe, Research Scientist New Grad](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist_R173587): Estimated $200K–$260K, below your line.
+- [NVIDIA, Research Scientist, AI and Systems Security - PhD New College Grad 2026](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-MA-Westford/Research-Scientist--AI-and-Systems-Security---PhD-New-College-Grad-2026_JR2025894): Estimated $200K–$280K, below your line.
 - [Allen Institute for AI (Ai2), Research Scientist, Agents for Science](https://www.diversityinresearch.careers/job/1952026/research-scientist-agents-for-science/?TrackID=1): Estimated $170K–$230K, below your line.
 - [SentiLink, Applied Scientist, PhD New Grad](https://jobs.ashbyhq.com/sentilink/cbe2397c-5e7a-4649-a8c0-07e5d1204e82): Estimated $180K–$260K, below your line.
 - [Universal Display Corporation, Research Scientist (Machine-Learned Interatomic Potentials)](https://www.ziprecruiter.com/Jobs/Theoretical-Computational-Chemistry/-in-Philadelphia,PA): Estimated $125K–$165K, below your line.
@@ -477,9 +473,6 @@ These passed the keyword filters but weren't screened (AI off or the monthly bud
 - [Adobe, 2026 University Graduate - Research Scientist/Engineer](https://adobe.wd5.myworkdayjobs.com/external_university): Targeted PhDs graduating Dec 2026-Jun 2027 but Built In shows it removed on 2026-01-30 and it is not on Adobe's experienced board (university board API returns 403); posted base $120,700-$238,600, below the line anyway. Watch for a '2027 University Graduate' repost.
 - [Adobe, Research Engineer (Adobe Research, Seattle)](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/Research-Engineer_R166886): Posted base $120,700-$238,600 ($146,300-$211,850 in Washington); est. $180K-$270K total, below the line; model-compression focus.
 - [Salesforce, Research Scientist - Salesforce AI Research](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---Palo-Alto/Research-Scientist---Salesforce-AI-Research_JR214107-1): Open (Palo Alto/SF) and PhD-friendly, but the posted $117,200-$313,700 base is a multi-level band; a new-grad MTS offer typically lands ~$180K-$220K base, est. $230K-$290K total, below the line.
-- [Netflix, AI Research Scientist 4/5 - Generative Models, Recommender Systems](https://explore.jobs.netflix.net/careers/job/790318859750): Pays $300K-$537K all-cash but asks for a 'seasoned' L4/L5 scientist with post-training expertise; Netflix lists no new-grad research roles.
-- [Snap, Research Scientist, Research](https://careers.snap.com/job?id=R0044935): Open (posted 2026-10-14, Bellevue/LA), PhD with no years bar, but Zone A base is $173K-$259K plus RSUs, est. $230K-$290K total, right at the line, and it is generative search/ranking/personalization work (fit 2).
-- [Cohere, Senior Research Engineer - Safety Tooling and Data](https://jobs.ashbyhq.com/cohere/2d4d224f-94d4-40ce-88d5-5d340bc0da4e): Senior title; Cohere is not on the science-company exception list. All of Cohere's US research reqs are senior/staff or 5+ years.
 
 </details>
 

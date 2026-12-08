@@ -3563,5 +3563,29 @@
     "decision": "screened",
     "reason": "estimated $170K–$230K, below your line",
     "tkey": "allen-institute-for-ai-ai2|research-scientist-agents-for-science"
+  },
+  "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-MA-Westford/Research-Scientist--AI-and-Systems-Security---PhD-New-College-Grad-2026_JR2025894": {
+    "date": "2026-12-08",
+    "decision": "screened",
+    "reason": "estimated $200K–$280K, below your line",
+    "tkey": "nvidia|research-scientist-ai-and-systems-security-phd-new-college-grad-2026"
+  },
+  "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100692": {
+    "date": "2026-12-08",
+    "decision": "screened",
+    "reason": "estimated $120K–$160K, below your line",
+    "tkey": "wsp|data-scientist-data-science"
+  },
+  "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist_R173587": {
+    "date": "2026-12-08",
+    "decision": "screened",
+    "reason": "estimated $200K–$260K, below your line",
+    "tkey": "adobe|research-scientist-new-grad"
+  },
+  "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Cambridge-Kendall-SQ---MA/Research-and-Development--R-D--Graduate-programme---Data-Sciences---AI---US---Cambridge--MA_R-265958": {
+    "date": "2026-12-08",
+    "decision": "screened",
+    "reason": "estimated $160K–$205K, below your line",
+    "tkey": "astrazeneca|research-and-development-graduate-programme-r-d-data-sciences-ai"
   }
 }

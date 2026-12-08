@@ -1,11 +1,11 @@
 {
-  "runs": 83,
+  "runs": 84,
   "spend": {
     "2026-10": 4.3578,
     "2026-11": 18.6748,
-    "2026-12": 3.1425
+    "2026-12": 3.5253
   },
-  "discovery_cursor": 11,
+  "discovery_cursor": 0,
   "review": [
     {
       "company": "Schrödinger",
@@ -27,13 +27,6 @@
       "url": "https://job-boards.greenhouse.io/schrdinger/jobs/8086074003",
       "location": "New York; Portland",
       "source": "Greenhouse (schrdinger)"
-    },
-    {
-      "company": "Samsung Semiconductor",
-      "title": "Vice President, Architecture Research Lab ",
-      "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208431003",
-      "location": "San Jose, California, United States",
-      "source": "Greenhouse (samsungsemiconductor)"
     },
     {
       "company": "Lila Sciences",
@@ -135,15 +128,15 @@
     },
     {
       "company": "Achira",
-      "title": "Machine Learning Research Scientist (MLRS) - AI for Chemistry ",
-      "url": "https://jobs.ashbyhq.com/achira/498866ec-90a2-4240-81f0-d180d6335ed0",
+      "title": "Machine Learning Research Engineer (MLRE) — Data",
+      "url": "https://jobs.ashbyhq.com/achira/9cfb0ced-5b1a-4e2c-b4a4-5b0c4cb0675f",
       "location": "San Francisco Office",
       "source": "Ashby (achira)"
     },
     {
       "company": "Achira",
-      "title": "Machine Learning Research Engineer (MLRE) — Data",
-      "url": "https://jobs.ashbyhq.com/achira/b555c17a-789e-445c-95e4-dd1ebf83f0d6",
+      "title": "Machine Learning Research Scientist (MLRS) - AI for Chemistry ",
+      "url": "https://jobs.ashbyhq.com/achira/498866ec-90a2-4240-81f0-d180d6335ed0",
       "location": "San Francisco Office",
       "source": "Ashby (achira)"
     },
@@ -184,8 +177,8 @@
     },
     {
       "company": "NVIDIA",
-      "title": "Research Scientist, AI and Systems Security - PhD New College Grad 2026",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-MA-Westford/Research-Scientist--AI-and-Systems-Security---PhD-New-College-Grad-2026_JR2025894",
+      "title": "Deep Learning Software Engineer, Inference and Model Optimization - New College Grad 2027",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928",
       "location": "2 Locations",
       "source": "Workday (NVIDIA)"
     },
@@ -214,29 +207,22 @@
       "company": "Amphiform",
       "title": "Computational Materials Scientist for Machine-Learned Interatomic Potentials (MD/DFT)",
       "url": "https://freehire.me/jobs/computational-materials-scientist-for-machine-learned-interatomic-potentials-md-dft-in-united-energy-jobline-zr-ds2crl4q",
-      "location": "Listed as 'United, US' (unclear)",
-      "source": "Claude web search: crystal structure prediction machine learning job"
+      "location": "Unverified (listing truncated at 'United')",
+      "source": "Claude web search: Microsoft Research AI for Science researcher United States"
     },
     {
-      "company": "Google DeepMind",
-      "title": "Research Scientist, Deep Learning, DeepMind",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/132522703104942790-research-scientist/",
-      "location": "Mountain View, CA, USA",
-      "source": "Claude web search: research scientist PhD university graduate 2027 machine lear"
+      "company": "Adobe",
+      "title": "2027 University Graduate - Applied Scientist",
+      "url": "https://zapply.jobs/jobs/c5a29c6a-30bc-48a9-a49f-45d681a8b58c/",
+      "location": "Seattle, WA",
+      "source": "Claude web search: Snap OR Adobe OR Netflix research scientist PhD 2027"
     },
     {
-      "company": "Applied Materials",
-      "title": "Physicist/Scientist, Doctorate Degree, New College Grad (Spring 2027)",
-      "url": "https://zapply.jobs/jobs/801c691c-b56c-4e91-8ae8-921974385b5d/",
-      "location": "CA (city not stated in listing)",
-      "source": "Claude web search: agentic AI for science research scientist job United States"
-    },
-    {
-      "company": "Radical AI",
-      "title": "AI Research Scientist - Agentic Systems",
-      "url": "https://jobright.ai/jobs/info/68cd78e9b2a74e1837ed747e",
-      "location": "New York, NY",
-      "source": "Claude web search: agentic AI for science research scientist job United States"
+      "company": "Freudenberg Home and Cleaning Solutions",
+      "title": "Materials Informatics Scientist",
+      "url": "https://workopia.io/jobs/a80ce95c8be4b3262ee7301c1212e824",
+      "location": "Plymouth, MI",
+      "source": "Claude web search: materials informatics machine learning scientist job United "
     },
     {
       "company": "TikTok",
@@ -257,13 +243,6 @@
       "title": "Research Scientist - Neutral Atoms - Quantum AI",
       "url": "https://www.google.com/about/careers/applications/jobs/results/79694460677432006",
       "location": "Boulder, CO",
-      "source": "speedyapply 2027 AI new-grad list"
-    },
-    {
-      "company": "Google",
-      "title": "Research Scientist - Quantum Error Correction - Quantum AI",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/80321648309215942",
-      "location": "Goleta, CA +3",
       "source": "speedyapply 2027 AI new-grad list"
     },
     {
@@ -337,31 +316,10 @@
       "source": "Simplify new-grad list"
     },
     {
-      "company": "NVIDIA",
-      "title": "Deep Learning Software Engineer New Grad - Inference and Model Optimization",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928",
-      "location": "Remote in USA; United States",
-      "source": "Simplify new-grad list"
-    },
-    {
       "company": "SpaceX",
       "title": "AI Tutor",
       "url": "https://job-boards.greenhouse.io/spacexglobal/jobs/8966645002",
       "location": "Remote in USA; Remote in UK; Remote in Australia; Remote in Canada",
-      "source": "Simplify new-grad list"
-    },
-    {
-      "company": "SpaceX",
-      "title": "AI Tutor – Math",
-      "url": "https://job-boards.greenhouse.io/spacexglobal/jobs/8966555002",
-      "location": "Remote in India; Remote in USA; Remote in UK; Remote in Australia; Remote in Canada",
-      "source": "Simplify new-grad list"
-    },
-    {
-      "company": "SpaceX",
-      "title": "AI Tutor – Applied Math",
-      "url": "https://job-boards.greenhouse.io/spacexglobal/jobs/8968065002",
-      "location": "Remote in India; Remote in USA; Remote in UK; Remote in Australia; Remote in Canada",
       "source": "Simplify new-grad list"
     },
     {
@@ -372,5 +330,5 @@
       "source": "Simplify new-grad list"
     }
   ],
-  "last_run": "2026-12-07 08:33 UTC"
+  "last_run": "2026-12-08 02:05 UTC"
 }
