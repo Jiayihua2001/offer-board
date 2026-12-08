@@ -3587,5 +3587,35 @@
     "decision": "screened",
     "reason": "estimated $160K–$205K, below your line",
     "tkey": "astrazeneca|research-and-development-graduate-programme-r-d-data-sciences-ai"
+  },
+  "https://job-boards.greenhouse.io/lilasciences/jobs/4477299009": {
+    "date": "2026-12-08",
+    "decision": "added",
+    "reason": "",
+    "tkey": "lila-sciences|ml-scientist-retrieval-rag-for-scientific-literature"
+  },
+  "https://jobs.ashbyhq.com/sandboxaq": {
+    "date": "2026-12-08",
+    "decision": "screened",
+    "reason": "estimated $200K–$270K, below your line",
+    "tkey": "sandboxaq-chemsim|computational-chemist-machine-learned-force-fields-material-discovery"
+  },
+  "https://careers.mitre.org/us/en/job/R116925/Materials-and-Chemistry-AI-Scientist": {
+    "date": "2026-12-08",
+    "decision": "screened",
+    "reason": "estimated $130K–$170K, below your line",
+    "tkey": "mitre|materials-and-chemistry-ai-scientist"
+  },
+  "https://diversityinresearch.careers/job/1952026/research-scientist-agents-for-science": {
+    "date": "2026-12-08",
+    "decision": "screened",
+    "reason": "estimated $150K–$220K, below your line",
+    "tkey": "allen-institute-for-artificial-intelligence-ai2|research-scientist-agents-for-science"
+  },
+  "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Research-Scientist-Engineerr_R173582": {
+    "date": "2026-12-08",
+    "decision": "screened",
+    "reason": "estimated $210K–$260K, below your line",
+    "tkey": "adobe|research-scientist-engineer"
   }
 }

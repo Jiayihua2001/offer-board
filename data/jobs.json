@@ -1813,7 +1813,7 @@
     "added": "2026-10-27",
     "first_seen": "2026-10-27",
     "last_checked": "2026-12-08",
-    "last_open": "2026-12-05",
+    "last_open": "2026-12-08",
     "check_failures": 0,
     "stale": false
   },
@@ -1999,7 +1999,7 @@
     "added": "2026-10-31",
     "first_seen": "2026-10-31",
     "last_checked": "2026-12-08",
-    "last_open": "2026-12-05",
+    "last_open": "2026-12-08",
     "check_failures": 0,
     "stale": false
   },
@@ -2459,5 +2459,37 @@
     "last_open": "2026-12-06",
     "check_failures": 0,
     "stale": false
+  },
+  {
+    "company": "Lila Sciences",
+    "role": "ML Scientist, Retrieval & RAG for Scientific Literature",
+    "est": [
+      200,
+      320
+    ],
+    "id": "lila-sciences-ml-scientist-retrieval-rag-for-s-afcb8e",
+    "track": "llm",
+    "location": "Cambridge, MA USA; San Francisco, CA USA",
+    "base": "Pay not listed in the posting",
+    "fit": 3,
+    "why": "The candidate's RAG-based LLM recommendation agent, Amazon LLM routing and calibrated quality estimators over 220K cases, and Hugging Face/PyTorch skills map onto RAG and grounded-generation evaluation. Their materials science PhD and open-source GAtor 2.0 work match the bonus domain background and the open-source plus.",
+    "caveat": "The role wants first-author top-tier ML/IR publications and hands-on embedding-model training and multimodal retrieval, which the candidate's profile doesn't clearly show. The posting is silent on visa sponsorship, and the pay is unlisted, so the estimate for this startup (likely base plus equity) is uncertain.",
+    "posted": "2026-11-25",
+    "source": "Greenhouse (lilasciences)",
+    "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4477299009",
+    "visa": [
+      "yes",
+      "Files H-1B petitions regularly (public Department of Labor data)."
+    ],
+    "ats": {
+      "type": "greenhouse",
+      "token": "lilasciences",
+      "id": "4477299009"
+    },
+    "added": "2026-12-08",
+    "first_seen": "2026-12-08",
+    "last_checked": "2026-12-08",
+    "last_open": "2026-12-08",
+    "check_failures": 0
   }
 ]

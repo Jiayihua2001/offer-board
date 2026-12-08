@@ -1,11 +1,11 @@
 {
-  "runs": 84,
+  "runs": 85,
   "spend": {
     "2026-10": 4.3578,
     "2026-11": 18.6748,
-    "2026-12": 3.5253
+    "2026-12": 3.8988
   },
-  "discovery_cursor": 0,
+  "discovery_cursor": 10,
   "review": [
     {
       "company": "Schrödinger",
@@ -68,13 +68,6 @@
       "title": "ML Research Scientist, Scientific Evaluations",
       "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4472554009",
       "location": "Cambridge, MA USA; London, UK; San Francisco, CA USA",
-      "source": "Greenhouse (lilasciences)"
-    },
-    {
-      "company": "Lila Sciences",
-      "title": "ML Scientist, Retrieval & RAG for Scientific Literature",
-      "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4477299009",
-      "location": "Cambridge, MA USA; San Francisco, CA USA",
       "source": "Greenhouse (lilasciences)"
     },
     {
@@ -176,11 +169,11 @@
       "source": "Ashby (sandboxaq)"
     },
     {
-      "company": "NVIDIA",
-      "title": "Deep Learning Software Engineer, Inference and Model Optimization - New College Grad 2027",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928",
-      "location": "2 Locations",
-      "source": "Workday (NVIDIA)"
+      "company": "Mistral AI",
+      "title": "AI Deployment Strategist, Physics, Palo Alto",
+      "url": "https://jobs.ashbyhq.com/mistral.ai/196d6d6c-94fc-4bea-af95-0f410da90ff7",
+      "location": "Palo Alto",
+      "source": "Ashby (mistral.ai)"
     },
     {
       "company": "Google",
@@ -204,25 +197,32 @@
       "source": "Google careers search"
     },
     {
+      "company": "Applied Materials",
+      "title": "Physicist/Scientist, Doctorate Degree, New College Grad (Spring 2027)",
+      "url": "https://freehire.me/jobs/physicist-scientist-doctorate-degree-new-college-grad-spring-2027-applied-materials-veetucwr",
+      "location": "Santa Clara, CA",
+      "source": "Claude web search: AI for materials discovery research scientist new grad PhD 2"
+    },
+    {
       "company": "Amphiform",
       "title": "Computational Materials Scientist for Machine-Learned Interatomic Potentials (MD/DFT)",
       "url": "https://freehire.me/jobs/computational-materials-scientist-for-machine-learned-interatomic-potentials-md-dft-in-united-energy-jobline-zr-ds2crl4q",
-      "location": "Unverified (listing truncated at 'United')",
-      "source": "Claude web search: Microsoft Research AI for Science researcher United States"
+      "location": "United, US (as listed)",
+      "source": "Claude web search: AI for materials discovery research scientist new grad PhD 2"
     },
     {
-      "company": "Adobe",
-      "title": "2027 University Graduate - Applied Scientist",
-      "url": "https://zapply.jobs/jobs/c5a29c6a-30bc-48a9-a49f-45d681a8b58c/",
-      "location": "Seattle, WA",
-      "source": "Claude web search: Snap OR Adobe OR Netflix research scientist PhD 2027"
+      "company": "ByteDance",
+      "title": "Research Scientist Graduate (AI Compute Inference Infra) - 2027 Start (PhD)",
+      "url": "https://zapply.jobs/jobs/a7e1f6f0-3bf8-48ab-918d-99412a8fafa4/",
+      "location": "Washington (state; Seattle area likely)",
+      "source": "Claude web search: \"2027 Start (PhD)\" research scientist AI for Science ByteDan"
     },
     {
-      "company": "Freudenberg Home and Cleaning Solutions",
-      "title": "Materials Informatics Scientist",
-      "url": "https://workopia.io/jobs/a80ce95c8be4b3262ee7301c1212e824",
-      "location": "Plymouth, MI",
-      "source": "Claude web search: materials informatics machine learning scientist job United "
+      "company": "Radical AI",
+      "title": "AI Research Scientist - Agentic Systems",
+      "url": "https://jobright.ai/jobs/info/68cd78e9b2a74e1837ed747e",
+      "location": "New York, NY",
+      "source": "Claude web search: agentic AI for science research scientist job United States"
     },
     {
       "company": "TikTok",
@@ -316,6 +316,13 @@
       "source": "Simplify new-grad list"
     },
     {
+      "company": "NVIDIA",
+      "title": "Deep Learning Software Engineer New Grad - Inference and Model Optimization",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928",
+      "location": "Remote in USA; United States",
+      "source": "Simplify new-grad list"
+    },
+    {
       "company": "SpaceX",
       "title": "AI Tutor",
       "url": "https://job-boards.greenhouse.io/spacexglobal/jobs/8966645002",
@@ -330,5 +337,5 @@
       "source": "Simplify new-grad list"
     }
   ],
-  "last_run": "2026-12-08 02:05 UTC"
+  "last_run": "2026-12-08 11:07 UTC"
 }
