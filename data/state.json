@@ -1,11 +1,11 @@
 {
-  "runs": 86,
+  "runs": 87,
   "spend": {
     "2026-10": 4.3578,
     "2026-11": 18.6748,
-    "2026-12": 4.2866
+    "2026-12": 4.6924
   },
-  "discovery_cursor": 20,
+  "discovery_cursor": 9,
   "review": [
     {
       "company": "Schrödinger",
@@ -197,18 +197,11 @@
       "source": "Google careers search"
     },
     {
-      "company": "TikTok",
-      "title": "Agent Evaluation & Evolution Researcher Graduate (AML-Ark-US) - 2027 Start (PhD)",
-      "url": "https://career.virginia.edu/jobs/tiktok-inc-agent-evaluation-evolution-researcher-graduate-aml-ark-us-2027-start-phd/",
-      "location": "San Jose, CA (Seattle, WA also listed)",
-      "source": "Claude web search: LLM evaluation OR post-training research scientist PhD new g"
-    },
-    {
-      "company": "Freudenberg Home and Cleaning Solutions (ChemTrend)",
-      "title": "Materials Informatics Scientist",
-      "url": "https://workopia.io/jobs/a80ce95c8be4b3262ee7301c1212e824",
-      "location": "Plymouth, MI, US (hybrid)",
-      "source": "Claude web search: materials informatics machine learning scientist job United "
+      "company": "Amphiform",
+      "title": "Computational Materials Scientist for Machine-Learned Interatomic Potentials (MD/DFT)",
+      "url": "https://freehire.me/jobs/computational-materials-scientist-for-machine-learned-interatomic-potentials-md-dft-in-united-energy-jobline-zr-ds2crl4q",
+      "location": "Listed as \"United, US\" (unclear; verify)",
+      "source": "Claude web search: crystal structure prediction machine learning job"
     },
     {
       "company": "TikTok",
@@ -232,24 +225,10 @@
       "source": "speedyapply 2027 AI new-grad list"
     },
     {
-      "company": "AstraZeneca",
-      "title": "Research and Development - R&D Graduate programme - Data Sciences & AI - US - Gaithersburg - MD",
-      "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/careers/job/US---Gaithersburg---MD/Research-and-Development--R-D--Graduate-programme---Data-Sciences---AI---US---Gaithersburg--MD_R-265959",
-      "location": "Gaithersburg, MD",
-      "source": "speedyapply 2027 AI new-grad list"
-    },
-    {
       "company": "SharkNinja",
       "title": "Applied AI & Analytics Spring Opportunities - Jan-Jun 2027",
       "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4713793006",
       "location": "Miami, FL +2",
-      "source": "speedyapply 2027 AI new-grad list"
-    },
-    {
-      "company": "Lockheed Martin",
-      "title": "Research Scientist for Directed Energy Beam Control",
-      "url": "https://lockheedmartin.eightfold.ai/careers/job/996476892246",
-      "location": "Sunnyvale, CA",
       "source": "speedyapply 2027 AI new-grad list"
     },
     {
@@ -328,7 +307,21 @@
       "url": "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8968702002",
       "location": "Cambridge, MA",
       "source": "Simplify new-grad list"
+    },
+    {
+      "company": "USAA",
+      "title": "Data Scientist 3 Entry Level - Pricing & Product Analytics",
+      "url": "https://usaa.wd1.myworkdayjobs.com/en-US/USAAJOBSWD/job/San-Antonio-Home-Office-I/Data-Scientist-III--Entry-Level----Pricing---Product-Analytics_R0122982",
+      "location": "Remote in USA",
+      "source": "Simplify new-grad list"
+    },
+    {
+      "company": "ByteDance",
+      "title": "Research Scientist New Grad - Multiple Teams",
+      "url": "https://jobs.bytedance.com/en/position/7716613823698241797/detail",
+      "location": "San Jose, CA",
+      "source": "Simplify new-grad list"
     }
   ],
-  "last_run": "2026-12-08 23:39 UTC"
+  "last_run": "2026-12-09 11:42 UTC"
 }

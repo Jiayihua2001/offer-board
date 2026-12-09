@@ -312,9 +312,8 @@
     "tkey": "apple|aiml-researcher-engineer-foundation-model-post-training"
   },
   "https://job-boards.greenhouse.io/lilasciences/jobs/4116513009": {
-    "date": "2026-10-26",
-    "decision": "added",
-    "reason": "",
+    "date": "2026-12-09",
+    "decision": "closed",
     "tkey": "lila-sciences|machine-learning-engineer-physical-sciences-ai"
   },
   "https://google.com/about/careers/applications/jobs/results/91797366327124678-research-scientist-science-ai-google-research": {
@@ -3635,5 +3634,35 @@
     "decision": "screened",
     "reason": "estimated $110K–$140K, below your line",
     "tkey": "rolls-royce|junior-machine-learning-engineer"
+  },
+  "https://diversityinresearch.careers/job/2012492/research-scientist-graduate-ai-compute-inference-infra-2027-start-phd-?TrackID=1": {
+    "date": "2026-12-09",
+    "decision": "added",
+    "reason": "",
+    "tkey": "bytedance|research-scientist-graduate-ai-compute-inference-infra-2027-start-phd"
+  },
+  "https://zapply.jobs/jobs/1ed86fa9-7258-417f-894b-5e306b50f216": {
+    "date": "2026-12-09",
+    "decision": "added",
+    "reason": "",
+    "tkey": "tiktok|applied-ai-research-scientist-graduate-tiktok-content-ecology-2027-start-phd"
+  },
+  "https://jobs.physicstoday.org/job/42039525/research-engineer-computational-materials-science-and-self-driving-materials-discovery?TrackID=21": {
+    "date": "2026-12-09",
+    "decision": "screened",
+    "reason": "estimated $135K–$170K, below your line",
+    "tkey": "bosch-corporate-research|research-engineer-computational-materials-science-self-driving-materials-discovery"
+  },
+  "https://astrazeneca.wd3.myworkdayjobs.com/en-US/careers/job/US---Gaithersburg---MD/Research-and-Development--R-D--Graduate-programme---Data-Sciences---AI---US---Gaithersburg--MD_R-265959": {
+    "date": "2026-12-09",
+    "decision": "screened",
+    "reason": "estimated $140K–$180K, below your line",
+    "tkey": "astrazeneca|research-and-development-r-d-graduate-programme-data-sciences-ai-us-gaithersburg-md"
+  },
+  "https://lockheedmartin.eightfold.ai/careers/job/996476892246": {
+    "date": "2026-12-09",
+    "decision": "screened",
+    "reason": "estimated $130K–$170K, below your line",
+    "tkey": "lockheed-martin|research-scientist-for-directed-energy-beam-control"
   }
 }
