@@ -1,11 +1,11 @@
 {
-  "runs": 87,
+  "runs": 88,
   "spend": {
     "2026-10": 4.3578,
     "2026-11": 18.6748,
-    "2026-12": 4.6924
+    "2026-12": 5.0779
   },
-  "discovery_cursor": 9,
+  "discovery_cursor": 19,
   "review": [
     {
       "company": "Schrödinger",
@@ -82,6 +82,13 @@
       "title": "Senior Research Associate/ Associate Scientist, Vacuum Synthesis",
       "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4535355009",
       "location": "Cambridge, MA USA",
+      "source": "Greenhouse (lilasciences)"
+    },
+    {
+      "company": "Lila Sciences",
+      "title": "Senior Research Data Engineer, Life Science",
+      "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4477310009",
+      "location": "San Francisco, CA USA",
       "source": "Greenhouse (lilasciences)"
     },
     {
@@ -200,8 +207,15 @@
       "company": "Amphiform",
       "title": "Computational Materials Scientist for Machine-Learned Interatomic Potentials (MD/DFT)",
       "url": "https://freehire.me/jobs/computational-materials-scientist-for-machine-learned-interatomic-potentials-md-dft-in-united-energy-jobline-zr-ds2crl4q",
-      "location": "Listed as \"United, US\" (unclear; verify)",
-      "source": "Claude web search: crystal structure prediction machine learning job"
+      "location": "United States (exact city not shown)",
+      "source": "Claude web search: computational chemistry machine learning scientist job PhD"
+    },
+    {
+      "company": "Freudenberg / ChemTrend",
+      "title": "Materials Informatics Scientist",
+      "url": "https://workopia.io/jobs/a80ce95c8be4b3262ee7301c1212e824",
+      "location": "Plymouth, MI",
+      "source": "Claude web search: materials informatics machine learning scientist job United "
     },
     {
       "company": "TikTok",
@@ -222,6 +236,13 @@
       "title": "Research Scientist - Neutral Atoms - Quantum AI",
       "url": "https://www.google.com/about/careers/applications/jobs/results/79694460677432006",
       "location": "Boulder, CO",
+      "source": "speedyapply 2027 AI new-grad list"
+    },
+    {
+      "company": "AstraZeneca",
+      "title": "Summer 2027 Research Assistant - AI Drug Discovery in Preclinical Hematology",
+      "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/careers/job/US---Cambridge-Kendall-SQ---MA/Summer-2027-Research-Assistant---AI-Drug-Discovery-in-Preclinical-Hematology_R-266232",
+      "location": "Cambridge, MA",
       "source": "speedyapply 2027 AI new-grad list"
     },
     {
@@ -323,5 +344,5 @@
       "source": "Simplify new-grad list"
     }
   ],
-  "last_run": "2026-12-09 11:42 UTC"
+  "last_run": "2026-12-10 03:05 UTC"
 }
