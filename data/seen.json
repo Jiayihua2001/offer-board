@@ -3676,5 +3676,17 @@
     "decision": "screened",
     "reason": "estimated $135K–$175K, below your line",
     "tkey": "caterpillar|physical-ai-and-construction-autonomy-robotics-simulation-and-software-engineering"
+  },
+  "https://tealhq.com/job/research-scientist-ai-for-science-ph-d_37480caf-f8e7-4ad6-8063-75ca9e3958ca": {
+    "date": "2026-12-10",
+    "decision": "added",
+    "reason": "",
+    "tkey": "meta|research-scientist-ai-for-science-phd"
+  },
+  "https://ace.wd5.myworkdayjobs.com/careers/job/Costa-Mesa-CA/Entry-Level-Data-Scientist_JR202640731": {
+    "date": "2026-12-10",
+    "decision": "screened",
+    "reason": "estimated $95K–$130K, below your line",
+    "tkey": "aaa-club-alliance|entry-level-data-scientist"
   }
 }

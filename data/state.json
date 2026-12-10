@@ -1,11 +1,11 @@
 {
-  "runs": 88,
+  "runs": 89,
   "spend": {
     "2026-10": 4.3578,
     "2026-11": 18.6748,
-    "2026-12": 5.0779
+    "2026-12": 5.444
   },
-  "discovery_cursor": 19,
+  "discovery_cursor": 8,
   "review": [
     {
       "company": "Schrödinger",
@@ -204,18 +204,11 @@
       "source": "Google careers search"
     },
     {
-      "company": "Amphiform",
+      "company": "Freehire listing (employer not named)",
       "title": "Computational Materials Scientist for Machine-Learned Interatomic Potentials (MD/DFT)",
       "url": "https://freehire.me/jobs/computational-materials-scientist-for-machine-learned-interatomic-potentials-md-dft-in-united-energy-jobline-zr-ds2crl4q",
-      "location": "United States (exact city not shown)",
-      "source": "Claude web search: computational chemistry machine learning scientist job PhD"
-    },
-    {
-      "company": "Freudenberg / ChemTrend",
-      "title": "Materials Informatics Scientist",
-      "url": "https://workopia.io/jobs/a80ce95c8be4b3262ee7301c1212e824",
-      "location": "Plymouth, MI",
-      "source": "Claude web search: materials informatics machine learning scientist job United "
+      "location": "United, US (as listed; ambiguous)",
+      "source": "Claude web search: LLM applied scientist PhD new grad 2027 United States"
     },
     {
       "company": "TikTok",
@@ -251,13 +244,6 @@
       "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4713793006",
       "location": "Miami, FL +2",
       "source": "speedyapply 2027 AI new-grad list"
-    },
-    {
-      "company": "ByteDance",
-      "title": "AI/LLM Network Software Development Engineer Graduate - High Speed Network - PhD",
-      "url": "https://jobs.bytedance.com/en/position/7668855566150732037/detail",
-      "location": "Seattle, WA",
-      "source": "Simplify new-grad list"
     },
     {
       "company": "TikTok",
@@ -316,24 +302,10 @@
       "source": "Simplify new-grad list"
     },
     {
-      "company": "SpaceX",
-      "title": "AI Tutor",
-      "url": "https://job-boards.greenhouse.io/spacexglobal/jobs/8966645002",
-      "location": "Remote in USA; Remote in UK; Remote in Australia; Remote in Canada",
-      "source": "Simplify new-grad list"
-    },
-    {
       "company": "Flagship Pioneering",
       "title": "AI Research Scientist",
       "url": "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8968702002",
       "location": "Cambridge, MA",
-      "source": "Simplify new-grad list"
-    },
-    {
-      "company": "USAA",
-      "title": "Data Scientist 3 Entry Level - Pricing & Product Analytics",
-      "url": "https://usaa.wd1.myworkdayjobs.com/en-US/USAAJOBSWD/job/San-Antonio-Home-Office-I/Data-Scientist-III--Entry-Level----Pricing---Product-Analytics_R0122982",
-      "location": "Remote in USA",
       "source": "Simplify new-grad list"
     },
     {
@@ -344,5 +316,5 @@
       "source": "Simplify new-grad list"
     }
   ],
-  "last_run": "2026-12-10 03:05 UTC"
+  "last_run": "2026-12-10 14:41 UTC"
 }

@@ -1966,7 +1966,7 @@
     "added": "2026-10-31",
     "first_seen": "2026-10-31",
     "last_checked": "2026-12-10",
-    "last_open": "2026-12-08",
+    "last_open": "2026-12-10",
     "check_failures": 0,
     "stale": false
   },
@@ -2517,5 +2517,33 @@
     "last_open": "2026-12-10",
     "check_failures": 0,
     "stale": false
+  },
+  {
+    "company": "Meta",
+    "role": "Research Scientist, AI for Science (PhD)",
+    "est": [
+      220,
+      320
+    ],
+    "id": "meta-research-scientist-ai-for-scienc-ac6b33",
+    "track": "science",
+    "location": "San Francisco, CA",
+    "base": "Pay not listed in the posting",
+    "fit": 5,
+    "why": "Directly matches the candidate's work as lead developer of GAtor 2.0, which uses ML interatomic potentials (UMA, MACE, AIMNet2) for materials and crystal structure discovery. Their PyTorch skills, large-scale Slurm/MPI compute experience and Amazon LLM and calibration work add to the fit for a PhD research scientist role.",
+    "caveat": "The page text was unavailable, so the start date, the visa sponsorship terms (Meta generally sponsors H-1B) and the pay range are inferred, and the final level (E3 vs. E4) could move pay either way.",
+    "posted": "",
+    "source": "Claude web search: AI for science research scientist PhD 2027 start United Stat",
+    "url": "https://www.tealhq.com/job/research-scientist-ai-for-science-ph-d_37480caf-f8e7-4ad6-8063-75ca9e3958ca",
+    "visa": [
+      "yes",
+      "Files H-1B petitions regularly (public Department of Labor data)."
+    ],
+    "ats": null,
+    "added": "2026-12-10",
+    "first_seen": "2026-12-10",
+    "last_checked": "2026-12-10",
+    "last_open": "2026-12-10",
+    "check_failures": 0
   }
 ]
