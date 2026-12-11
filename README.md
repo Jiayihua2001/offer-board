@@ -115,7 +115,7 @@ ANTHROPIC_API_KEY=... python -m scripts.update
 
 <!-- BOARD:START -->
 
-**84 open roles** · 6 new this week · 20 above your $300K line · 64 near it · last run 2026-12-11 05:59 UTC · AI spend this month $5.84 of $100
+**82 open roles** · 5 new this week · 20 above your $300K line · 62 near it · last run 2026-12-11 15:24 UTC · AI spend this month $6.24 of $100
 
 Roles the board added in the last 7 days come first; the rest follow by pay tier.
 
@@ -124,7 +124,6 @@ Roles the board added in the last 7 days come first; the rest follow by pay tier
 | Added | Company | Role | Location | Est. year-1 pay (vs offer) | Fit | H-1B | Posted |
 |---|---|---|---|---|---|---|---|
 | Dec 11 | ByteDance | [Video/Image AI/ML Software Engineer Graduate - Video and Edge - Multimedia Lab](https://jobs.bytedance.com/en/position/7704089625815468293/detail) | San Jose, CA | $220K–$330K (-8%) | ●●● | sponsors | 2026-11-03 |
-| Dec 10 | Meta | [Research Scientist, AI for Science (PhD)](https://www.tealhq.com/job/research-scientist-ai-for-science-ph-d_37480caf-f8e7-4ad6-8063-75ca9e3958ca) | San Francisco, CA | $220K–$320K (-10%) | ●●●●● | sponsors |  |
 | Dec 9 | TikTok | [Applied AI Research Scientist - Graduate (TikTok Content Ecology) - 2027 Start (PhD)](https://zapply.jobs/jobs/1ed86fa9-7258-417f-894b-5e306b50f216/) | California, US | $220K–$330K (-8%) | ●●●● | sponsors | 2026-12-06 |
 | Dec 9 | ByteDance | [Research Scientist Graduate (AI Compute Inference Infra) - 2027 Start (PhD)](https://www.diversityinresearch.careers/job/2012492/research-scientist-graduate-ai-compute-inference-infra-2027-start-phd-/?TrackID=1) | Seattle, Washington, US | $230K–$330K (-7%) | ●●● | sponsors |  |
 | Dec 8 | Lila Sciences | [ML Scientist, Retrieval & RAG for Scientific Literature](https://job-boards.greenhouse.io/lilasciences/jobs/4477299009) | Cambridge, MA USA; San Francisco, CA USA | $200K–$320K (-13%) | ●●● | sponsors | 2026-11-25 |
@@ -196,7 +195,6 @@ Roles the board added in the last 7 days come first; the rest follow by pay tier
 | Lila Sciences | [Research Scientist, Soft Matter Simulations](https://job-boards.greenhouse.io/lilasciences/jobs/4465081009) | Cambridge, MA USA; San Francisco, CA USA | $230K–$380K (+2%) | ●●● | sponsors | 2026-11-10 |
 | Genesis Molecular AI | [ML Research Scientist, Foundation Models (Senior / Staff / Principal)](https://jobs.ashbyhq.com/genesis-molecular-ai/c1c47745-4e5c-4e0e-9d71-16d7ea28895a) stretch | San Mateo, CA | $240K–$360K (0%) | ●●●● | **ask first** | 2025-07-30 |
 | TikTok | [Research Scientist Graduate (Monetization Technology - Business Integrity) - 2027 Start (PhD)](https://lifeattiktok.com/search/7667766028122048773) | San Jose, CA | $250K–$350K (0%) | ●●● | sponsors | 2026-07-30 |
-| Apple | [AIML - ML Researcher, AFM](https://jobs.apple.com/en-us/details/200607600-0836) | Cupertino, CA; New York, NY; Seattle, WA | $250K–$340K (-2%) | ●●● | sponsors | 2026-06-24 |
 | Apple | [ML Researcher, Apple Foundation Models](https://jobs.apple.com/en-us/details/200664386-2621) | New York City Metro Area, NY | $250K–$340K (-2%) | ●●● | sponsors | 2026-06-08 |
 | Apple | [Research Scientist/Engineer - LLM Efficiency](https://jobs.apple.com/en-us/details/200631342-3760) | Santa Clara, CA | $250K–$340K (-2%) | ●●● | sponsors | 2026-10-12 |
 | NVIDIA | [Research Scientist, Fundamental Generative AI - New College Grad 2026](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Fundamental-Generative-AI---New-College-Grad-2026_JR2012698) | Santa Clara, CA, US | $240K–$350K (-2%) | ●●● | sponsors |  |
@@ -257,12 +255,11 @@ These passed the keyword filters but weren't screened (AI off or the monthly bud
 | SandboxAQ | [Machine Learning Scientist, Generative Molecular Design (Material Discovery)](https://jobs.ashbyhq.com/sandboxaq/8579117b-a05a-4b64-9595-58fb5e83c685) | United States | Ashby (sandboxaq) |
 | SandboxAQ | [Computational Chemist - Machine Learned Force Fields, Material Discovery](https://jobs.ashbyhq.com/sandboxaq/b33383d4-18c9-4eea-acab-6fdd713f5174) | United States | Ashby (sandboxaq) |
 | SandboxAQ | [Machine Learning Scientist - Molecular Force Fields](https://jobs.ashbyhq.com/sandboxaq/2ecf82f8-6bab-48d5-b34a-e1c745b7fc60) | United States | Ashby (sandboxaq) |
+| NVIDIA | [Deep Learning Software Engineer, Inference and Model Optimization - New College Grad 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928) | 2 Locations | Workday (NVIDIA) |
 | Google | [Research Scientist, Climate and Energy](https://www.google.com/about/careers/applications/jobs/results/98942829060858566-research-scientist-climate-and-energy) | United States | Google careers search |
 | Google | [Research Scientist, Quantum Error Correction Experiments, Quantum AI](https://www.google.com/about/careers/applications/jobs/results/141343429106770630-research-scientist-quantum-error-correction-experiments-quantum-ai) | United States | Google careers search |
 | Google | [Research Scientist, Materials and TLS, Quantum AI](https://www.google.com/about/careers/applications/jobs/results/141493043218784966-research-scientist-materials-and-tls-quantum-ai) | United States | Google careers search |
-| Adobe | [2027 University Graduate - Applied Scientist](https://zapply.jobs/jobs/c5a29c6a-30bc-48a9-a49f-45d681a8b58c/) | Seattle, WA | Claude web search: Snap OR Adobe OR Netflix research scientist PhD 2027 |
-| Freudenberg Home and Cleaning Solutions (Chem-Trend) | [Materials Informatics Scientist](https://workopia.io/jobs/a80ce95c8be4b3262ee7301c1212e824) | Plymouth, MI | Claude web search: materials informatics machine learning scientist job United  |
-| NVIDIA | [Research Scientist - Advanced Packaging - PhD New College Grad 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Research-Scientist--Advanced-Packaging---PhD-New-College-Grad-2027_JR2031378) | Santa Clara, CA | speedyapply 2027 AI new-grad list |
+| Amphiform | [Computational Materials Scientist for Machine-Learned Interatomic Potentials (MD/DFT)](https://freehire.me/jobs/computational-materials-scientist-for-machine-learned-interatomic-potentials-md-dft-in-united-energy-jobline-zr-ds2crl4q) | US (listed as 'United, US'; exact site unclear) | Claude web search: machine learning interatomic potential research scientist jo |
 | TikTok | [Data Scientist Graduate - TikTok Product - 2027 Start - PhD](https://lifeattiktok.com/search/7714180602812221701) | San Jose, CA | speedyapply 2027 AI new-grad list |
 | Rivian | [Early Career - AI Platform - Autonomy](https://us-careers-rivian.icims.com/jobs/37688/job) | Palo Alto, CA | speedyapply 2027 AI new-grad list |
 | Sanofi | [2027 Summer Co op Process and CMC Data Science Waltham MA](https://sanofi.wd3.myworkdayjobs.com/en-US/sanoficareers/job/Waltham-MA/XMLNAME-2027-Summer-Co-op-Process-and-CMC-Data-Science-Waltham-MA_R2864636) | Waltham, MA | speedyapply 2027 AI new-grad list |
@@ -274,18 +271,23 @@ These passed the keyword filters but weren't screened (AI off or the monthly bud
 | Qualcomm | [Machine Learning Compiler Engineer - Machine Learning Engineering](https://qualcomm.eightfold.ai/careers/job/446722177119) | Austin, TX; Raleigh, NC; NYC; San Diego, CA | Simplify new-grad list |
 | Atoms | [AI Researcher New Grad](https://job-boards.greenhouse.io/atoms/jobs/8948841002) | SF; Mountain View, CA | Simplify new-grad list |
 | X Development | [AI/ML Engineer & Applied Researcher - Early Stage Projects](https://x.company/careers/8959513002?gh_jid=8959513002) | Mountain View, CA | Simplify new-grad list |
-| NVIDIA | [Deep Learning Software Engineer New Grad - Inference and Model Optimization](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928) | Remote in USA; United States | Simplify new-grad list |
 | Flagship Pioneering | [AI Research Scientist](https://boards.greenhouse.io/flagshippioneeringinc/jobs/8968702002) | Cambridge, MA | Simplify new-grad list |
 | ByteDance | [Research Scientist New Grad - Multiple Teams](https://jobs.bytedance.com/en/position/7716613823698241797/detail) | San Jose, CA | Simplify new-grad list |
+| CameraMatics | [AI Graduate](https://cameramatics-1639649453.teamtailor.com/jobs/8799822-ai-graduate-on-site?ats=teamtailor) | Austin, TX | Simplify new-grad list |
 
 ### Closed recently
 
+- Meta, Research Scientist, AI for Science (PhD) (2026-12-11)
+- Apple, AIML - ML Researcher, AFM (2026-12-11)
 - Lila Sciences, Machine Learning Engineer, Physical Sciences AI (2026-12-09)
 - xAI (SpaceXSI), Mid-training (2026-12-01)
 - xAI (SpaceXSI), Post-Training and RL (2026-12-01)
 
-<details><summary>Screened out (285)</summary>
+<details><summary>Screened out (288)</summary>
 
+- [NVIDIA, Research Scientist, Advanced Packaging - PhD New College Grad 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Advanced-Packaging---PhD-New-College-Grad-2027_JR2031378): Estimated $200K–$300K, below your line.
+- [Meta, Research Scientist, AI for Science (PhD)](https://www.tealhq.com/job/research-scientist-ai-for-science-ph-d_37480caf-f8e7-4ad6-8063-75ca9e3958ca): Closed: the posting stopped showing as open (checked 2026-12-11).
+- [Apple, AIML - ML Researcher, AFM](https://jobs.apple.com/en-us/details/200607600-0836): Closed: the posting stopped showing as open (checked 2026-12-11).
 - [Caterpillar, Physical AI and Construction Autonomy: Robotics - Simulation and Software Engineering](https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Irving-Texas/Physical-AI-and-Construction-Autonomy--Robotics--Simulation-and-Software-Engineering_R0000409026): Estimated $135K–$175K, below your line.
 - [AstraZeneca, Research and Development - R&D Graduate programme - Data Sciences & AI - US - Gaithersburg - MD](https://astrazeneca.wd3.myworkdayjobs.com/en-US/careers/job/US---Gaithersburg---MD/Research-and-Development--R-D--Graduate-programme---Data-Sciences---AI---US---Gaithersburg--MD_R-265959): Estimated $140K–$180K, below your line.
 - [Bosch Corporate Research, Research Engineer - Computational Materials Science & Self-Driving Materials Discovery](https://jobs.physicstoday.org/job/42039525/research-engineer-computational-materials-science-and-self-driving-materials-discovery/?TrackID=21): Estimated $135K–$170K, below your line.
@@ -483,9 +485,6 @@ These passed the keyword filters but weren't screened (AI off or the monthly bud
 - [General Motors, Entry-Level - AI/Machine Learning Researcher](https://generalmotors.wd5.myworkdayjobs.com/en-US/careers_gm/job/Mountain-View-California-United-States-of-America/Entry-Level---AI-Machine-Learning-Researcher_JR-202621753): Genuine fresh-PhD research req with base $128K–$279K, but GM states it provides no immigration sponsorship (H-1B, OPT, STEM OPT) and requires a U.S. Person under export control.
 - [Quora, Machine Learning Engineer - New Grad - Quora - Remote](https://jobs.ashbyhq.com/quora/40659fe7-545e-4b08-b6d7-2567b18b9ed3): Posted US base $107,360–$152,900 plus equity for a BS/MS/PhD new grad; est. $150K–$220K total, far below the line.
 - [Microsoft, Quantum Engineer - Artificial Intelligence and Devices](https://apply.careers.microsoft.com/careers/job/1970393556998613): IC4 engineering req (base $119.8K–$234.7K in Redmond) that requires a doctorate plus 1+ years of industry or postdoc experience, so not a new-grad level; also subject to ITAR/EAR export-control citizenship verification.
-- [Adobe, 2027 University Graduate - Machine Learning Engineer](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Machine-Learning-Engineer_R172085): Posted base $139.7K–$202.25K in CA/NY ($102.4K–$202.25K US-wide) for an MS/PhD Dec 2026–Jun 2027 grad; est. $210K–$270K year-1 total with AIP bonus and new-hire equity, midpoint below the line; marketing-analytics ML (attribution, media-mix), not research.
-- [Aurora Innovation, Applied Researcher](https://jobs.ashbyhq.com/aurora-operations-inc/eb7ed3f2-a8f5-416d-b880-4ed7c930f9c3/application?embed=true): Pays about $290K–$420K but the fit is weak (PhD-level applied-research req on vision-language-action foundation models for the Aurora Driver, with no years-of-experience bar; your tran). Listed so you can override.
-- [Apple, Applied Machine Learning Research Engineer (Video Computer Vision)](https://jobs.apple.com/en-us/details/200685190-3956): Requires 3 years of industry experience and pays $150,400-$225,300 base; computer-vision focus.
 
 </details>
 

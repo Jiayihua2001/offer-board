@@ -449,9 +449,8 @@
     "tkey": "tiktok|research-scientist-graduate-monetization-technology-business-integrity-2027-start-phd"
   },
   "https://jobs.apple.com/en-us/details/200607600-0836": {
-    "date": "2026-10-26",
-    "decision": "added",
-    "reason": "",
+    "date": "2026-12-11",
+    "decision": "closed",
     "tkey": "apple|aiml-ml-researcher-afm"
   },
   "https://jobs.apple.com/en-us/details/200664386-2621": {
@@ -3678,9 +3677,8 @@
     "tkey": "caterpillar|physical-ai-and-construction-autonomy-robotics-simulation-and-software-engineering"
   },
   "https://tealhq.com/job/research-scientist-ai-for-science-ph-d_37480caf-f8e7-4ad6-8063-75ca9e3958ca": {
-    "date": "2026-12-10",
-    "decision": "added",
-    "reason": "",
+    "date": "2026-12-11",
+    "decision": "closed",
     "tkey": "meta|research-scientist-ai-for-science-phd"
   },
   "https://ace.wd5.myworkdayjobs.com/careers/job/Costa-Mesa-CA/Entry-Level-Data-Scientist_JR202640731": {
@@ -3694,5 +3692,11 @@
     "decision": "added",
     "reason": "",
     "tkey": "bytedance|video-image-ai-ml-software-engineer-graduate-video-and-edge-multimedia-lab"
+  },
+  "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Advanced-Packaging---PhD-New-College-Grad-2027_JR2031378": {
+    "date": "2026-12-11",
+    "decision": "screened",
+    "reason": "estimated $200K–$300K, below your line",
+    "tkey": "nvidia|research-scientist-advanced-packaging-phd-new-college-grad-2027"
   }
 }
