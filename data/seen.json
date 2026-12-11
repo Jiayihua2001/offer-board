@@ -3688,5 +3688,11 @@
     "decision": "screened",
     "reason": "estimated $95K–$130K, below your line",
     "tkey": "aaa-club-alliance|entry-level-data-scientist"
+  },
+  "https://jobs.bytedance.com/en/position/7704089625815468293/detail": {
+    "date": "2026-12-11",
+    "decision": "added",
+    "reason": "",
+    "tkey": "bytedance|video-image-ai-ml-software-engineer-graduate-video-and-edge-multimedia-lab"
   }
 }
