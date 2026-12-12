@@ -2517,5 +2517,61 @@
     "last_open": "2026-12-12",
     "check_failures": 0,
     "stale": false
+  },
+  {
+    "company": "Meta",
+    "role": "AI Research Scientist for Advanced Materials Discovery",
+    "est": [
+      220,
+      330
+    ],
+    "id": "meta-ai-research-scientist-for-advanc-35daa6",
+    "track": "science",
+    "location": "Redmond, WA",
+    "base": "Pay not listed in the posting",
+    "fit": 5,
+    "why": "The role targets AI for materials discovery, which matches the candidate's PhD research in ML for materials and their lead development of GAtor 2.0 (UMA, MACE and AIMNet2 ML interatomic potentials, large-scale evolutionary crystal structure search, experimental PXRD validation). Their PyTorch and HPC/distributed computing experience would also transfer directly to Reality Labs-style research.",
+    "caveat": "The page text was unavailable, so the level, pay, posting date, open status and visa sponsorship are unverified. The estimate is based on typical Meta PhD research scientist packages (base plus bonus plus RSUs), and the posting could be aimed at more experienced hires. The listing also comes from a third-party job board, so it may be stale.",
+    "posted": "2026-05-06",
+    "source": "Claude web search: Meta Reality Labs Research materials discovery AI research s",
+    "url": "https://jobs.stevenagefc.com/jobs/ai-research-scientist-for-advanced-materials-discovery-redmond-washington/2759585329-2/",
+    "visa": [
+      "yes",
+      "Files H-1B petitions regularly (public Department of Labor data)."
+    ],
+    "ats": null,
+    "added": "2026-12-12",
+    "first_seen": "2026-12-12",
+    "last_checked": "2026-12-12",
+    "last_open": "2026-12-12",
+    "check_failures": 0
+  },
+  {
+    "company": "ByteDance",
+    "role": "Research Scientist New Grad - Multiple Teams",
+    "est": [
+      250,
+      400
+    ],
+    "id": "bytedance-research-scientist-new-grad-mult-d68f18",
+    "track": "llm",
+    "location": "San Jose, CA",
+    "base": "Pay not listed in the posting",
+    "fit": 4,
+    "why": "The candidate's LLM work at Amazon (cost-aware router across four models, calibrated quality estimators, label-disagreement diagnosis) and PhD-level ML and PyTorch skills match ByteDance's applied LLM research teams. Large-scale distributed work on GAtor 2.0 (Slurm/MPI, hundreds of processes) also suits infrastructure-heavy teams.",
+    "caveat": "The page text was unavailable, so the team, sponsorship, and pay are unverified. The pay estimate is based on typical ByteDance PhD new-grad packages (base, bonus, and RSUs), which vary widely by team, and the 'Multiple Teams' label means the actual focus could be far from the candidate's strengths.",
+    "posted": "2026-12-08",
+    "source": "Simplify new-grad list",
+    "url": "https://jobs.bytedance.com/en/position/7716613823698241797/detail",
+    "visa": [
+      "yes",
+      "Files H-1B petitions regularly (public Department of Labor data)."
+    ],
+    "ats": null,
+    "added": "2026-12-12",
+    "first_seen": "2026-12-12",
+    "last_checked": "2026-12-12",
+    "last_open": "2026-12-12",
+    "check_failures": 0
   }
 ]
