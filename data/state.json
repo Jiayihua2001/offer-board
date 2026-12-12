@@ -1,11 +1,11 @@
 {
-  "runs": 91,
+  "runs": 92,
   "spend": {
     "2026-10": 4.3578,
     "2026-11": 18.6748,
-    "2026-12": 6.2373
+    "2026-12": 6.6317
   },
-  "discovery_cursor": 7,
+  "discovery_cursor": 17,
   "review": [
     {
       "company": "Schrödinger",
@@ -26,6 +26,13 @@
       "title": "Computational Materials Scientist, Atomic Layer Processing and Chemical Reactivity",
       "url": "https://job-boards.greenhouse.io/schrdinger/jobs/8086074003",
       "location": "New York; Portland",
+      "source": "Greenhouse (schrdinger)"
+    },
+    {
+      "company": "Schrödinger",
+      "title": "Materials Science Machine Learning Scientist",
+      "url": "https://job-boards.greenhouse.io/schrdinger/jobs/8012015003",
+      "location": "New York; Portland; San Diego",
       "source": "Greenhouse (schrdinger)"
     },
     {
@@ -246,13 +253,6 @@
       "source": "Ashby (sandboxaq)"
     },
     {
-      "company": "NVIDIA",
-      "title": "Deep Learning Software Engineer, Inference and Model Optimization - New College Grad 2027",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928",
-      "location": "2 Locations",
-      "source": "Workday (NVIDIA)"
-    },
-    {
       "company": "Google",
       "title": "Research Scientist, Climate and Energy",
       "url": "https://www.google.com/about/careers/applications/jobs/results/98942829060858566-research-scientist-climate-and-energy",
@@ -274,11 +274,11 @@
       "source": "Google careers search"
     },
     {
-      "company": "Amphiform",
-      "title": "Computational Materials Scientist for Machine-Learned Interatomic Potentials (MD/DFT)",
-      "url": "https://freehire.me/jobs/computational-materials-scientist-for-machine-learned-interatomic-potentials-md-dft-in-united-energy-jobline-zr-ds2crl4q",
-      "location": "US (listed as 'United, US'; exact site unclear)",
-      "source": "Claude web search: machine learning interatomic potential research scientist jo"
+      "company": "Adobe",
+      "title": "2027 University Graduate - Applied Scientist",
+      "url": "https://zapply.jobs/jobs/c5a29c6a-30bc-48a9-a49f-45d681a8b58c/",
+      "location": "Seattle, WA",
+      "source": "Claude web search: Snap OR Adobe OR Netflix research scientist PhD 2027"
     },
     {
       "company": "TikTok",
@@ -344,17 +344,17 @@
       "source": "Simplify new-grad list"
     },
     {
-      "company": "Atoms",
-      "title": "AI Researcher New Grad",
-      "url": "https://job-boards.greenhouse.io/atoms/jobs/8948841002",
-      "location": "SF; Mountain View, CA",
-      "source": "Simplify new-grad list"
-    },
-    {
       "company": "X Development",
       "title": "AI/ML Engineer & Applied Researcher - Early Stage Projects",
       "url": "https://x.company/careers/8959513002?gh_jid=8959513002",
       "location": "Mountain View, CA",
+      "source": "Simplify new-grad list"
+    },
+    {
+      "company": "NVIDIA",
+      "title": "Deep Learning Software Engineer New Grad - Inference and Model Optimization",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928",
+      "location": "Remote in USA; United States",
       "source": "Simplify new-grad list"
     },
     {
@@ -372,12 +372,26 @@
       "source": "Simplify new-grad list"
     },
     {
-      "company": "CameraMatics",
-      "title": "AI Graduate",
-      "url": "https://cameramatics-1639649453.teamtailor.com/jobs/8799822-ai-graduate-on-site?ats=teamtailor",
-      "location": "Austin, TX",
+      "company": "ByteDance",
+      "title": "Research Scientist Graduate - AI-Native Database Systems",
+      "url": "https://jobs.bytedance.com/en/position/7709968441256888629/detail",
+      "location": "San Jose, CA",
+      "source": "Simplify new-grad list"
+    },
+    {
+      "company": "Atoms",
+      "title": "AI Researcher New Grad - PhD",
+      "url": "https://job-boards.greenhouse.io/atoms/jobs/8980500002",
+      "location": "SF; Mountain View, CA",
+      "source": "Simplify new-grad list"
+    },
+    {
+      "company": "Trinzic",
+      "title": "Entry-Level Research Engineer - AI/ML Assurance",
+      "url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Moffett-Field-California/Entry-Level-Research-Engineer---AI-ML-Assurance_R3002210",
+      "location": "Mountain View, CA",
       "source": "Simplify new-grad list"
     }
   ],
-  "last_run": "2026-12-11 15:24 UTC"
+  "last_run": "2026-12-12 06:00 UTC"
 }

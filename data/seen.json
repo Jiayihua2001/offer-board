@@ -3698,5 +3698,23 @@
     "decision": "screened",
     "reason": "estimated $200K–$300K, below your line",
     "tkey": "nvidia|research-scientist-advanced-packaging-phd-new-college-grad-2027"
+  },
+  "https://job-boards.greenhouse.io/lila/jobs/8165249002": {
+    "date": "2026-12-12",
+    "decision": "screened",
+    "reason": "estimated $200K–$300K, below your line",
+    "tkey": "lila-sciences|ml-research-scientist-interatomic-potentials"
+  },
+  "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Advanced-Packaging---PhD-New-College-Grad-2027_JR2031378": {
+    "date": "2026-12-12",
+    "decision": "screened",
+    "reason": "estimated $190K–$260K, below your line",
+    "tkey": "nvidia|research-scientist-new-grad-advanced-packaging"
+  },
+  "https://cameramatics-1639649453.teamtailor.com/jobs/8799822-ai-graduate-on-site?ats=teamtailor": {
+    "date": "2026-12-12",
+    "decision": "screened",
+    "reason": "estimated $120K–$160K, below your line",
+    "tkey": "cameramatics|ai-graduate"
   }
 }
