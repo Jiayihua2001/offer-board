@@ -1,11 +1,11 @@
 {
-  "runs": 93,
+  "runs": 94,
   "spend": {
     "2026-10": 4.3578,
     "2026-11": 18.6748,
-    "2026-12": 7.0404
+    "2026-12": 7.432
   },
-  "discovery_cursor": 6,
+  "discovery_cursor": 16,
   "review": [
     {
       "company": "Schrödinger",
@@ -260,11 +260,11 @@
       "source": "Google careers search"
     },
     {
-      "company": "ByteDance",
-      "title": "Research Scientist in Multimodal Interaction and World Model - Seed - Graduates - 2027 Start (PhD)",
-      "url": "https://jobright.ai/jobs/info/69fa9fcc18b94b2515bdba5b",
-      "location": "San Jose, CA, US",
-      "source": "Claude web search: \"2027 Start (PhD)\" research scientist AI for Science ByteDan"
+      "company": "NVIDIA",
+      "title": "Research Scientist, Deep Learning and Computer Vision - New College Graduate",
+      "url": "https://jobs.nvidia.com/careers/job/893395293387",
+      "location": "",
+      "source": "Claude web search: research scientist PhD university graduate 2027 machine lear"
     },
     {
       "company": "TikTok",
@@ -283,7 +283,7 @@
     {
       "company": "Sanofi",
       "title": "2027 Summer Co op Process and CMC Data Science Waltham MA",
-      "url": "https://sanofi.wd3.myworkdayjobs.com/en-US/sanoficareers/job/Waltham-MA/XMLNAME-2027-Summer-Co-op-Process-and-CMC-Data-Science-Waltham-MA_R2864636",
+      "url": "https://sanofi.wd3.myworkdayjobs.com/en-US/sanoficareers/job/Waltham-MA/XMLNAME-2027-Summer-Co-op-Process-and-CMC-Data-Science-Waltham-MA_R2864640",
       "location": "Waltham, MA",
       "source": "speedyapply 2027 AI new-grad list"
     },
@@ -358,5 +358,5 @@
       "source": "Simplify new-grad list"
     }
   ],
-  "last_run": "2026-12-12 15:02 UTC"
+  "last_run": "2026-12-13 04:29 UTC"
 }
