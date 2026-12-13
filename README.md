@@ -115,7 +115,7 @@ ANTHROPIC_API_KEY=... python -m scripts.update
 
 <!-- BOARD:START -->
 
-**84 open roles** · 7 new this week · 20 above your $300K line · 64 near it · last run 2026-12-13 04:29 UTC · AI spend this month $7.43 of $100
+**83 open roles** · 6 new this week · 20 above your $300K line · 63 near it · last run 2026-12-13 13:40 UTC · AI spend this month $7.82 of $100
 
 Roles the board added in the last 7 days come first; the rest follow by pay tier.
 
@@ -123,7 +123,6 @@ Roles the board added in the last 7 days come first; the rest follow by pay tier
 
 | Added | Company | Role | Location | Est. year-1 pay (vs offer) | Fit | H-1B | Posted |
 |---|---|---|---|---|---|---|---|
-| Dec 12 | Meta | [AI Research Scientist for Advanced Materials Discovery](https://jobs.stevenagefc.com/jobs/ai-research-scientist-for-advanced-materials-discovery-redmond-washington/2759585329-2/) | Redmond, WA | $220K–$330K (-8%) | ●●●●● | sponsors | 2026-05-06 |
 | Dec 12 | ByteDance | [Research Scientist New Grad - Multiple Teams](https://jobs.bytedance.com/en/position/7716613823698241797/detail) | San Jose, CA | $250K–$400K (+8%) | ●●●● | sponsors | 2026-12-08 |
 | Dec 11 | ByteDance | [Video/Image AI/ML Software Engineer Graduate - Video and Edge - Multimedia Lab](https://jobs.bytedance.com/en/position/7704089625815468293/detail) | San Jose, CA | $220K–$330K (-8%) | ●●● | sponsors | 2026-11-03 |
 | Dec 9 | TikTok | [Applied AI Research Scientist - Graduate (TikTok Content Ecology) - 2027 Start (PhD)](https://zapply.jobs/jobs/1ed86fa9-7258-417f-894b-5e306b50f216/) | California, US | $220K–$330K (-8%) | ●●●● | sponsors | 2026-12-06 |
@@ -259,7 +258,8 @@ These passed the keyword filters but weren't screened (AI off or the monthly bud
 | Google | [Research Scientist, Climate and Energy](https://www.google.com/about/careers/applications/jobs/results/98942829060858566-research-scientist-climate-and-energy) | United States | Google careers search |
 | Google | [Research Scientist, Quantum Error Correction Experiments, Quantum AI](https://www.google.com/about/careers/applications/jobs/results/141343429106770630-research-scientist-quantum-error-correction-experiments-quantum-ai) | United States | Google careers search |
 | Google | [Research Scientist, Materials and TLS, Quantum AI](https://www.google.com/about/careers/applications/jobs/results/141493043218784966-research-scientist-materials-and-tls-quantum-ai) | United States | Google careers search |
-| NVIDIA | [Research Scientist, Deep Learning and Computer Vision - New College Graduate](https://jobs.nvidia.com/careers/job/893395293387) |  | Claude web search: research scientist PhD university graduate 2027 machine lear |
+| Amphiform | [Computational Materials Scientist for Machine-Learned Interatomic Potentials (MD/DFT)](https://freehire.me/jobs/computational-materials-scientist-for-machine-learned-interatomic-potentials-md-dft-in-united-energy-jobline-zr-ds2crl4q) | United States (exact city not shown) | Claude web search: Meta FAIR chemistry OR AI for science research job |
+| TikTok Inc. (ByteDance) | [Research Scientist Graduate (Seed-Multimodal Interaction and World Model) – 2027 Start (PhD)](https://cdc.wpi.edu/jobs/tiktok-inc-research-scientist-graduate-seed-multimodal-interaction-and-world-model-2027-start-phd/) | San Jose, CA | Claude web search: "2027 Start (PhD)" research scientist AI for Science ByteDan |
 | TikTok | [Data Scientist Graduate - TikTok Product - 2027 Start - PhD](https://lifeattiktok.com/search/7714180602812221701) | San Jose, CA | speedyapply 2027 AI new-grad list |
 | Rivian | [Early Career - AI Platform - Autonomy](https://us-careers-rivian.icims.com/jobs/37688/job) | Palo Alto, CA | speedyapply 2027 AI new-grad list |
 | Sanofi | [2027 Summer Co op Process and CMC Data Science Waltham MA](https://sanofi.wd3.myworkdayjobs.com/en-US/sanoficareers/job/Waltham-MA/XMLNAME-2027-Summer-Co-op-Process-and-CMC-Data-Science-Waltham-MA_R2864640) | Waltham, MA | speedyapply 2027 AI new-grad list |
@@ -276,14 +276,16 @@ These passed the keyword filters but weren't screened (AI off or the monthly bud
 
 ### Closed recently
 
+- Meta, AI Research Scientist for Advanced Materials Discovery (2026-12-13)
 - Meta, Research Scientist, AI for Science (PhD) (2026-12-11)
 - Apple, AIML - ML Researcher, AFM (2026-12-11)
 - Lila Sciences, Machine Learning Engineer, Physical Sciences AI (2026-12-09)
 - xAI (SpaceXSI), Mid-training (2026-12-01)
 - xAI (SpaceXSI), Post-Training and RL (2026-12-01)
 
-<details><summary>Screened out (294)</summary>
+<details><summary>Screened out (295)</summary>
 
+- [Meta, AI Research Scientist for Advanced Materials Discovery](https://jobs.stevenagefc.com/jobs/ai-research-scientist-for-advanced-materials-discovery-redmond-washington/2759585329-2/): Closed: the posting stopped showing as open (checked 2026-12-13).
 - [St. Jude Children's Research Hospital, AI Scientific Computing Engineer](https://stjude.wd1.myworkdayjobs.com/en-US/stjude/job/Memphis-TN/AI-Scientific-Computing-Engineer_JR8286-1): Estimated $105K–$145K, below your line.
 - [Trinzic, Entry-Level Research Engineer - AI/ML Assurance](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Moffett-Field-California/Entry-Level-Research-Engineer---AI-ML-Assurance_R3002210): Estimated $130K–$170K, below your line.
 - [NVIDIA, Deep Learning Software Engineer New Grad - Inference and Model Optimization](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928): Estimated $190K–$280K, below your line.
@@ -483,7 +485,6 @@ These passed the keyword filters but weren't screened (AI off or the monthly bud
 - [Applied Intuition, Research Engineer New Grad](https://jobs.ashbyhq.com/applied/45fc41cd-8280-4010-ba1f-def6114b3e39/application?embed=true): Posted base $140K–$200K plus private-company equity for MS/PhD Dec 2026–Summer 2027 grads; est. $180K–$280K total, midpoint about $230K, below the line; research focus is VLA/world-model autonomy and robotics.
 - [Bot Auto, Algorithm Engineer New Grad - Deep Learning & Vision](https://job-boards.greenhouse.io/botauto/jobs/5371947008): Autonomous-trucking perception/3D-vision new-grad role (BS/MS/PhD) in Houston with no pay printed; an early-stage trucking startup likely lands $150K–$230K total, below the line.
 - [Preference Model, Member of Technical Staff New Grad - Machine Learning Capabilities](https://jobs.ashbyhq.com/Preference-Model/44642065-e592-44ba-810d-a019703463b6/application): Posted SF base $165K–$200K plus seed-stage equity and a discretionary bonus advertised as $0–$300K+; est. $200K–$280K total without that bonus upside, midpoint below the line. Says visa sponsorship is available but wants recent grads who can start soon, not a May 2027 start.
-- [SRI International, Materials Research Scientist/Engineer](https://careers-sri.icims.com/jobs/6428/materials-research-scientist-engineer/job): Nanophotonics/metasurface materials research (PhD, 0–2 years) at a nonprofit institute that requires U.S. citizenship with DoD security-clearance eligibility; posted salary $115,710–$172,115, far below the line.
 
 </details>
 

@@ -1,11 +1,11 @@
 {
-  "runs": 94,
+  "runs": 95,
   "spend": {
     "2026-10": 4.3578,
     "2026-11": 18.6748,
-    "2026-12": 7.432
+    "2026-12": 7.8242
   },
-  "discovery_cursor": 16,
+  "discovery_cursor": 5,
   "review": [
     {
       "company": "Schrödinger",
@@ -260,11 +260,18 @@
       "source": "Google careers search"
     },
     {
-      "company": "NVIDIA",
-      "title": "Research Scientist, Deep Learning and Computer Vision - New College Graduate",
-      "url": "https://jobs.nvidia.com/careers/job/893395293387",
-      "location": "",
-      "source": "Claude web search: research scientist PhD university graduate 2027 machine lear"
+      "company": "Amphiform",
+      "title": "Computational Materials Scientist for Machine-Learned Interatomic Potentials (MD/DFT)",
+      "url": "https://freehire.me/jobs/computational-materials-scientist-for-machine-learned-interatomic-potentials-md-dft-in-united-energy-jobline-zr-ds2crl4q",
+      "location": "United States (exact city not shown)",
+      "source": "Claude web search: Meta FAIR chemistry OR AI for science research job"
+    },
+    {
+      "company": "TikTok Inc. (ByteDance)",
+      "title": "Research Scientist Graduate (Seed-Multimodal Interaction and World Model) – 2027 Start (PhD)",
+      "url": "https://cdc.wpi.edu/jobs/tiktok-inc-research-scientist-graduate-seed-multimodal-interaction-and-world-model-2027-start-phd/",
+      "location": "San Jose, CA",
+      "source": "Claude web search: \"2027 Start (PhD)\" research scientist AI for Science ByteDan"
     },
     {
       "company": "TikTok",
@@ -358,5 +365,5 @@
       "source": "Simplify new-grad list"
     }
   ],
-  "last_run": "2026-12-13 04:29 UTC"
+  "last_run": "2026-12-13 13:40 UTC"
 }

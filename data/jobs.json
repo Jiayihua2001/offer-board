@@ -2519,35 +2519,6 @@
     "stale": false
   },
   {
-    "company": "Meta",
-    "role": "AI Research Scientist for Advanced Materials Discovery",
-    "est": [
-      220,
-      330
-    ],
-    "id": "meta-ai-research-scientist-for-advanc-35daa6",
-    "track": "science",
-    "location": "Redmond, WA",
-    "base": "Pay not listed in the posting",
-    "fit": 5,
-    "why": "The role targets AI for materials discovery, which matches the candidate's PhD research in ML for materials and their lead development of GAtor 2.0 (UMA, MACE and AIMNet2 ML interatomic potentials, large-scale evolutionary crystal structure search, experimental PXRD validation). Their PyTorch and HPC/distributed computing experience would also transfer directly to Reality Labs-style research.",
-    "caveat": "The page text was unavailable, so the level, pay, posting date, open status and visa sponsorship are unverified. The estimate is based on typical Meta PhD research scientist packages (base plus bonus plus RSUs), and the posting could be aimed at more experienced hires. The listing also comes from a third-party job board, so it may be stale.",
-    "posted": "2026-05-06",
-    "source": "Claude web search: Meta Reality Labs Research materials discovery AI research s",
-    "url": "https://jobs.stevenagefc.com/jobs/ai-research-scientist-for-advanced-materials-discovery-redmond-washington/2759585329-2/",
-    "visa": [
-      "yes",
-      "Files H-1B petitions regularly (public Department of Labor data)."
-    ],
-    "ats": null,
-    "added": "2026-12-12",
-    "first_seen": "2026-12-12",
-    "last_checked": "2026-12-13",
-    "last_open": "2026-12-12",
-    "check_failures": 1,
-    "stale": false
-  },
-  {
     "company": "ByteDance",
     "role": "Research Scientist New Grad - Multiple Teams",
     "est": [
