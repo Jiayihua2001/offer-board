@@ -1,11 +1,11 @@
 {
-  "runs": 97,
+  "runs": 98,
   "spend": {
     "2026-10": 4.3578,
     "2026-11": 18.6748,
-    "2026-12": 8.5819
+    "2026-12": 8.9882
   },
-  "discovery_cursor": 4,
+  "discovery_cursor": 14,
   "review": [
     {
       "company": "Schrödinger",
@@ -247,31 +247,24 @@
     },
     {
       "company": "Google",
-      "title": "Research Scientist, Quantum Error Correction Experiments, Quantum AI",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/141343429106770630-research-scientist-quantum-error-correction-experiments-quantum-ai",
-      "location": "United States",
-      "source": "Google careers search"
-    },
-    {
-      "company": "Google",
       "title": "Research Scientist, Materials and TLS, Quantum AI",
       "url": "https://www.google.com/about/careers/applications/jobs/results/141493043218784966-research-scientist-materials-and-tls-quantum-ai",
       "location": "United States",
       "source": "Google careers search"
     },
     {
-      "company": "Freudenberg Home and Cleaning Solutions (ChemTrend)",
-      "title": "Materials Informatics Scientist",
-      "url": "https://workopia.io/jobs/a80ce95c8be4b3262ee7301c1212e824",
-      "location": "Plymouth, MI, United States (hybrid)",
-      "source": "Claude web search: materials informatics machine learning scientist job United "
+      "company": "Lila Sciences",
+      "title": "Research Scientist, Photonic Materials Discovery",
+      "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4377093009",
+      "location": "Cambridge, MA",
+      "source": "Claude web search: agentic AI for science research scientist job United States"
     },
     {
-      "company": "Amphiform",
+      "company": "Startup (via freehire listing)",
       "title": "Computational Materials Scientist for Machine-Learned Interatomic Potentials (MD/DFT)",
       "url": "https://freehire.me/jobs/computational-materials-scientist-for-machine-learned-interatomic-potentials-md-dft-in-united-energy-jobline-zr-ds2crl4q",
-      "location": "United States (listed as 'United, US'; verify)",
-      "source": "Claude web search: machine learning interatomic potential research scientist jo"
+      "location": "United States (exact city unclear)",
+      "source": "Claude web search: foundation model for materials or chemistry research enginee"
     },
     {
       "company": "TikTok",
@@ -351,5 +344,5 @@
       "source": "Simplify new-grad list"
     }
   ],
-  "last_run": "2026-12-14 14:27 UTC"
+  "last_run": "2026-12-15 10:10 UTC"
 }
