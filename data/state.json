@@ -1,11 +1,11 @@
 {
-  "runs": 98,
+  "runs": 99,
   "spend": {
     "2026-10": 4.3578,
     "2026-11": 18.6748,
-    "2026-12": 8.9882
+    "2026-12": 9.3748
   },
-  "discovery_cursor": 14,
+  "discovery_cursor": 3,
   "review": [
     {
       "company": "Schrödinger",
@@ -65,7 +65,7 @@
     },
     {
       "company": "Lila Sciences",
-      "title": "Scientist II/ Senior ML Scientist,  Multimodal Scientific Data Extraction & Understanding",
+      "title": "ML Scientist,  Multimodal Scientific Data Extraction & Understanding",
       "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4477297009",
       "location": "Cambridge, MA USA; San Francisco, CA USA",
       "source": "Greenhouse (lilasciences)"
@@ -253,18 +253,25 @@
       "source": "Google careers search"
     },
     {
-      "company": "Lila Sciences",
-      "title": "Research Scientist, Photonic Materials Discovery",
-      "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4377093009",
-      "location": "Cambridge, MA",
-      "source": "Claude web search: agentic AI for science research scientist job United States"
+      "company": "Amphiform",
+      "title": "Computational Materials Scientist: Machine-Learned Interatomic Potentials (MD/DFT)",
+      "url": "https://amphiform.com/careers/",
+      "location": "Flexible (verify US location)",
+      "source": "Claude web search: quantum chemistry machine learning research scientist job Un"
     },
     {
-      "company": "Startup (via freehire listing)",
-      "title": "Computational Materials Scientist for Machine-Learned Interatomic Potentials (MD/DFT)",
-      "url": "https://freehire.me/jobs/computational-materials-scientist-for-machine-learned-interatomic-potentials-md-dft-in-united-energy-jobline-zr-ds2crl4q",
-      "location": "United States (exact city unclear)",
-      "source": "Claude web search: foundation model for materials or chemistry research enginee"
+      "company": "Adobe",
+      "title": "2027 University Graduate - Applied Scientist",
+      "url": "https://zapply.jobs/jobs/c5a29c6a-30bc-48a9-a49f-45d681a8b58c/",
+      "location": "Seattle, WA",
+      "source": "Claude web search: Snap OR Adobe OR Netflix research scientist PhD 2027"
+    },
+    {
+      "company": "SandboxAQ",
+      "title": "Machine Learning Scientist – Molecular Force Fields (PFAS)",
+      "url": "https://jobs.chicagoquantum.org/companies/sandboxaq/jobs/98125161-machine-learning-scientist-molecular-force-fields",
+      "location": "Not stated in listing (verify US location)",
+      "source": "Claude web search: crystal structure prediction machine learning job"
     },
     {
       "company": "TikTok",
@@ -344,5 +351,5 @@
       "source": "Simplify new-grad list"
     }
   ],
-  "last_run": "2026-12-15 10:10 UTC"
+  "last_run": "2026-12-15 19:44 UTC"
 }

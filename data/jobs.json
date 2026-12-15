@@ -174,39 +174,6 @@
     "stale": true
   },
   {
-    "id": "periodic-materials-data",
-    "company": "Periodic Labs",
-    "track": "science",
-    "role": "Research Scientist / Research Engineer, Materials Data",
-    "location": "Menlo Park, CA",
-    "base": "Base $250K–$350K, plus equity",
-    "est": [
-      280,
-      420
-    ],
-    "fit": 5,
-    "why": "Half research with lab and computational scientists, half fixing the data their LLM agents depend on: reading agent traces, finding failure modes and turning them into evaluations. Your LLM–human label-disagreement work at Amazon plus materials depth is close to a perfect match.",
-    "caveat": "Asks for 4+ years of research or industry experience in materials science; your PhD research years should count, so say so explicitly. Early-stage equity is illiquid.",
-    "posted": "Sep 1, 2026",
-    "source": "a16z portfolio job board",
-    "url": "https://jobs.a16z.com/jobs/periodic-labs/research-scientist-research-engineer-materials-data--ats-mn7ddw8dg6yjkd5er8t6hxq99x8e6krx",
-    "visa": [
-      "stated",
-      "Periodic’s postings say it sponsors visas."
-    ],
-    "ats": {
-      "type": "ashby",
-      "org": "periodic-labs",
-      "id": "c4e0774f-0f3e-4ea7-be27-fb89130c0d01"
-    },
-    "first_seen": "2026-10-25",
-    "last_checked": "2026-12-15",
-    "last_open": "2026-12-14",
-    "check_failures": 1,
-    "added": null,
-    "stale": false
-  },
-  {
     "id": "periodic-midtraining",
     "company": "Periodic Labs",
     "track": "llm",
@@ -2573,6 +2540,7 @@
     "first_seen": "2026-12-15",
     "last_checked": "2026-12-15",
     "last_open": "2026-12-15",
-    "check_failures": 0
+    "check_failures": 1,
+    "stale": false
   }
 ]

@@ -3787,5 +3787,10 @@
     "decision": "screened",
     "reason": "estimated $190K–$280K, below your line",
     "tkey": "january|applied-scientist-machine-learning"
+  },
+  "https://jobs.a16z.com/jobs/periodic-labs/research-scientist-research-engineer-materials-data--ats-mn7ddw8dg6yjkd5er8t6hxq99x8e6krx": {
+    "date": "2026-12-15",
+    "decision": "closed",
+    "tkey": "periodic-labs|research-scientist-research-engineer-materials-data"
   }
 }
