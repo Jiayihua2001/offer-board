@@ -3771,9 +3771,8 @@
     "tkey": "sanofi|2027-summer-co-op-process-and-cmc-data-science-waltham-ma"
   },
   "https://workopia.io/jobs/02d8eeb55c41f3f9b476cc336f063434": {
-    "date": "2026-12-15",
-    "decision": "added",
-    "reason": "",
+    "date": "2026-12-16",
+    "decision": "closed",
     "tkey": "nvidia|ai-scientist-agentic-ai-for-science-phd-new-college-grad-2026"
   },
   "https://pg.wd5.myworkdayjobs.com/1000/job/IVORYDALE-INNOVATION-CENTER/PhD-Data---Modeling-Scientist---North-America-Fabric-Care_R000164500": {
@@ -3792,5 +3791,11 @@
     "date": "2026-12-15",
     "decision": "closed",
     "tkey": "periodic-labs|research-scientist-research-engineer-materials-data"
+  },
+  "https://amfam.wd1.myworkdayjobs.com/en-US/amfam-private/job/WI-Madison/Associate-Technical-Engineer---Data-Science--Hybrid-_R39916": {
+    "date": "2026-12-16",
+    "decision": "screened",
+    "reason": "estimated $115K–$160K, below your line",
+    "tkey": "american-family-insurance|associate-technical-engineer-data-science-hybrid"
   }
 }
