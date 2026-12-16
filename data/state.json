@@ -1,11 +1,11 @@
 {
-  "runs": 101,
+  "runs": 102,
   "spend": {
     "2026-10": 4.3578,
     "2026-11": 18.6748,
-    "2026-12": 10.1512
+    "2026-12": 10.5437
   },
-  "discovery_cursor": 2,
+  "discovery_cursor": 12,
   "review": [
     {
       "company": "Schrödinger",
@@ -72,6 +72,13 @@
     },
     {
       "company": "Lila Sciences",
+      "title": "Scientist I, Translational Biology",
+      "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4548721009",
+      "location": "Cambridge, MA USA",
+      "source": "Greenhouse (lilasciences)"
+    },
+    {
+      "company": "Lila Sciences",
       "title": "Senior Research Associate/ Associate Scientist, Vacuum Synthesis",
       "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4535355009",
       "location": "Cambridge, MA USA",
@@ -85,10 +92,24 @@
       "source": "Greenhouse (lilasciences)"
     },
     {
+      "company": "Lila Sciences",
+      "title": "Senior Systems Engineer II, Automated Chemistry",
+      "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4534787009",
+      "location": "Cambridge, MA USA",
+      "source": "Greenhouse (lilasciences)"
+    },
+    {
       "company": "Anthropic",
       "title": "Research Scientist, Discovery (Engineering & Applied Sciences)",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5468937008",
       "location": "San Francisco, CA",
+      "source": "Greenhouse (anthropic)"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Research Scientist, Life Sciences (Infectious Disease)",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5512426008",
+      "location": "San Francisco, CA | New York City, NY",
       "source": "Greenhouse (anthropic)"
     },
     {
@@ -246,13 +267,6 @@
       "source": "Ashby (sandboxaq)"
     },
     {
-      "company": "NVIDIA",
-      "title": "Deep Learning Software Engineer, Inference and Model Optimization - New College Grad 2027",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928",
-      "location": "2 Locations",
-      "source": "Workday (NVIDIA)"
-    },
-    {
       "company": "Google",
       "title": "Research Scientist, Climate and Energy",
       "url": "https://www.google.com/about/careers/applications/jobs/results/98942829060858566-research-scientist-climate-and-energy",
@@ -267,18 +281,25 @@
       "source": "Google careers search"
     },
     {
+      "company": "TikTok Inc. (ByteDance Seed)",
+      "title": "Research Scientist Graduate (Seed-Multimodal Interaction and World Model) – 2027 Start (PhD)",
+      "url": "https://cdc.wpi.edu/jobs/tiktok-inc-research-scientist-graduate-seed-multimodal-interaction-and-world-model-2027-start-phd/",
+      "location": "San Jose, CA",
+      "source": "Claude web search: \"2027 Start (PhD)\" research scientist AI for Science ByteDan"
+    },
+    {
       "company": "Amphiform",
       "title": "Computational Materials Scientist: Machine-Learned Interatomic Potentials (MD/DFT)",
       "url": "https://amphiform.com/careers/",
       "location": "Flexible (US location not confirmed)",
-      "source": "Claude web search: foundation model for materials or chemistry research enginee"
+      "source": "Claude web search: computational chemistry machine learning scientist job PhD"
     },
     {
-      "company": "Adobe",
-      "title": "Research Scientist/Engineer (New Grad, AI/ML)",
-      "url": "https://www.speedyapply.com/jobs/at/adobe/research-scientist-engineer",
-      "location": "Seattle, WA (US)",
-      "source": "Claude web search: Snap OR Adobe OR Netflix research scientist PhD 2027"
+      "company": "Amphiform",
+      "title": "Computational Materials Scientist for Machine-Learned Interatomic Potentials (MD/DFT)",
+      "url": "https://freehire.me/jobs/computational-materials-scientist-for-machine-learned-interatomic-potentials-md-dft-in-united-energy-jobline-zr-ds2crl4q",
+      "location": "United, US (location field unclear)",
+      "source": "Claude web search: Apple AIML research scientist PhD new grad 2027"
     },
     {
       "company": "Google",
@@ -299,6 +320,13 @@
       "title": "Early Career - AI Platform - Autonomy",
       "url": "https://us-careers-rivian.icims.com/jobs/37688/job",
       "location": "Palo Alto, CA",
+      "source": "speedyapply 2027 AI new-grad list"
+    },
+    {
+      "company": "Lockheed Martin",
+      "title": "Data Scientist Asc - Early Career",
+      "url": "https://lockheedmartin.eightfold.ai/careers/job/996477990513",
+      "location": "Fort Worth, TX",
       "source": "speedyapply 2027 AI new-grad list"
     },
     {
@@ -365,5 +393,5 @@
       "source": "Simplify new-grad list"
     }
   ],
-  "last_run": "2026-12-16 11:54 UTC"
+  "last_run": "2026-12-16 21:09 UTC"
 }

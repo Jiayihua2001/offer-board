@@ -608,7 +608,7 @@
     "first_seen": "2026-10-26",
     "last_checked": "2026-12-16",
     "last_open": "2026-12-16",
-    "check_failures": 0,
+    "check_failures": 1,
     "stale": false
   },
   {
@@ -1904,7 +1904,7 @@
     "added": "2026-10-31",
     "first_seen": "2026-10-31",
     "last_checked": "2026-12-16",
-    "last_open": "2026-12-10",
+    "last_open": "2026-12-16",
     "check_failures": 0,
     "stale": false
   },
@@ -2513,5 +2513,39 @@
     "last_open": "2026-12-16",
     "check_failures": 0,
     "stale": false
+  },
+  {
+    "company": "NVIDIA",
+    "role": "Research Scientist - Robotics Research",
+    "est": [
+      220,
+      320
+    ],
+    "id": "nvidia-research-scientist-robotics-rese-7f568b",
+    "track": "science",
+    "location": "Seattle, WA",
+    "base": "Pay not listed in the posting",
+    "fit": 3,
+    "why": "The candidate's PhD-level ML research, PyTorch expertise, and large-scale distributed compute experience (GAtor 2.0 on Slurm/MPI, ML interatomic potentials) are relevant to NVIDIA research. The PPO poker agent gives a little reinforcement learning exposure. However, there is no robotics, embodied AI, or simulation background, so the match is partial.",
+    "caveat": "The page text was unavailable, so the pay, sponsorship policy, and team requirements are unverified. The role likely expects robotics or RL publications that the candidate lacks, and the pay estimate is based on typical NVIDIA PhD new-grad research scientist packages, which include base, bonus, and RSUs.",
+    "posted": "2026-12-16",
+    "source": "Simplify new-grad list",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2027_JR2031792",
+    "visa": [
+      "yes",
+      "Files H-1B petitions regularly (public Department of Labor data)."
+    ],
+    "ats": {
+      "type": "workday",
+      "host": "nvidia.wd5.myworkdayjobs.com",
+      "tenant": "nvidia",
+      "site": "NVIDIAExternalCareerSite",
+      "path": "/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2027_JR2031792"
+    },
+    "added": "2026-12-16",
+    "first_seen": "2026-12-16",
+    "last_checked": "2026-12-16",
+    "last_open": "2026-12-16",
+    "check_failures": 0
   }
 ]

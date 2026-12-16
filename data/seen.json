@@ -3797,5 +3797,23 @@
     "decision": "screened",
     "reason": "estimated $115K–$160K, below your line",
     "tkey": "american-family-insurance|associate-technical-engineer-data-science-hybrid"
+  },
+  "https://job-boards.greenhouse.io/isomorphiclabs/jobs/6286831004": {
+    "date": "2026-12-16",
+    "decision": "screened",
+    "reason": "needs more experience than a new PhD",
+    "tkey": "isomorphic-labs|drug-discovery-process-chemistry-lead-cambridge-ma"
+  },
+  "https://careers-gdms.icims.com/jobs/91570/ai-innovator-%e2%80%93-entry-level/job": {
+    "date": "2026-12-16",
+    "decision": "screened",
+    "reason": "estimated $130K–$165K, below your line",
+    "tkey": "general-dynamics-mission-systems|ai-innovator-entry-level"
+  },
+  "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2027_JR2031792": {
+    "date": "2026-12-16",
+    "decision": "added",
+    "reason": "",
+    "tkey": "nvidia|research-scientist-robotics-research"
   }
 }
