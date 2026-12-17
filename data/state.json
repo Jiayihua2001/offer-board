@@ -1,23 +1,16 @@
 {
-  "runs": 102,
+  "runs": 103,
   "spend": {
     "2026-10": 4.3578,
     "2026-11": 18.6748,
-    "2026-12": 10.5437
+    "2026-12": 10.9526
   },
-  "discovery_cursor": 12,
+  "discovery_cursor": 1,
   "review": [
     {
       "company": "Schrödinger",
       "title": "Computational Chemist",
       "url": "https://job-boards.greenhouse.io/schrdinger/jobs/8045317003",
-      "location": "New York; Cambridge, MA; San Diego; Portland",
-      "source": "Greenhouse (schrdinger)"
-    },
-    {
-      "company": "Schrödinger",
-      "title": "Computational Chemist, Target Druggability and Structure-Based Design",
-      "url": "https://job-boards.greenhouse.io/schrdinger/jobs/8045314003",
       "location": "New York; Cambridge, MA; San Diego; Portland",
       "source": "Greenhouse (schrdinger)"
     },
@@ -281,25 +274,18 @@
       "source": "Google careers search"
     },
     {
-      "company": "TikTok Inc. (ByteDance Seed)",
-      "title": "Research Scientist Graduate (Seed-Multimodal Interaction and World Model) – 2027 Start (PhD)",
-      "url": "https://cdc.wpi.edu/jobs/tiktok-inc-research-scientist-graduate-seed-multimodal-interaction-and-world-model-2027-start-phd/",
-      "location": "San Jose, CA",
-      "source": "Claude web search: \"2027 Start (PhD)\" research scientist AI for Science ByteDan"
-    },
-    {
       "company": "Amphiform",
       "title": "Computational Materials Scientist: Machine-Learned Interatomic Potentials (MD/DFT)",
       "url": "https://amphiform.com/careers/",
       "location": "Flexible (US location not confirmed)",
-      "source": "Claude web search: computational chemistry machine learning scientist job PhD"
+      "source": "Claude web search: Microsoft Research AI for Science researcher United States"
     },
     {
-      "company": "Amphiform",
-      "title": "Computational Materials Scientist for Machine-Learned Interatomic Potentials (MD/DFT)",
-      "url": "https://freehire.me/jobs/computational-materials-scientist-for-machine-learned-interatomic-potentials-md-dft-in-united-energy-jobline-zr-ds2crl4q",
-      "location": "United, US (location field unclear)",
-      "source": "Claude web search: Apple AIML research scientist PhD new grad 2027"
+      "company": "Chem-Trend (Freudenberg)",
+      "title": "Materials Informatics Scientist",
+      "url": "https://workopia.io/jobs/a80ce95c8be4b3262ee7301c1212e824",
+      "location": "Plymouth, MI (hybrid)",
+      "source": "Claude web search: materials informatics machine learning scientist job United "
     },
     {
       "company": "Google",
@@ -391,7 +377,14 @@
       "url": "https://job-boards.greenhouse.io/atoms/jobs/8980500002",
       "location": "SF; Mountain View, CA",
       "source": "Simplify new-grad list"
+    },
+    {
+      "company": "Apple",
+      "title": "AI and Machine Learning Resident - Siri Speech",
+      "url": "https://jobs.apple.com/en-us/details/200700430",
+      "location": "Cupertino, CA",
+      "source": "Simplify new-grad list"
     }
   ],
-  "last_run": "2026-12-16 21:09 UTC"
+  "last_run": "2026-12-17 06:08 UTC"
 }

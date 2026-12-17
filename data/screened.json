@@ -1,5 +1,23 @@
 [
   {
+    "name": "Apple, AI/ML Resident - Machine Learning Research",
+    "reason": "Needs more experience than a new PhD.",
+    "url": "https://jobs.apple.com/en-us/details/200700410",
+    "date": "2026-12-17"
+  },
+  {
+    "name": "Roche, Machine Learning Scientist - Quantum Chemistry",
+    "reason": "Estimated $190K–$250K, below your line.",
+    "url": "https://www.linkedin.com/jobs/computational-chemistry-jobs",
+    "date": "2026-12-17"
+  },
+  {
+    "name": "TikTok, Machine Learning Engineer Graduate (E-Commerce Supply Chain & Logistics - LLM/Agent) - 2027 Start (PhD)",
+    "url": "https://lifeattiktok.com/search/7675841339440941317",
+    "date": "2026-12-17",
+    "reason": "Closed: the posting stopped showing as open (checked 2026-12-17)."
+  },
+  {
     "name": "American Family Insurance, Associate Technical Engineer - Data Science - Hybrid",
     "reason": "Estimated $115K–$160K, below your line.",
     "url": "https://amfam.wd1.myworkdayjobs.com/en-US/amfam-private/job/WI-Madison/Associate-Technical-Engineer---Data-Science--Hybrid-_R39916",
@@ -1780,23 +1798,5 @@
     "name": "Lila Sciences, Scientist II and Computational Scientist I/II roles",
     "reason": "Base roughly $118K–$198K.",
     "url": "https://startup.jobs/computational-scientist-i-ii-soft-matter-formulations-solids-and-melts-lila-sciences-8807717"
-  },
-  {
-    "date": "2026-10-25",
-    "name": "Argonne National Laboratory, AI and autonomous-lab materials scientist",
-    "reason": "Base $116K–$181K.",
-    "url": "https://www.careercircle.com/jobs/all/all/usa/il/lemont/fcaef6f9-4a20-4973-8e36-611a2a297001"
-  },
-  {
-    "date": "2026-10-25",
-    "name": "OpenAI Residency",
-    "reason": "$18.3K a month for a six-month program, and the 2026 cycle is closed. Worth it only as a pivot into frontier-lab research.",
-    "url": "https://openai.com/residency"
-  },
-  {
-    "date": "2026-10-25",
-    "name": "NVIDIA ALCHEMI senior roles (chemistry and materials software)",
-    "reason": "Pay is fine, but they ask for 5–8+ years of experience. Revisit after a couple of years in industry.",
-    "url": "https://inferencejobs.com/companies/nvidia/jobs/senior-machine-learning-engineer-chemistry-and-materials-science"
   }
 ]

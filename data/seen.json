@@ -282,9 +282,8 @@
     "tkey": "tiktok|research-scientist-graduate-conversational-ai-2027-start-phd"
   },
   "https://lifeattiktok.com/search/7675841339440941317": {
-    "date": "2026-10-26",
-    "decision": "added",
-    "reason": "",
+    "date": "2026-12-17",
+    "decision": "closed",
     "tkey": "tiktok|machine-learning-engineer-graduate-e-commerce-supply-chain-logistics-llm-agent-2027-start-phd"
   },
   "https://jobs.bytedance.com/en/position/7671095905295075637/detail": {
@@ -3815,5 +3814,29 @@
     "decision": "added",
     "reason": "",
     "tkey": "nvidia|research-scientist-robotics-research"
+  },
+  "https://linkedin.com/jobs/computational-chemistry-jobs": {
+    "date": "2026-12-17",
+    "decision": "screened",
+    "reason": "estimated $190K–$250K, below your line",
+    "tkey": "roche|machine-learning-scientist-quantum-chemistry"
+  },
+  "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite": {
+    "date": "2026-12-17",
+    "decision": "added",
+    "reason": "",
+    "tkey": "nvidia|research-scientist-llm-and-foundation-model-phd-new-college-grad-2027"
+  },
+  "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--LLM-and-Foundation-Model---PhD-New-College-Grad-2027_JR2031505": {
+    "date": "2026-12-17",
+    "decision": "added",
+    "reason": "",
+    "tkey": "nvidia|research-scientist-llm-and-foundation-model"
+  },
+  "https://jobs.apple.com/en-us/details/200700410": {
+    "date": "2026-12-17",
+    "decision": "screened",
+    "reason": "needs more experience than a new PhD",
+    "tkey": "apple|ai-ml-resident-machine-learning-research"
   }
 }
