@@ -1875,7 +1875,7 @@
     "added": "2026-10-31",
     "first_seen": "2026-10-31",
     "last_checked": "2026-12-17",
-    "last_open": "2026-12-16",
+    "last_open": "2026-12-17",
     "check_failures": 0,
     "stale": false
   },
@@ -2546,7 +2546,8 @@
     "first_seen": "2026-12-17",
     "last_checked": "2026-12-17",
     "last_open": "2026-12-17",
-    "check_failures": 0
+    "check_failures": 0,
+    "stale": false
   },
   {
     "company": "NVIDIA",
@@ -2580,6 +2581,7 @@
     "first_seen": "2026-12-17",
     "last_checked": "2026-12-17",
     "last_open": "2026-12-17",
-    "check_failures": 0
+    "check_failures": 0,
+    "stale": false
   }
 ]

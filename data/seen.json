@@ -3838,5 +3838,29 @@
     "decision": "screened",
     "reason": "needs more experience than a new PhD",
     "tkey": "apple|ai-ml-resident-machine-learning-research"
+  },
+  "https://appliedscienceworks.com/careers.html": {
+    "date": "2026-12-17",
+    "decision": "screened",
+    "reason": "outside the US",
+    "tkey": "applied-science-works|computational-chemist-dft-atomistic-simulation"
+  },
+  "https://us-careers-rivian.icims.com/jobs/37688/job": {
+    "date": "2026-12-17",
+    "decision": "screened",
+    "reason": "estimated $150K–$230K, below your line",
+    "tkey": "rivian|early-career-ai-platform-autonomy"
+  },
+  "https://jobs.redhawk-tech.com/apply/uZB7hQfY5F/AI-Engineer-Entry-Level": {
+    "date": "2026-12-17",
+    "decision": "screened",
+    "reason": "estimated $100K–$135K, below your line",
+    "tkey": "red-hawk-technologies|ai-engineer-entry-level"
+  },
+  "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/AI-Engineer_JR108949": {
+    "date": "2026-12-17",
+    "decision": "screened",
+    "reason": "estimated $135K–$175K, below your line",
+    "tkey": "micron-technology|ai-engineer-new-grad"
   }
 }

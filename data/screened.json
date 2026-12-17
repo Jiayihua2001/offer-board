@@ -1,5 +1,17 @@
 [
   {
+    "name": "Micron Technology, AI Engineer New Grad",
+    "reason": "Estimated $135K–$175K, below your line.",
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/AI-Engineer_JR108949",
+    "date": "2026-12-17"
+  },
+  {
+    "name": "Rivian, Early Career - AI Platform - Autonomy",
+    "reason": "Estimated $150K–$230K, below your line.",
+    "url": "https://us-careers-rivian.icims.com/jobs/37688/job",
+    "date": "2026-12-17"
+  },
+  {
     "name": "Apple, AI/ML Resident - Machine Learning Research",
     "reason": "Needs more experience than a new PhD.",
     "url": "https://jobs.apple.com/en-us/details/200700410",
@@ -1786,17 +1798,5 @@
     "name": "Google DeepMind, London materials roles (Material Intelligence; Semiconductor Materials)",
     "reason": "Outside the US (London), and the semiconductor role asks for 2+ years leading a research agenda.",
     "url": "https://job-boards.greenhouse.io/deepmind/jobs/7353237"
-  },
-  {
-    "date": "2026-10-25",
-    "name": "Periodic Labs, Multiphysics Simulation Scientist and Forward Deployed Engineer (Physics & Simulation)",
-    "reason": "Base $160K–$220K and $180K–$250K.",
-    "url": "https://www.inferencejobs.com/companies/periodic-labs"
-  },
-  {
-    "date": "2026-10-25",
-    "name": "Lila Sciences, Scientist II and Computational Scientist I/II roles",
-    "reason": "Base roughly $118K–$198K.",
-    "url": "https://startup.jobs/computational-scientist-i-ii-soft-matter-formulations-solids-and-melts-lila-sciences-8807717"
   }
 ]

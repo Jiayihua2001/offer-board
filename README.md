@@ -115,7 +115,7 @@ ANTHROPIC_API_KEY=... python -m scripts.update
 
 <!-- BOARD:START -->
 
-**84 open roles** · 5 new this week · 19 above your $300K line · 65 near it · last run 2026-12-17 06:08 UTC · AI spend this month $10.95 of $100
+**84 open roles** · 5 new this week · 19 above your $300K line · 65 near it · last run 2026-12-17 18:04 UTC · AI spend this month $11.35 of $100
 
 Roles the board added in the last 7 days come first; the rest follow by pay tier.
 
@@ -261,11 +261,13 @@ These passed the keyword filters but weren't screened (AI off or the monthly bud
 | SandboxAQ | [Machine Learning Scientist - Molecular Force Fields](https://jobs.ashbyhq.com/sandboxaq/2ecf82f8-6bab-48d5-b34a-e1c745b7fc60) | United States | Ashby (sandboxaq) |
 | Google | [Research Scientist, Climate and Energy](https://www.google.com/about/careers/applications/jobs/results/98942829060858566-research-scientist-climate-and-energy) | United States | Google careers search |
 | Google | [Research Scientist, Materials and TLS, Quantum AI](https://www.google.com/about/careers/applications/jobs/results/141493043218784966-research-scientist-materials-and-tls-quantum-ai) | United States | Google careers search |
-| Amphiform | [Computational Materials Scientist: Machine-Learned Interatomic Potentials (MD/DFT)](https://amphiform.com/careers/) | Flexible (US location not confirmed) | Claude web search: Microsoft Research AI for Science researcher United States |
-| Chem-Trend (Freudenberg) | [Materials Informatics Scientist](https://workopia.io/jobs/a80ce95c8be4b3262ee7301c1212e824) | Plymouth, MI (hybrid) | Claude web search: materials informatics machine learning scientist job United  |
+| Applied Materials | [Physicist/Scientist, Doctorate Degree, New College Grad (Spring 2027)](https://zapply.jobs/jobs/801c691c-b56c-4e91-8ae8-921974385b5d/) | Santa Clara, CA | Claude web search: crystal structure prediction machine learning job |
+| Bosch Group | [Entry-Level Researcher - Computational Materials Science: Continuum Scales and Materials Discovery](https://www.indeed.com/q-phd-computational-materials-science-jobs.html) | Watertown, MA | Claude web search: crystal structure prediction machine learning job |
+| Amphiform | [Computational Materials Scientist: Machine-Learned Interatomic Potentials (MD/DFT)](https://amphiform.com/careers/) | Flexible (listed as United States) | Claude web search: autonomous lab materials AI startup hiring research scientis |
+| Bosch Group | [Research Engineer - Computational Materials Science & Self-Driving Materials Discovery](https://jobs.physicstoday.org/job/42009713/research-engineer-computational-materials-science-and-self-driving-materials-discovery/?TrackID=21) | Watertown, MA | Claude web search: autonomous lab materials AI startup hiring research scientis |
 | Google | [Research Scientist - Neutral Atoms - Quantum AI](https://www.google.com/about/careers/applications/jobs/results/98551419027497670) | Boulder, CO | speedyapply 2027 AI new-grad list |
 | TikTok | [Data Scientist Graduate - TikTok Product - 2027 Start - PhD](https://lifeattiktok.com/search/7714180602812221701) | San Jose, CA | speedyapply 2027 AI new-grad list |
-| Rivian | [Early Career - AI Platform - Autonomy](https://us-careers-rivian.icims.com/jobs/37688/job) | Palo Alto, CA | speedyapply 2027 AI new-grad list |
+| Thermo Fisher Scientific | [Immunochemistry Method Development and Validation Associate Research Scientist](https://thermofisher.wd5.myworkdayjobs.com/en-US/thermofishercareers/job/Remote-Virginia-USA/Immunochemistry-Method-Development-and-Validation-Associate-Research-Scientist_R-01377756) | Remote - Virginia, MN | speedyapply 2027 AI new-grad list |
 | Lockheed Martin | [Data Scientist Asc - Early Career](https://lockheedmartin.eightfold.ai/careers/job/996477990513) | Fort Worth, TX | speedyapply 2027 AI new-grad list |
 | SharkNinja | [Applied AI & Analytics Spring Opportunities - Jan-Jun 2027](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4713793006) | Miami, FL +2 | speedyapply 2027 AI new-grad list |
 | TikTok | [Machine Learning Engineer Graduate - E-Commerce User Growth](https://lifeattiktok.com/search/7694353236283935029) | Seattle, WA | Simplify new-grad list |
@@ -277,6 +279,9 @@ These passed the keyword filters but weren't screened (AI off or the monthly bud
 | ByteDance | [Research Scientist Graduate - AI-Native Database Systems](https://jobs.bytedance.com/en/position/7709968441256888629/detail) | San Jose, CA | Simplify new-grad list |
 | Atoms | [AI Researcher New Grad - PhD](https://job-boards.greenhouse.io/atoms/jobs/8980500002) | SF; Mountain View, CA | Simplify new-grad list |
 | Apple | [AI and Machine Learning Resident - Siri Speech](https://jobs.apple.com/en-us/details/200700430) | Cupertino, CA | Simplify new-grad list |
+| CAS | [Information Scientist-Organic Chemist](https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=5729a39e-7df8-4982-845f-dae72fb3535f) | Columbus, OH | Simplify new-grad list |
+| TikTok | [Research Engineer Graduate - Privacy Innovation Lab](https://lifeattiktok.com/search/7720069798315804933) | San Jose, CA | Simplify new-grad list |
+| Genentech | [Machine Learning Scientist - Frontier Research, AI for Drug Discovery](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Machine-Learning-Scientist--Frontier-Research--AI-for-Drug-Discovery_202612-132458) | NYC | Simplify new-grad list |
 
 ### Closed recently
 
@@ -290,6 +295,8 @@ These passed the keyword filters but weren't screened (AI off or the monthly bud
 
 <details><summary>Screened out (300)</summary>
 
+- [Micron Technology, AI Engineer New Grad](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/AI-Engineer_JR108949): Estimated $135K–$175K, below your line.
+- [Rivian, Early Career - AI Platform - Autonomy](https://us-careers-rivian.icims.com/jobs/37688/job): Estimated $150K–$230K, below your line.
 - [Apple, AI/ML Resident - Machine Learning Research](https://jobs.apple.com/en-us/details/200700410): Needs more experience than a new PhD.
 - [Roche, Machine Learning Scientist - Quantum Chemistry](https://www.linkedin.com/jobs/computational-chemistry-jobs): Estimated $190K–$250K, below your line.
 - [TikTok, Machine Learning Engineer Graduate (E-Commerce Supply Chain & Logistics - LLM/Agent) - 2027 Start (PhD)](https://lifeattiktok.com/search/7675841339440941317): Closed: the posting stopped showing as open (checked 2026-12-17).
@@ -488,8 +495,6 @@ These passed the keyword filters but weren't screened (AI off or the monthly bud
 - [NVIDIA, Research Scientist, AI for Graphics and Gaming - New College Grad 2026](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--AI-for-Graphics-and-Gaming---New-College-Grad-2026_JR2011267): Open (base $168K-$264.5K + equity) but requires deep-learning experience in image/video generation or graphics and hands-on training of large models on hundreds to thousands of GPUs; the profile has neither, and the req has carried the 2026 label since January.
 - [NVIDIA, Research Scientist, Robotics Research - PhD New College Grad 2026](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2026_JR2011473): Open and pays like the other NVIDIA Research reqs (base $168K-$264.5K + equity, est. $260K-$350K), but it is a Seattle Robotics Lab manipulation req that wants a robotics PhD with RSS/CoRL/ICRA-level publications, ROS and Isaac Sim/MuJoCo experience and hands-on robot hardware; nothing in the profile clears that bar.
 - [Qualcomm, AI Software Core Software Engineer - AI Software Platform - Machine Learning Engineering](https://qualcomm.eightfold.ai/careers/job/446718120116): Entry-level/senior AI-SDK toolchain software req (a PhD qualifies) with San Diego base $140.8K–$211.2K plus bonus and RSUs; est. $170K–$260K total, midpoint about $215K, below the line; embedded AI-software tooling, not research.
-- [SambaNova Systems, AI Performance Engineer New Grad](https://sambanova.ai/sambanova-available-positions/?gh_jid=6224936004): BS-level ML performance-engineering req (MS/PhD preferred) with posted base $131.2K–$196.8K plus equity; est. $160K–$240K total, below the line; inference bring-up and kernel optimization rather than research.
-- [Conviva, AI/ML Engineer](https://www.conviva.ai/careers/job/8036615003?gh_jid=8036615003): Posted base $180K–$250K plus private-company equity, PhD preferred; est. $195K–$280K total, midpoint about $240K, below the line; streaming/agent-analytics ML at a 20-year-old private company.
 
 </details>
 

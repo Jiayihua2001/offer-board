@@ -1,11 +1,11 @@
 {
-  "runs": 103,
+  "runs": 104,
   "spend": {
     "2026-10": 4.3578,
     "2026-11": 18.6748,
-    "2026-12": 10.9526
+    "2026-12": 11.3512
   },
-  "discovery_cursor": 1,
+  "discovery_cursor": 11,
   "review": [
     {
       "company": "Schrödinger",
@@ -274,18 +274,32 @@
       "source": "Google careers search"
     },
     {
+      "company": "Applied Materials",
+      "title": "Physicist/Scientist, Doctorate Degree, New College Grad (Spring 2027)",
+      "url": "https://zapply.jobs/jobs/801c691c-b56c-4e91-8ae8-921974385b5d/",
+      "location": "Santa Clara, CA",
+      "source": "Claude web search: crystal structure prediction machine learning job"
+    },
+    {
+      "company": "Bosch Group",
+      "title": "Entry-Level Researcher - Computational Materials Science: Continuum Scales and Materials Discovery",
+      "url": "https://www.indeed.com/q-phd-computational-materials-science-jobs.html",
+      "location": "Watertown, MA",
+      "source": "Claude web search: crystal structure prediction machine learning job"
+    },
+    {
       "company": "Amphiform",
       "title": "Computational Materials Scientist: Machine-Learned Interatomic Potentials (MD/DFT)",
       "url": "https://amphiform.com/careers/",
-      "location": "Flexible (US location not confirmed)",
-      "source": "Claude web search: Microsoft Research AI for Science researcher United States"
+      "location": "Flexible (listed as United States)",
+      "source": "Claude web search: autonomous lab materials AI startup hiring research scientis"
     },
     {
-      "company": "Chem-Trend (Freudenberg)",
-      "title": "Materials Informatics Scientist",
-      "url": "https://workopia.io/jobs/a80ce95c8be4b3262ee7301c1212e824",
-      "location": "Plymouth, MI (hybrid)",
-      "source": "Claude web search: materials informatics machine learning scientist job United "
+      "company": "Bosch Group",
+      "title": "Research Engineer - Computational Materials Science & Self-Driving Materials Discovery",
+      "url": "https://jobs.physicstoday.org/job/42009713/research-engineer-computational-materials-science-and-self-driving-materials-discovery/?TrackID=21",
+      "location": "Watertown, MA",
+      "source": "Claude web search: autonomous lab materials AI startup hiring research scientis"
     },
     {
       "company": "Google",
@@ -302,10 +316,10 @@
       "source": "speedyapply 2027 AI new-grad list"
     },
     {
-      "company": "Rivian",
-      "title": "Early Career - AI Platform - Autonomy",
-      "url": "https://us-careers-rivian.icims.com/jobs/37688/job",
-      "location": "Palo Alto, CA",
+      "company": "Thermo Fisher Scientific",
+      "title": "Immunochemistry Method Development and Validation Associate Research Scientist",
+      "url": "https://thermofisher.wd5.myworkdayjobs.com/en-US/thermofishercareers/job/Remote-Virginia-USA/Immunochemistry-Method-Development-and-Validation-Associate-Research-Scientist_R-01377756",
+      "location": "Remote - Virginia, MN",
       "source": "speedyapply 2027 AI new-grad list"
     },
     {
@@ -384,7 +398,28 @@
       "url": "https://jobs.apple.com/en-us/details/200700430",
       "location": "Cupertino, CA",
       "source": "Simplify new-grad list"
+    },
+    {
+      "company": "CAS",
+      "title": "Information Scientist-Organic Chemist",
+      "url": "https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=5729a39e-7df8-4982-845f-dae72fb3535f",
+      "location": "Columbus, OH",
+      "source": "Simplify new-grad list"
+    },
+    {
+      "company": "TikTok",
+      "title": "Research Engineer Graduate - Privacy Innovation Lab",
+      "url": "https://lifeattiktok.com/search/7720069798315804933",
+      "location": "San Jose, CA",
+      "source": "Simplify new-grad list"
+    },
+    {
+      "company": "Genentech",
+      "title": "Machine Learning Scientist - Frontier Research, AI for Drug Discovery",
+      "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Machine-Learning-Scientist--Frontier-Research--AI-for-Drug-Discovery_202612-132458",
+      "location": "NYC",
+      "source": "Simplify new-grad list"
     }
   ],
-  "last_run": "2026-12-17 06:08 UTC"
+  "last_run": "2026-12-17 18:04 UTC"
 }
