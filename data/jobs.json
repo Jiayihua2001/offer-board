@@ -2583,5 +2583,39 @@
     "last_open": "2026-12-17",
     "check_failures": 0,
     "stale": false
+  },
+  {
+    "company": "NVIDIA",
+    "role": "Research Scientist, Optics and Photonics - PhD New College Grad 2027",
+    "est": [
+      220,
+      330
+    ],
+    "id": "nvidia-research-scientist-optics-and-ph-deccbf",
+    "track": "science",
+    "location": "US, CA, Santa Clara",
+    "base": "Pay not listed in the posting",
+    "fit": 2,
+    "why": "The candidate's PhD-level ML and simulation work (GAtor 2.0 with UMA, MACE and AIMNet2 potentials, PXRD matching with experimental partners) shows a strong computational materials background that overlaps loosely with physics-based modeling. However, optics and photonics is a different subfield, and the Amazon LLM router and calibration work is not relevant here.",
+    "caveat": "The page text was unavailable, so the pay, sponsorship, and exact requirements (likely optics, photonics, or computational imaging expertise) are unverified, and the estimate is based on typical NVIDIA PhD new-grad packages (base about $150-200K plus RSUs and bonus), which may not beat the $300K Amazon offer.",
+    "posted": "",
+    "source": "Workday (NVIDIA)",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Optics-and-Photonics---PhD-New-College-Grad-2027_JR2032157-1",
+    "visa": [
+      "yes",
+      "Files H-1B petitions regularly (public Department of Labor data)."
+    ],
+    "ats": {
+      "type": "workday",
+      "host": "nvidia.wd5.myworkdayjobs.com",
+      "tenant": "nvidia",
+      "site": "NVIDIAExternalCareerSite",
+      "path": "/job/US-CA-Santa-Clara/Research-Scientist--Optics-and-Photonics---PhD-New-College-Grad-2027_JR2032157-1"
+    },
+    "added": "2026-12-18",
+    "first_seen": "2026-12-18",
+    "last_checked": "2026-12-18",
+    "last_open": "2026-12-18",
+    "check_failures": 0
   }
 ]

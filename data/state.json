@@ -1,11 +1,11 @@
 {
-  "runs": 105,
+  "runs": 106,
   "spend": {
     "2026-10": 4.3578,
     "2026-11": 18.6748,
-    "2026-12": 11.7224
+    "2026-12": 12.1258
   },
-  "discovery_cursor": 0,
+  "discovery_cursor": 10,
   "review": [
     {
       "company": "Schrödinger",
@@ -170,6 +170,13 @@
     },
     {
       "company": "OpenAI",
+      "title": "Founding Data Science Lead, Cloud Distribution and Growth",
+      "url": "https://jobs.ashbyhq.com/openai/b82699a2-5819-4276-a402-fd88f56f9246",
+      "location": "San Francisco",
+      "source": "Ashby (openai)"
+    },
+    {
+      "company": "OpenAI",
       "title": "Applied Scientist, Life Sciences",
       "url": "https://jobs.ashbyhq.com/openai/a984559b-a1b7-49d3-9610-8f9b84fac656",
       "location": "San Francisco",
@@ -260,6 +267,13 @@
       "source": "Ashby (sandboxaq)"
     },
     {
+      "company": "NVIDIA",
+      "title": "Developer Technology Engineer, AI - New College Grad 2026",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1",
+      "location": "6 Locations",
+      "source": "Workday (NVIDIA)"
+    },
+    {
       "company": "Google",
       "title": "Research Scientist, Climate and Energy",
       "url": "https://www.google.com/about/careers/applications/jobs/results/98942829060858566-research-scientist-climate-and-energy",
@@ -277,29 +291,22 @@
       "company": "Amphiform",
       "title": "Computational Materials Scientist: Machine-Learned Interatomic Potentials (MD/DFT)",
       "url": "https://amphiform.com/careers/",
-      "location": "United States (location flexible)",
-      "source": "Claude web search: Microsoft Research AI for Science researcher United States"
+      "location": "Flexible (US location not verified)",
+      "source": "Claude web search: AI for materials discovery research scientist new grad PhD 2"
     },
     {
-      "company": "Applied Materials",
-      "title": "Physicist/Scientist, Doctorate Degree, New College Grad (Spring 2027)",
-      "url": "https://jobpilot.suxrobgm.net/jobs/physicist-scientist-doctorate-degree-new-college-grad-spring-at-applied-materials-dad008",
-      "location": "Santa Clara, CA",
-      "source": "Claude web search: foundation model for materials or chemistry research enginee"
-    },
-    {
-      "company": "Amphiform",
+      "company": "Energy Jobline (hybrid materials startup)",
       "title": "Computational Materials Scientist for Machine-Learned Interatomic Potentials (MD/DFT)",
       "url": "https://freehire.me/jobs/computational-materials-scientist-for-machine-learned-interatomic-potentials-md-dft-in-united-energy-jobline-zr-ds2crl4q",
-      "location": "United, US (ambiguous; likely a listing error)",
-      "source": "Claude web search: quantum chemistry machine learning research scientist job Un"
+      "location": "United States (listed only as 'United'; verify)",
+      "source": "Claude web search: LLM applied scientist PhD new grad 2027 United States"
     },
     {
-      "company": "Freudenberg Home and Cleaning Solutions (Chem-Trend)",
-      "title": "Materials Informatics Scientist",
-      "url": "https://workopia.io/jobs/a80ce95c8be4b3262ee7301c1212e824",
-      "location": "Plymouth, MI",
-      "source": "Claude web search: materials informatics machine learning scientist job United "
+      "company": "Google",
+      "title": "Research Scientist - Quantum Error Correction - Quantum AI",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/94903870806729414",
+      "location": "Goleta, CA +3",
+      "source": "speedyapply 2027 AI new-grad list"
     },
     {
       "company": "Google",
@@ -313,6 +320,13 @@
       "title": "Data Scientist Graduate - TikTok Product - 2027 Start - PhD",
       "url": "https://lifeattiktok.com/search/7714180602812221701",
       "location": "San Jose, CA",
+      "source": "speedyapply 2027 AI new-grad list"
+    },
+    {
+      "company": "DoorDash",
+      "title": "Applied Scientist - Experimentation — New Graduate PhD",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8294468",
+      "location": "California, USA +3",
       "source": "speedyapply 2027 AI new-grad list"
     },
     {
@@ -391,14 +405,7 @@
       "url": "https://lifeattiktok.com/search/7720069798315804933",
       "location": "San Jose, CA",
       "source": "Simplify new-grad list"
-    },
-    {
-      "company": "NVIDIA",
-      "title": "Developer Technology Engineer New Grad - AI",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1",
-      "location": "Salt Lake City, UT; Austin, TX; Redmond, WA; Santa Clara, CA; Durham, NC; Boulder, CO",
-      "source": "Simplify new-grad list"
     }
   ],
-  "last_run": "2026-12-18 05:38 UTC"
+  "last_run": "2026-12-18 17:51 UTC"
 }

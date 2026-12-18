@@ -3892,5 +3892,17 @@
     "decision": "screened",
     "reason": "estimated $200K–$280K, below your line",
     "tkey": "goaly|ai-infra-engineer-new-grad"
+  },
+  "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Optics-and-Photonics---PhD-New-College-Grad-2027_JR2032157-1": {
+    "date": "2026-12-18",
+    "decision": "added",
+    "reason": "",
+    "tkey": "nvidia|research-scientist-optics-and-photonics-phd-new-college-grad-2027"
+  },
+  "https://micron.wd1.myworkdayjobs.com/en-US/external/job/Boise-ID---ID1/AI-Engineer_JR108949": {
+    "date": "2026-12-18",
+    "decision": "screened",
+    "reason": "estimated $150K–$200K, below your line",
+    "tkey": "micron-technology|new-college-grad-ai-engineer"
   }
 }
