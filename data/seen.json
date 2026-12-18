@@ -3862,5 +3862,35 @@
     "decision": "screened",
     "reason": "estimated $135K–$175K, below your line",
     "tkey": "micron-technology|ai-engineer-new-grad"
+  },
+  "https://thermofisher.wd5.myworkdayjobs.com/en-US/thermofishercareers/job/Remote-Virginia-USA/Immunochemistry-Method-Development-and-Validation-Associate-Research-Scientist_R-01377756": {
+    "date": "2026-12-18",
+    "decision": "screened",
+    "reason": "estimated $95K–$125K, below your line",
+    "tkey": "thermo-fisher-scientific|immunochemistry-method-development-and-validation-associate-research-scientist"
+  },
+  "https://lockheedmartin.eightfold.ai/careers/job/996477990513": {
+    "date": "2026-12-18",
+    "decision": "screened",
+    "reason": "estimated $105K–$145K, below your line",
+    "tkey": "lockheed-martin|data-scientist-asc-early-career"
+  },
+  "https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=5729a39e-7df8-4982-845f-dae72fb3535f": {
+    "date": "2026-12-18",
+    "decision": "screened",
+    "reason": "estimated $95K–$130K, below your line",
+    "tkey": "cas|information-scientist-organic-chemist"
+  },
+  "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Machine-Learning-Scientist--Frontier-Research--AI-for-Drug-Discovery_202612-132458": {
+    "date": "2026-12-18",
+    "decision": "screened",
+    "reason": "estimated $210K–$290K, below your line",
+    "tkey": "genentech|machine-learning-scientist-frontier-research-ai-for-drug-discovery"
+  },
+  "https://jobs.ashbyhq.com/goaly/22f06817-02e4-4e0a-b824-9ac9f6f47265?embed=true": {
+    "date": "2026-12-18",
+    "decision": "screened",
+    "reason": "estimated $200K–$280K, below your line",
+    "tkey": "goaly|ai-infra-engineer-new-grad"
   }
 }
