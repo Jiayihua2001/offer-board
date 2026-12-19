@@ -1,11 +1,11 @@
 {
-  "runs": 106,
+  "runs": 107,
   "spend": {
     "2026-10": 4.3578,
     "2026-11": 18.6748,
-    "2026-12": 12.1258
+    "2026-12": 12.498
   },
-  "discovery_cursor": 10,
+  "discovery_cursor": 20,
   "review": [
     {
       "company": "Schrödinger",
@@ -267,13 +267,6 @@
       "source": "Ashby (sandboxaq)"
     },
     {
-      "company": "NVIDIA",
-      "title": "Developer Technology Engineer, AI - New College Grad 2026",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1",
-      "location": "6 Locations",
-      "source": "Workday (NVIDIA)"
-    },
-    {
       "company": "Google",
       "title": "Research Scientist, Climate and Energy",
       "url": "https://www.google.com/about/careers/applications/jobs/results/98942829060858566-research-scientist-climate-and-energy",
@@ -288,18 +281,25 @@
       "source": "Google careers search"
     },
     {
+      "company": "Apple",
+      "title": "AIML Resident - Machine Learning Research",
+      "url": "https://zapply.jobs/jobs/12cc4318-f09e-4b1d-8674-7c29cd9115f7/",
+      "location": "San Francisco, CA",
+      "source": "Claude web search: Apple AIML research scientist PhD new grad 2027"
+    },
+    {
       "company": "Amphiform",
       "title": "Computational Materials Scientist: Machine-Learned Interatomic Potentials (MD/DFT)",
       "url": "https://amphiform.com/careers/",
-      "location": "Flexible (US location not verified)",
-      "source": "Claude web search: AI for materials discovery research scientist new grad PhD 2"
+      "location": "Flexible (listed as US)",
+      "source": "Claude web search: foundation model for materials or chemistry research enginee"
     },
     {
-      "company": "Energy Jobline (hybrid materials startup)",
-      "title": "Computational Materials Scientist for Machine-Learned Interatomic Potentials (MD/DFT)",
-      "url": "https://freehire.me/jobs/computational-materials-scientist-for-machine-learned-interatomic-potentials-md-dft-in-united-energy-jobline-zr-ds2crl4q",
-      "location": "United States (listed only as 'United'; verify)",
-      "source": "Claude web search: LLM applied scientist PhD new grad 2027 United States"
+      "company": "Chem-Trend (Freudenberg)",
+      "title": "Materials Informatics Scientist",
+      "url": "https://workopia.io/jobs/a80ce95c8be4b3262ee7301c1212e824",
+      "location": "Plymouth, MI",
+      "source": "Claude web search: materials informatics machine learning scientist job United "
     },
     {
       "company": "Google",
@@ -405,7 +405,14 @@
       "url": "https://lifeattiktok.com/search/7720069798315804933",
       "location": "San Jose, CA",
       "source": "Simplify new-grad list"
+    },
+    {
+      "company": "NVIDIA",
+      "title": "Developer Technology Engineer New Grad - AI",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1",
+      "location": "Salt Lake City, UT; Austin, TX; Redmond, WA; Santa Clara, CA; Durham, NC; Boulder, CO",
+      "source": "Simplify new-grad list"
     }
   ],
-  "last_run": "2026-12-18 17:51 UTC"
+  "last_run": "2026-12-19 05:30 UTC"
 }
