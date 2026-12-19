@@ -1,5 +1,17 @@
 [
   {
+    "name": "Character.AI, Research Engineer, AI Safety & Alignment",
+    "url": "https://jobs.ashbyhq.com/character/a7ddb640-466f-4a1f-9a94-7465006aad05",
+    "date": "2026-12-19",
+    "reason": "Closed: the posting stopped showing as open (checked 2026-12-19)."
+  },
+  {
+    "name": "Character.AI, Research Engineer, Post-Training (All Industry Levels)",
+    "url": "https://jobs.ashbyhq.com/character/449bf7c1-41d7-47a4-89a7-0ee0b31f5918",
+    "date": "2026-12-19",
+    "reason": "Closed: the posting stopped showing as open (checked 2026-12-19)."
+  },
+  {
     "name": "Micron Technology, New College Grad - AI Engineer",
     "reason": "Estimated $150K–$200K, below your line.",
     "url": "https://micron.wd1.myworkdayjobs.com/en-US/external/job/Boise-ID---ID1/AI-Engineer_JR108949",
@@ -1786,17 +1798,5 @@
     "name": "NVIDIA, AI Scientist, Agentic AI for Science (new grad)",
     "reason": "Couldn’t confirm it’s still open: applications were only guaranteed until Feb 14, 2026, and its senior sibling has closed.",
     "url": "https://inferencejobs.com/companies/nvidia/jobs/ai-scientist-agentic-ai-for-science-phd-new-college-grad-2026"
-  },
-  {
-    "date": "2026-10-25",
-    "name": "Periodic Labs, Research Scientist, Condensed Matter Theory",
-    "reason": "Couldn’t confirm it on Periodic’s own board, and it wants a condensed-matter theory PhD.",
-    "url": "https://www.startuphub.ai/jobs/periodic-labs/research-scientist-condensed-matter-theory-db3a63"
-  },
-  {
-    "date": "2026-10-25",
-    "name": "TikTok, LLM Post-Training Engineer Graduate (2027 start)",
-    "reason": "Still open, but it’s a master’s-level req, so it would likely be leveled below an L5 PhD offer.",
-    "url": "https://lifeattiktok.com/search/7673672141012093189"
   }
 ]

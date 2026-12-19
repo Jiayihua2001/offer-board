@@ -1,11 +1,11 @@
 {
-  "runs": 107,
+  "runs": 108,
   "spend": {
     "2026-10": 4.3578,
     "2026-11": 18.6748,
-    "2026-12": 12.498
+    "2026-12": 12.8949
   },
-  "discovery_cursor": 20,
+  "discovery_cursor": 9,
   "review": [
     {
       "company": "Schrödinger",
@@ -281,25 +281,11 @@
       "source": "Google careers search"
     },
     {
-      "company": "Apple",
-      "title": "AIML Resident - Machine Learning Research",
-      "url": "https://zapply.jobs/jobs/12cc4318-f09e-4b1d-8674-7c29cd9115f7/",
-      "location": "San Francisco, CA",
-      "source": "Claude web search: Apple AIML research scientist PhD new grad 2027"
-    },
-    {
       "company": "Amphiform",
       "title": "Computational Materials Scientist: Machine-Learned Interatomic Potentials (MD/DFT)",
       "url": "https://amphiform.com/careers/",
-      "location": "Flexible (listed as US)",
-      "source": "Claude web search: foundation model for materials or chemistry research enginee"
-    },
-    {
-      "company": "Chem-Trend (Freudenberg)",
-      "title": "Materials Informatics Scientist",
-      "url": "https://workopia.io/jobs/a80ce95c8be4b3262ee7301c1212e824",
-      "location": "Plymouth, MI",
-      "source": "Claude web search: materials informatics machine learning scientist job United "
+      "location": "Location flexible (US)",
+      "source": "Claude web search: machine learning interatomic potential research scientist jo"
     },
     {
       "company": "Google",
@@ -327,6 +313,13 @@
       "title": "Applied Scientist - Experimentation — New Graduate PhD",
       "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8294468",
       "location": "California, USA +3",
+      "source": "speedyapply 2027 AI new-grad list"
+    },
+    {
+      "company": "AstraZeneca",
+      "title": "Scientist - Drug Discovery - AI/ML",
+      "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/careers/job/US---Gaithersburg---MD/Scientist---Drug-Discovery--AI-ML-_R-266968",
+      "location": "Gaithersburg, MD",
       "source": "speedyapply 2027 AI new-grad list"
     },
     {
@@ -414,5 +407,5 @@
       "source": "Simplify new-grad list"
     }
   ],
-  "last_run": "2026-12-19 05:30 UTC"
+  "last_run": "2026-12-19 17:08 UTC"
 }

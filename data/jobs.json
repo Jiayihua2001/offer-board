@@ -455,39 +455,6 @@
     "stale": false
   },
   {
-    "company": "Character.AI",
-    "role": "Research Engineer, Post-Training (All Industry Levels)",
-    "est": [
-      280,
-      450
-    ],
-    "id": "character-ai-research-engineer-post-training--46a1cf",
-    "track": "llm",
-    "location": "Redwood City, CA or New York, NY",
-    "base": "$225K - $400K base; offers equity",
-    "fit": 4,
-    "why": "'All industry levels' with a PhD as the floor; alignment algorithms, data pipelines and quality signals for a deployed LLM product match the candidate's production LLM classification and quality-estimation work.",
-    "caveat": "Evergreen req first published in 2024 and consumer-chatbot focused; sponsorship is not stated and a new PhD would sit at the bottom of the $225K-$400K band.",
-    "posted": "2024-01-24",
-    "source": "Claude Code sweep 2026-10-26",
-    "url": "https://jobs.ashbyhq.com/character/449bf7c1-41d7-47a4-89a7-0ee0b31f5918",
-    "visa": [
-      "ask",
-      "The posting doesn’t say; ask the recruiter."
-    ],
-    "ats": {
-      "type": "ashby",
-      "org": "character",
-      "id": "449bf7c1-41d7-47a4-89a7-0ee0b31f5918"
-    },
-    "added": "2026-10-26",
-    "first_seen": "2026-10-26",
-    "last_checked": "2026-12-19",
-    "last_open": "2026-12-18",
-    "check_failures": 1,
-    "stale": false
-  },
-  {
     "company": "Periodic Labs",
     "role": "Research Scientist, Data",
     "est": [
@@ -866,39 +833,6 @@
     "last_checked": "2026-12-19",
     "last_open": "2026-12-19",
     "check_failures": 0,
-    "stale": false
-  },
-  {
-    "company": "Character.AI",
-    "role": "Research Engineer, AI Safety & Alignment",
-    "est": [
-      280,
-      450
-    ],
-    "id": "character-ai-research-engineer-ai-safety-alig-c26b6b",
-    "track": "llm",
-    "location": "Redwood City, CA",
-    "base": "$225K - $400K base; offers equity",
-    "fit": 3,
-    "why": "Requires a PhD with no years bar; safety evaluations, RLHF and bias/toxicity mitigation reuse the candidate's policy-classification routing and LLM-vs-human disagreement analysis.",
-    "caveat": "Safety-specific research background is expected (nice-to-have publications); sponsorship not stated.",
-    "posted": "2025-10-03",
-    "source": "Claude Code sweep 2026-10-26",
-    "url": "https://jobs.ashbyhq.com/character/a7ddb640-466f-4a1f-9a94-7465006aad05",
-    "visa": [
-      "ask",
-      "The posting doesn’t say; ask the recruiter."
-    ],
-    "ats": {
-      "type": "ashby",
-      "org": "character",
-      "id": "a7ddb640-466f-4a1f-9a94-7465006aad05"
-    },
-    "added": "2026-10-26",
-    "first_seen": "2026-10-26",
-    "last_checked": "2026-12-19",
-    "last_open": "2026-12-18",
-    "check_failures": 1,
     "stale": false
   },
   {
@@ -2618,5 +2552,39 @@
     "last_open": "2026-12-18",
     "check_failures": 0,
     "stale": false
+  },
+  {
+    "company": "NVIDIA",
+    "role": "Research Scientist - New College Grad 2027",
+    "est": [
+      240,
+      340
+    ],
+    "id": "nvidia-research-scientist-new-college-g-e9e9a6",
+    "track": "llm",
+    "location": "United States (exact site not confirmed)",
+    "base": "Pay not listed in the posting",
+    "fit": 3,
+    "why": "A 2027 PhD new-grad research scientist role matches the candidate's timeline. Their ML-for-materials work (GAtor 2.0 with UMA, MACE and AIMNet2 potentials, scaled to hundreds of Slurm/MPI processes) and their Amazon LLM routing and calibration work fit NVIDIA's GPU-heavy ML research.",
+    "caveat": "The page text was unavailable, so the team, topic, site, sponsorship and pay are all unconfirmed. The pay estimate is based on typical NVIDIA PhD new-grad base plus RSU packages, and NVIDIA research roles often favor top-venue ML publications over applied materials work.",
+    "posted": "",
+    "source": "Claude web search: research scientist PhD university graduate 2027 machine lear",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Research-Scientist---New-College-Grad-2027_JR2028039",
+    "visa": [
+      "yes",
+      "Files H-1B petitions regularly (public Department of Labor data)."
+    ],
+    "ats": {
+      "type": "workday",
+      "host": "nvidia.wd5.myworkdayjobs.com",
+      "tenant": "nvidia",
+      "site": "NVIDIAExternalCareerSite",
+      "path": "/job/Research-Scientist---New-College-Grad-2027_JR2028039"
+    },
+    "added": "2026-12-19",
+    "first_seen": "2026-12-19",
+    "last_checked": "2026-12-19",
+    "last_open": "2026-12-19",
+    "check_failures": 0
   }
 ]
