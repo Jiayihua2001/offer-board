@@ -115,7 +115,7 @@ ANTHROPIC_API_KEY=... python -m scripts.update
 
 <!-- BOARD:START -->
 
-**84 open roles** · 5 new this week · 17 above your $300K line · 67 near it · last run 2026-12-20 05:20 UTC · AI spend this month $13.29 of $100
+**84 open roles** · 5 new this week · 17 above your $300K line · 67 near it · last run 2026-12-20 17:26 UTC · AI spend this month $13.67 of $100
 
 Roles the board added in the last 7 days come first; the rest follow by pay tier.
 
@@ -262,14 +262,12 @@ These passed the keyword filters but weren't screened (AI off or the monthly bud
 | SandboxAQ | [Machine Learning Scientist - Molecular Force Fields](https://jobs.ashbyhq.com/sandboxaq/2ecf82f8-6bab-48d5-b34a-e1c745b7fc60) | United States | Ashby (sandboxaq) |
 | Google | [Research Scientist, Climate and Energy](https://www.google.com/about/careers/applications/jobs/results/98942829060858566-research-scientist-climate-and-energy) | United States | Google careers search |
 | Google | [Research Scientist, Materials and TLS, Quantum AI](https://www.google.com/about/careers/applications/jobs/results/141493043218784966-research-scientist-materials-and-tls-quantum-ai) | United States | Google careers search |
-| Applied Materials | [Physicist/Scientist, Doctorate Degree, New College Grad (Spring 2027)](https://zapply.jobs/jobs/801c691c-b56c-4e91-8ae8-921974385b5d/) | Santa Clara, CA | Claude web search: Microsoft Research AI for Science researcher United States |
-| Amphiform | [Computational Materials Scientist: Machine-Learned Interatomic Potentials (MD/DFT)](https://amphiform.com/careers/) | Flexible (US not confirmed) | Claude web search: Microsoft Research AI for Science researcher United States |
-| SandboxAQ | [Machine Learning Scientist - Molecular Force Fields (PFAS)](https://www.virtualvocations.com/job/machine-learning-scientist-3317693-i.html) | Remote (US not confirmed) | Claude web search: materials informatics machine learning scientist job United  |
-| Freudenberg Home and Cleaning Solutions | [Materials Informatics Scientist](https://workopia.io/jobs/a80ce95c8be4b3262ee7301c1212e824) | Plymouth, MI, United States | Claude web search: materials informatics machine learning scientist job United  |
+| Amphiform | [Computational Materials Scientist: Machine-Learned Interatomic Potentials (MD/DFT)](https://amphiform.com/careers/) | Flexible (verify US) | Claude web search: Meta FAIR chemistry OR AI for science research job |
 | Google | [Research Scientist - Quantum Error Correction - Quantum AI](https://www.google.com/about/careers/applications/jobs/results/94903870806729414) | Goleta, CA +3 | speedyapply 2027 AI new-grad list |
 | Google | [Research Scientist - Neutral Atoms - Quantum AI](https://www.google.com/about/careers/applications/jobs/results/98551419027497670) | Boulder, CO | speedyapply 2027 AI new-grad list |
 | TikTok | [Data Scientist Graduate - TikTok Product - 2027 Start - PhD](https://lifeattiktok.com/search/7714180602812221701) | San Jose, CA | speedyapply 2027 AI new-grad list |
 | DoorDash | [Applied Scientist - Experimentation — New Graduate PhD](https://job-boards.greenhouse.io/doordashusa/jobs/8294468) | California, USA +3 | speedyapply 2027 AI new-grad list |
+| TikTok | [Machine Learning Engineer Graduate - E-Commerce Knowledge Graph - 2027 Start](https://lifeattiktok.com/search/7694054165508557109) | Seattle, WA | speedyapply 2027 AI new-grad list |
 | SharkNinja | [Applied AI & Analytics Spring Opportunities - Jan-Jun 2027](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4713793006) | Miami, FL +2 | speedyapply 2027 AI new-grad list |
 | TikTok | [Machine Learning Engineer Graduate - E-Commerce User Growth](https://lifeattiktok.com/search/7694353236283935029) | Seattle, WA | Simplify new-grad list |
 | ByteDance | [Research Scientist](https://jobs.bytedance.com/en/position/7698902624389482757/detail) | San Jose, CA | Simplify new-grad list |
@@ -297,6 +295,7 @@ These passed the keyword filters but weren't screened (AI off or the monthly bud
 
 <details><summary>Screened out (300)</summary>
 
+- [Applied Materials, Physicist/Scientist, Doctorate Degree, New College Grad (Spring 2027)](https://zapply.jobs/jobs/801c691c-b56c-4e91-8ae8-921974385b5d/): Estimated $140K–$185K, below your line.
 - [AstraZeneca, Scientist - Drug Discovery - AI/ML](https://astrazeneca.wd3.myworkdayjobs.com/en-US/careers/job/US---Gaithersburg---MD/Scientist---Drug-Discovery--AI-ML-_R-266968): Estimated $150K–$190K, below your line.
 - [Character.AI, Research Engineer, AI Safety & Alignment](https://jobs.ashbyhq.com/character/a7ddb640-466f-4a1f-9a94-7465006aad05): Closed: the posting stopped showing as open (checked 2026-12-19).
 - [Character.AI, Research Engineer, Post-Training (All Industry Levels)](https://jobs.ashbyhq.com/character/449bf7c1-41d7-47a4-89a7-0ee0b31f5918): Closed: the posting stopped showing as open (checked 2026-12-19).
@@ -496,7 +495,6 @@ These passed the keyword filters but weren't screened (AI off or the monthly bud
 - [Periodic Labs, Forward Deployed Engineer, Physics & Simulation](https://jobs.ashbyhq.com/periodic-labs/1bab7e17-20fd-4b82-a152-98b96375a626): Periodic's own page now lists $250K-$350K + equity (the earlier screen cited $180K-$250K), but the role wants numerical continuum/PDE simulation experience (CFD, mesh generation, solver tuning) and extended on-site time in Taiwan; customer-facing engineering rather than ML research.
 - [Periodic Labs, ML Systems Engineer](https://jobs.ashbyhq.com/periodic-labs/d9180228-c113-4d5f-a4d6-793994e50b7c): $250K-$350K base + equity, but it is an ML-infrastructure req wanting deep expertise in Megatron-LM training, Ray, SGLang serving, sandboxing, CUDA/Triton kernels or NCCL, not a research role.
 - [Periodic Labs, Computational Scientist, Structural & Thermal](https://jobs.ashbyhq.com/periodic-labs/0d96f03c-8f08-44ae-a7cb-8c4bbc80976c): $250K-$350K + equity and early-career PhDs are encouraged, but the core requirement is code-level computational mechanics (custom FEM, constitutive models) with a strong solid-mechanics and heat-transfer foundation, which an ML/crystal-structure-prediction PhD does not have.
-- [Periodic Labs, Computational Scientist, Differentiable Physics](https://jobs.ashbyhq.com/periodic-labs/ccdb34b1-b67c-4dbf-8acb-fe786f2ab38b): $250K-$350K + equity and sponsors visas, but requires code-level experience building PDE/continuum solvers with at least some fluid dynamics and deep expertise in a continuum domain; the candidate's simulation background is atomistic.
 
 </details>
 
