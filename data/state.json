@@ -1,11 +1,11 @@
 {
-  "runs": 108,
+  "runs": 109,
   "spend": {
     "2026-10": 4.3578,
     "2026-11": 18.6748,
-    "2026-12": 12.8949
+    "2026-12": 13.291
   },
-  "discovery_cursor": 9,
+  "discovery_cursor": 19,
   "review": [
     {
       "company": "Schrödinger",
@@ -281,11 +281,32 @@
       "source": "Google careers search"
     },
     {
+      "company": "Applied Materials",
+      "title": "Physicist/Scientist, Doctorate Degree, New College Grad (Spring 2027)",
+      "url": "https://zapply.jobs/jobs/801c691c-b56c-4e91-8ae8-921974385b5d/",
+      "location": "Santa Clara, CA",
+      "source": "Claude web search: Microsoft Research AI for Science researcher United States"
+    },
+    {
       "company": "Amphiform",
       "title": "Computational Materials Scientist: Machine-Learned Interatomic Potentials (MD/DFT)",
       "url": "https://amphiform.com/careers/",
-      "location": "Location flexible (US)",
-      "source": "Claude web search: machine learning interatomic potential research scientist jo"
+      "location": "Flexible (US not confirmed)",
+      "source": "Claude web search: Microsoft Research AI for Science researcher United States"
+    },
+    {
+      "company": "SandboxAQ",
+      "title": "Machine Learning Scientist - Molecular Force Fields (PFAS)",
+      "url": "https://www.virtualvocations.com/job/machine-learning-scientist-3317693-i.html",
+      "location": "Remote (US not confirmed)",
+      "source": "Claude web search: materials informatics machine learning scientist job United "
+    },
+    {
+      "company": "Freudenberg Home and Cleaning Solutions",
+      "title": "Materials Informatics Scientist",
+      "url": "https://workopia.io/jobs/a80ce95c8be4b3262ee7301c1212e824",
+      "location": "Plymouth, MI, United States",
+      "source": "Claude web search: materials informatics machine learning scientist job United "
     },
     {
       "company": "Google",
@@ -313,13 +334,6 @@
       "title": "Applied Scientist - Experimentation — New Graduate PhD",
       "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8294468",
       "location": "California, USA +3",
-      "source": "speedyapply 2027 AI new-grad list"
-    },
-    {
-      "company": "AstraZeneca",
-      "title": "Scientist - Drug Discovery - AI/ML",
-      "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/careers/job/US---Gaithersburg---MD/Scientist---Drug-Discovery--AI-ML-_R-266968",
-      "location": "Gaithersburg, MD",
       "source": "speedyapply 2027 AI new-grad list"
     },
     {
@@ -407,5 +421,5 @@
       "source": "Simplify new-grad list"
     }
   ],
-  "last_run": "2026-12-19 17:08 UTC"
+  "last_run": "2026-12-20 05:20 UTC"
 }
