@@ -115,7 +115,7 @@ ANTHROPIC_API_KEY=... python -m scripts.update
 
 <!-- BOARD:START -->
 
-**85 open roles** · 6 new this week · 18 above your $300K line · 67 near it · last run 2026-12-21 05:57 UTC · AI spend this month $14.08 of $100
+**86 open roles** · 7 new this week · 18 above your $300K line · 68 near it · last run 2026-12-21 21:11 UTC · AI spend this month $14.44 of $100
 
 Roles the board added in the last 7 days come first; the rest follow by pay tier.
 
@@ -123,6 +123,7 @@ Roles the board added in the last 7 days come first; the rest follow by pay tier
 
 | Added | Company | Role | Location | Est. year-1 pay (vs offer) | Fit | H-1B | Posted |
 |---|---|---|---|---|---|---|---|
+| Dec 21 | ByteDance | [Research Scientist - Machine Learning for Science](https://www.linkedin.com/jobs/view/research-scientist-machine-learning-for-science-at-bytedance-3704587379) | San Jose, CA | $250K–$400K (+8%) | ●●●● | sponsors |  |
 | Dec 21 | NVIDIA | [Developer Technology Engineer New Grad - AI](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1) | Santa Clara, CA; Redmond, WA; Austin, TX; Durham, NC; Salt Lake City, UT; Boulder, CO | $280K–$400K (+13%) | ●●● | sponsors | 2026-12-18 |
 | Dec 19 | NVIDIA | [Research Scientist - New College Grad 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Research-Scientist---New-College-Grad-2027_JR2028039) | United States (exact site not confirmed) | $240K–$340K (-3%) | ●●● | sponsors |  |
 | Dec 18 | NVIDIA | [Research Scientist, Optics and Photonics - PhD New College Grad 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Optics-and-Photonics---PhD-New-College-Grad-2027_JR2032157-1) | US, CA, Santa Clara | $220K–$330K (-8%) | ●● | sponsors |  |
@@ -263,8 +264,9 @@ These passed the keyword filters but weren't screened (AI off or the monthly bud
 | SandboxAQ | [Machine Learning Scientist - Molecular Force Fields](https://jobs.ashbyhq.com/sandboxaq/2ecf82f8-6bab-48d5-b34a-e1c745b7fc60) | United States | Ashby (sandboxaq) |
 | Google | [Research Scientist, Climate and Energy](https://www.google.com/about/careers/applications/jobs/results/98942829060858566-research-scientist-climate-and-energy) | United States | Google careers search |
 | Google | [Research Scientist, Materials and TLS, Quantum AI](https://www.google.com/about/careers/applications/jobs/results/141493043218784966-research-scientist-materials-and-tls-quantum-ai) | United States | Google careers search |
-| Amphiform | [Computational Materials Scientist: Machine-Learned Interatomic Potentials (MD/DFT)](https://amphiform.com/careers/) | Flexible (US not confirmed) | Claude web search: agentic AI for science research scientist job United States |
-| Freudenberg (Chem-Trend) | [Materials Informatics Scientist](https://workopia.io/jobs/a80ce95c8be4b3262ee7301c1212e824) | Plymouth, MI | Claude web search: materials informatics machine learning scientist job United  |
+| Amphiform | [Computational Materials Scientist: Machine-Learned Interatomic Potentials (MD/DFT)](https://amphiform.com/careers/) | Location flexible (listed as United States on an aggregator) | Claude web search: crystal structure prediction machine learning job |
+| ByteDance | [Research Scientist in Multimodal Interaction and World Model - Seed - Graduates - 2027 Start (PhD)](https://jobright.ai/jobs/info/69fa9fcc18b94b2515bdba5b) | San Jose, CA | Claude web search: "2027 Start (PhD)" research scientist AI for Science ByteDan |
+| Microsoft | [Applied Scientist (Computer Vision)-PhD Graduate](https://zapply.jobs/jobs/87df3a48-3285-42c3-b2a2-b6cf0b5a6e1a/) | United States | Claude web search: LLM applied scientist PhD new grad 2027 United States |
 | Google | [Research Scientist - Quantum Error Correction - Quantum AI](https://www.google.com/about/careers/applications/jobs/results/94903870806729414) | Goleta, CA +3 | speedyapply 2027 AI new-grad list |
 | Google | [Research Scientist - Neutral Atoms - Quantum AI](https://www.google.com/about/careers/applications/jobs/results/98551419027497670) | Boulder, CO | speedyapply 2027 AI new-grad list |
 | TikTok | [Data Scientist Graduate - TikTok Product - 2027 Start - PhD](https://lifeattiktok.com/search/7714180602812221701) | San Jose, CA | speedyapply 2027 AI new-grad list |

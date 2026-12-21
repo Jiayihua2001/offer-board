@@ -1,11 +1,11 @@
 {
-  "runs": 111,
+  "runs": 112,
   "spend": {
     "2026-10": 4.3578,
     "2026-11": 18.6748,
-    "2026-12": 14.0829
+    "2026-12": 14.4384
   },
-  "discovery_cursor": 18,
+  "discovery_cursor": 7,
   "review": [
     {
       "company": "Schrödinger",
@@ -284,15 +284,22 @@
       "company": "Amphiform",
       "title": "Computational Materials Scientist: Machine-Learned Interatomic Potentials (MD/DFT)",
       "url": "https://amphiform.com/careers/",
-      "location": "Flexible (US not confirmed)",
-      "source": "Claude web search: agentic AI for science research scientist job United States"
+      "location": "Location flexible (listed as United States on an aggregator)",
+      "source": "Claude web search: crystal structure prediction machine learning job"
     },
     {
-      "company": "Freudenberg (Chem-Trend)",
-      "title": "Materials Informatics Scientist",
-      "url": "https://workopia.io/jobs/a80ce95c8be4b3262ee7301c1212e824",
-      "location": "Plymouth, MI",
-      "source": "Claude web search: materials informatics machine learning scientist job United "
+      "company": "ByteDance",
+      "title": "Research Scientist in Multimodal Interaction and World Model - Seed - Graduates - 2027 Start (PhD)",
+      "url": "https://jobright.ai/jobs/info/69fa9fcc18b94b2515bdba5b",
+      "location": "San Jose, CA",
+      "source": "Claude web search: \"2027 Start (PhD)\" research scientist AI for Science ByteDan"
+    },
+    {
+      "company": "Microsoft",
+      "title": "Applied Scientist (Computer Vision)-PhD Graduate",
+      "url": "https://zapply.jobs/jobs/87df3a48-3285-42c3-b2a2-b6cf0b5a6e1a/",
+      "location": "United States",
+      "source": "Claude web search: LLM applied scientist PhD new grad 2027 United States"
     },
     {
       "company": "Google",
@@ -407,5 +414,5 @@
       "source": "Simplify new-grad list"
     }
   ],
-  "last_run": "2026-12-21 05:57 UTC"
+  "last_run": "2026-12-21 21:11 UTC"
 }

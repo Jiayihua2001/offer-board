@@ -3944,5 +3944,17 @@
     "decision": "screened",
     "reason": "estimated $200K–$280K, below your line",
     "tkey": "actively-ai|applied-research-engineer-new-grad"
+  },
+  "https://job-boards.greenhouse.io/lilasciences/jobs/4557326009": {
+    "date": "2026-12-21",
+    "decision": "screened",
+    "reason": "estimated $120K–$180K, below your line",
+    "tkey": "lila-sciences|scientist-i-characterization"
+  },
+  "https://linkedin.com/jobs/view/research-scientist-machine-learning-for-science-at-bytedance-3704587379": {
+    "date": "2026-12-21",
+    "decision": "added",
+    "reason": "",
+    "tkey": "bytedance|research-scientist-machine-learning-for-science"
   }
 }
