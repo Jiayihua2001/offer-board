@@ -3952,9 +3952,8 @@
     "tkey": "lila-sciences|scientist-i-characterization"
   },
   "https://linkedin.com/jobs/view/research-scientist-machine-learning-for-science-at-bytedance-3704587379": {
-    "date": "2026-12-21",
-    "decision": "added",
-    "reason": "",
+    "date": "2026-12-22",
+    "decision": "closed",
     "tkey": "bytedance|research-scientist-machine-learning-for-science"
   },
   "https://metacareers.com/profile/job_details/2389925061779623": {
@@ -3968,5 +3967,11 @@
     "decision": "screened",
     "reason": "requires US citizenship, a green card or a clearance",
     "tkey": "jsl-technologies|sustainment-data-science-analysis-support"
+  },
+  "https://job-boards.greenhouse.io/atoms/jobs/8980500002": {
+    "date": "2026-12-22",
+    "decision": "screened",
+    "reason": "estimated $205K–$280K, below your line",
+    "tkey": "atoms|ai-researcher-new-grad-phd"
   }
 }

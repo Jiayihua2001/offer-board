@@ -1,5 +1,17 @@
 [
   {
+    "name": "Atoms, AI Researcher - New Grad (PhD)",
+    "reason": "Estimated $205K–$280K, below your line.",
+    "url": "https://job-boards.greenhouse.io/atoms/jobs/8980500002",
+    "date": "2026-12-22"
+  },
+  {
+    "name": "ByteDance, Research Scientist - Machine Learning for Science",
+    "url": "https://www.linkedin.com/jobs/view/research-scientist-machine-learning-for-science-at-bytedance-3704587379",
+    "date": "2026-12-22",
+    "reason": "Closed: the posting stopped showing as open (checked 2026-12-22)."
+  },
+  {
     "name": "Actively AI, Applied Research Engineer New Grad",
     "reason": "Estimated $200K–$280K, below your line.",
     "url": "http://www.actively.ai/careers?gh_jid=5516477008",
@@ -1786,17 +1798,5 @@
     "reason": "Estimated $200K–$270K, below your line.",
     "url": "https://www.indeed.com/q-machine-learning-research-scientist-phd-jobs.html",
     "date": "2026-10-26"
-  },
-  {
-    "name": "Applied Materials, 2026 New College Grad - Computational Chemist / Materials Scientist (Machine Learning - Reactive MLIPs)",
-    "reason": "Estimated $150K–$190K, below your line.",
-    "url": "https://www.indeed.com/q-research-scientist-machine-learning-applied-math-jobs.html",
-    "date": "2026-10-26"
-  },
-  {
-    "date": "2026-10-25",
-    "name": "Quant and trading roles (Jane Street, Citadel, Citadel Securities, SIG, Hudson River Trading)",
-    "reason": "Left off the board by request.",
-    "url": "https://www.tradermath.org/salaries/quant-researcher"
   }
 ]

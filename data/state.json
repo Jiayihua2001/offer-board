@@ -1,11 +1,11 @@
 {
-  "runs": 113,
+  "runs": 114,
   "spend": {
     "2026-10": 4.3578,
     "2026-11": 18.6748,
-    "2026-12": 14.8438
+    "2026-12": 15.2287
   },
-  "discovery_cursor": 17,
+  "discovery_cursor": 6,
   "review": [
     {
       "company": "Schrödinger",
@@ -281,25 +281,25 @@
       "source": "Google careers search"
     },
     {
-      "company": "NVIDIA",
-      "title": "Research Scientist, Deep Learning and Computer Vision - New College Graduate",
-      "url": "https://jobs.nvidia.com/careers/job/893395293387?ncid=ref-inpa-",
-      "location": "Not stated in the snippet; US location not verified",
-      "source": "Claude web search: research scientist PhD university graduate 2027 machine lear"
-    },
-    {
       "company": "Amphiform",
       "title": "Computational Materials Scientist: Machine-Learned Interatomic Potentials (MD/DFT)",
       "url": "https://amphiform.com/careers/",
-      "location": "Flexible (US, per freehire listing)",
-      "source": "Claude web search: computational chemistry machine learning scientist job PhD"
+      "location": "Flexible per posting; confirm US eligibility",
+      "source": "Claude web search: materials informatics machine learning scientist job United "
     },
     {
-      "company": "Bosch Group",
-      "title": "Research Engineer - Computational Materials Science & Self-Driving Materials Discovery",
-      "url": "https://www.indeed.com/q-phd-computational-materials-science-jobs.html",
-      "location": "Watertown, MA (hybrid)",
-      "source": "Claude web search: Microsoft Research AI for Science researcher United States"
+      "company": "Applied Materials",
+      "title": "2026 New College Grad - Computational Chemist / Materials Scientist (ML - Reactive MLIPs)",
+      "url": "https://www.indeed.com/q-phd-energy-engineering-jobs.html",
+      "location": "Santa Clara, CA",
+      "source": "Claude web search: materials informatics machine learning scientist job United "
+    },
+    {
+      "company": "Schrödinger",
+      "title": "Machine Learning Force Fields Scientist (Materials Science)",
+      "url": "https://boards.greenhouse.io/schrdinger/jobs/5025072003",
+      "location": "New York",
+      "source": "Claude web search: machine learning interatomic potential research scientist jo"
     },
     {
       "company": "Google",
@@ -334,6 +334,20 @@
       "title": "Machine Learning Engineer Graduate - E-Commerce Knowledge Graph - 2027 Start",
       "url": "https://lifeattiktok.com/search/7694054165508557109",
       "location": "Seattle, WA",
+      "source": "speedyapply 2027 AI new-grad list"
+    },
+    {
+      "company": "Colorado State University",
+      "title": "Research Scientist I - II - or III - Atmospheric Science - OPEN POOL",
+      "url": "https://csusystem.wd12.myworkdayjobs.com/en-US/fortcollins_careers/job/Fort-Collins-CO/Research-Scientist-I--II--or-III---Atmospheric-Science---OPEN-POOL_R2026109354",
+      "location": "Fort Collins, CO",
+      "source": "speedyapply 2027 AI new-grad list"
+    },
+    {
+      "company": "Trane Technologies",
+      "title": "2027 Accelerated Development Program - AI & Analytics",
+      "url": "https://tranetechnologies.wd12.myworkdayjobs.com/en-US/trane_technologies_careers/job/Davidson-North-Carolina/XMLNAME-2027-Accelerated-Development-Program---AI---Analytics_JR-7594-1",
+      "location": "Davidson, NC +1",
       "source": "speedyapply 2027 AI new-grad list"
     },
     {
@@ -393,13 +407,6 @@
       "source": "Simplify new-grad list"
     },
     {
-      "company": "Atoms",
-      "title": "AI Researcher New Grad - PhD",
-      "url": "https://job-boards.greenhouse.io/atoms/jobs/8980500002",
-      "location": "SF; Mountain View, CA",
-      "source": "Simplify new-grad list"
-    },
-    {
       "company": "Apple",
       "title": "AI and Machine Learning Resident - Siri Speech",
       "url": "https://jobs.apple.com/en-us/details/200700430",
@@ -414,5 +421,5 @@
       "source": "Simplify new-grad list"
     }
   ],
-  "last_run": "2026-12-22 06:57 UTC"
+  "last_run": "2026-12-22 19:25 UTC"
 }

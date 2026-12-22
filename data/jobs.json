@@ -2549,7 +2549,7 @@
     "added": "2026-12-18",
     "first_seen": "2026-12-18",
     "last_checked": "2026-12-22",
-    "last_open": "2026-12-18",
+    "last_open": "2026-12-22",
     "check_failures": 0,
     "stale": false
   },
@@ -2624,35 +2624,6 @@
     "stale": false
   },
   {
-    "company": "ByteDance",
-    "role": "Research Scientist - Machine Learning for Science",
-    "est": [
-      250,
-      400
-    ],
-    "id": "bytedance-research-scientist-machine-learn-5b7e71",
-    "track": "science",
-    "location": "San Jose, CA",
-    "base": "Pay not listed in the posting",
-    "fit": 4,
-    "why": "ML for science matches the candidate's PhD research on ML-accelerated crystal structure prediction (GAtor 2.0 with UMA, MACE and AIMNet2 potentials) and large-scale Slurm/MPI compute. Their PyTorch skills and LLM work from the Amazon internship (LLM router, calibrated quality estimators) add further relevance.",
-    "caveat": "The page text was unavailable, so the title, level, start date, sponsorship and pay are inferred from the listing fields and ByteDance's typical PhD new-grad packages (base, bonus and RSUs), and the scope may lean toward drug discovery or biology rather than materials.",
-    "posted": "",
-    "source": "Claude web search: \"2027 Start (PhD)\" research scientist AI for Science ByteDan",
-    "url": "https://www.linkedin.com/jobs/view/research-scientist-machine-learning-for-science-at-bytedance-3704587379",
-    "visa": [
-      "yes",
-      "Files H-1B petitions regularly (public Department of Labor data)."
-    ],
-    "ats": null,
-    "added": "2026-12-21",
-    "first_seen": "2026-12-21",
-    "last_checked": "2026-12-22",
-    "last_open": "2026-12-21",
-    "check_failures": 1,
-    "stale": false
-  },
-  {
     "company": "Meta",
     "role": "Research Scientist - Meta Recommendation Systems (PhD)",
     "est": [
@@ -2678,6 +2649,7 @@
     "first_seen": "2026-12-22",
     "last_checked": "2026-12-22",
     "last_open": "2026-12-22",
-    "check_failures": 0
+    "check_failures": 0,
+    "stale": false
   }
 ]
