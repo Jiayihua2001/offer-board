@@ -3956,5 +3956,17 @@
     "decision": "added",
     "reason": "",
     "tkey": "bytedance|research-scientist-machine-learning-for-science"
+  },
+  "https://metacareers.com/profile/job_details/2389925061779623": {
+    "date": "2026-12-22",
+    "decision": "added",
+    "reason": "",
+    "tkey": "meta|research-scientist-meta-recommendation-systems-phd"
+  },
+  "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4702232": {
+    "date": "2026-12-22",
+    "decision": "screened",
+    "reason": "requires US citizenship, a green card or a clearance",
+    "tkey": "jsl-technologies|sustainment-data-science-analysis-support"
   }
 }

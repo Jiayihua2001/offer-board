@@ -1,11 +1,11 @@
 {
-  "runs": 112,
+  "runs": 113,
   "spend": {
     "2026-10": 4.3578,
     "2026-11": 18.6748,
-    "2026-12": 14.4384
+    "2026-12": 14.8438
   },
-  "discovery_cursor": 7,
+  "discovery_cursor": 17,
   "review": [
     {
       "company": "Schrödinger",
@@ -281,25 +281,25 @@
       "source": "Google careers search"
     },
     {
+      "company": "NVIDIA",
+      "title": "Research Scientist, Deep Learning and Computer Vision - New College Graduate",
+      "url": "https://jobs.nvidia.com/careers/job/893395293387?ncid=ref-inpa-",
+      "location": "Not stated in the snippet; US location not verified",
+      "source": "Claude web search: research scientist PhD university graduate 2027 machine lear"
+    },
+    {
       "company": "Amphiform",
       "title": "Computational Materials Scientist: Machine-Learned Interatomic Potentials (MD/DFT)",
       "url": "https://amphiform.com/careers/",
-      "location": "Location flexible (listed as United States on an aggregator)",
-      "source": "Claude web search: crystal structure prediction machine learning job"
+      "location": "Flexible (US, per freehire listing)",
+      "source": "Claude web search: computational chemistry machine learning scientist job PhD"
     },
     {
-      "company": "ByteDance",
-      "title": "Research Scientist in Multimodal Interaction and World Model - Seed - Graduates - 2027 Start (PhD)",
-      "url": "https://jobright.ai/jobs/info/69fa9fcc18b94b2515bdba5b",
-      "location": "San Jose, CA",
-      "source": "Claude web search: \"2027 Start (PhD)\" research scientist AI for Science ByteDan"
-    },
-    {
-      "company": "Microsoft",
-      "title": "Applied Scientist (Computer Vision)-PhD Graduate",
-      "url": "https://zapply.jobs/jobs/87df3a48-3285-42c3-b2a2-b6cf0b5a6e1a/",
-      "location": "United States",
-      "source": "Claude web search: LLM applied scientist PhD new grad 2027 United States"
+      "company": "Bosch Group",
+      "title": "Research Engineer - Computational Materials Science & Self-Driving Materials Discovery",
+      "url": "https://www.indeed.com/q-phd-computational-materials-science-jobs.html",
+      "location": "Watertown, MA (hybrid)",
+      "source": "Claude web search: Microsoft Research AI for Science researcher United States"
     },
     {
       "company": "Google",
@@ -414,5 +414,5 @@
       "source": "Simplify new-grad list"
     }
   ],
-  "last_run": "2026-12-21 21:11 UTC"
+  "last_run": "2026-12-22 06:57 UTC"
 }
