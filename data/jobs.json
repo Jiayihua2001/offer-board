@@ -2651,5 +2651,37 @@
     "last_open": "2026-12-22",
     "check_failures": 0,
     "stale": false
+  },
+  {
+    "company": "Databricks",
+    "role": "AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027)",
+    "est": [
+      220,
+      320
+    ],
+    "id": "databricks-ai-fde-forward-deployed-engineer-a70840",
+    "track": "llm",
+    "location": "New York City, New York; San Francisco, California",
+    "base": "Pay not listed in the posting",
+    "fit": 4,
+    "why": "The role centers on building and productionizing GenAI applications and rigorously evaluating AI systems for customers. This matches the candidate's Amazon internship (cost-aware LLM router over 220K production cases, calibrated quality estimators, LLM-vs-human label-disagreement diagnosis) and their RAG agent project. Their Python/PyTorch/Hugging Face and distributed-computing skills from GAtor 2.0 support the engineering side.",
+    "caveat": "The posting does not mention visa sponsorship (Databricks generally sponsors H-1B, but this is unconfirmed), no pay is listed so the estimate rests on typical Databricks new-grad packages that include significant equity, and the role is customer-facing with 4 days/week in-office, which is a different focus than research.",
+    "posted": "2026-12-23",
+    "source": "Greenhouse (databricks)",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002",
+    "visa": [
+      "yes",
+      "Files H-1B petitions regularly (public Department of Labor data)."
+    ],
+    "ats": {
+      "type": "greenhouse",
+      "token": "databricks",
+      "id": "8975456002"
+    },
+    "added": "2026-12-23",
+    "first_seen": "2026-12-23",
+    "last_checked": "2026-12-23",
+    "last_open": "2026-12-23",
+    "check_failures": 0
   }
 ]

@@ -3991,5 +3991,23 @@
     "decision": "screened",
     "reason": "estimated $125K–$165K, below your line",
     "tkey": "trane-technologies|2027-accelerated-development-program-ai-analytics"
+  },
+  "https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002": {
+    "date": "2026-12-23",
+    "decision": "added",
+    "reason": "",
+    "tkey": "databricks|ai-fde-forward-deployed-engineer-master-s-phd-new-grad-2027"
+  },
+  "https://jobs.ashbyhq.com/openai/92427d56-1621-4662-b71e-c1166f51e5ed": {
+    "date": "2026-12-23",
+    "decision": "screened",
+    "reason": "needs more experience than a new PhD",
+    "tkey": "openai|applied-scientist-life-sciences-genomics"
+  },
+  "https://jobs.ashbyhq.com/sandboxaq/b33383d4-18c9-4eea-acab-6fdd713f5174": {
+    "date": "2026-12-23",
+    "decision": "screened",
+    "reason": "estimated $190K–$260K, below your line",
+    "tkey": "sandboxaq|computational-chemist-machine-learned-force-fields-material-discovery"
   }
 }

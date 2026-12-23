@@ -115,7 +115,7 @@ ANTHROPIC_API_KEY=... python -m scripts.update
 
 <!-- BOARD:START -->
 
-**86 open roles** · 7 new this week · 18 above your $300K line · 68 near it · last run 2026-12-23 06:19 UTC · AI spend this month $15.63 of $100
+**87 open roles** · 8 new this week · 18 above your $300K line · 69 near it · last run 2026-12-23 19:06 UTC · AI spend this month $16.03 of $100
 
 Roles the board added in the last 7 days come first; the rest follow by pay tier.
 
@@ -123,6 +123,7 @@ Roles the board added in the last 7 days come first; the rest follow by pay tier
 
 | Added | Company | Role | Location | Est. year-1 pay (vs offer) | Fit | H-1B | Posted |
 |---|---|---|---|---|---|---|---|
+| Dec 23 | Databricks | [AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027)](https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002) | New York City, New York; San Francisco, California | $220K–$320K (-10%) | ●●●● | sponsors | 2026-12-23 |
 | Dec 22 | Meta | [Research Scientist - Meta Recommendation Systems (PhD)](https://www.metacareers.com/profile/job_details/2389925061779623/) | Menlo Park, CA | $240K–$320K (-7%) | ●●● | sponsors |  |
 | Dec 21 | NVIDIA | [Developer Technology Engineer New Grad - AI](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1) | Santa Clara, CA; Redmond, WA; Austin, TX; Durham, NC; Salt Lake City, UT; Boulder, CO | $280K–$400K (+13%) | ●●● | sponsors | 2026-12-18 |
 | Dec 19 | NVIDIA | [Research Scientist - New College Grad 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Research-Scientist---New-College-Grad-2027_JR2028039) | United States (exact site not confirmed) | $240K–$340K (-3%) | ●●● | sponsors |  |
@@ -244,7 +245,6 @@ These passed the keyword filters but weren't screened (AI off or the monthly bud
 | Roblox | [[2027] Machine Learning Engineer, Early Career](https://careers.roblox.com/jobs/8486186?gh_jid=8486186) | San Mateo, CA, United States | Greenhouse (roblox) |
 | OpenAI | [Applied Scientist, Life Sciences - Protein Design](https://jobs.ashbyhq.com/openai/2ff4d4f2-2794-487c-ae9e-2e8119229a99) | San Francisco | Ashby (openai) |
 | OpenAI | [Applied Scientist, Life Sciences - Small Molecular Design](https://jobs.ashbyhq.com/openai/402b4466-0318-4e4e-ae0e-16c12dc4d982) | San Francisco | Ashby (openai) |
-| OpenAI | [Applied Scientist, Life Sciences - Genomics](https://jobs.ashbyhq.com/openai/92427d56-1621-4662-b71e-c1166f51e5ed) | San Francisco | Ashby (openai) |
 | OpenAI | [Applied Scientist, Life Sciences - Medicinal Chemistry](https://jobs.ashbyhq.com/openai/b8e2e1ba-90b6-4d59-a145-69a3f9f6808a) | San Francisco | Ashby (openai) |
 | OpenAI | [Applied Scientist, Life Sciences - Microbiology](https://jobs.ashbyhq.com/openai/537d8432-d351-4bc8-9243-d9c7a47e707c) | San Francisco | Ashby (openai) |
 | OpenAI | [Applied Scientist, Life Sciences - Molecular Biology](https://jobs.ashbyhq.com/openai/fd8dadd2-64c9-4465-8868-dc32cdc8271d) | San Francisco | Ashby (openai) |
@@ -260,18 +260,17 @@ These passed the keyword filters but weren't screened (AI off or the monthly bud
 | Chai Discovery | [Scientist, Protein Design](https://jobs.ashbyhq.com/chaidiscovery/9cc94a28-cac9-48a4-a44c-685a870b6288) | San Francisco office | Ashby (chaidiscovery) |
 | SandboxAQ | [Machine Learning Scientist – Generative Molecular Design](https://jobs.ashbyhq.com/sandboxaq/f6d8bdb1-75e5-4abe-94ea-285a7c2aa359) | United States | Ashby (sandboxaq) |
 | SandboxAQ | [Machine Learning Scientist, Generative Molecular Design (Material Discovery)](https://jobs.ashbyhq.com/sandboxaq/8579117b-a05a-4b64-9595-58fb5e83c685) | United States | Ashby (sandboxaq) |
-| SandboxAQ | [Computational Chemist - Machine Learned Force Fields, Material Discovery](https://jobs.ashbyhq.com/sandboxaq/b33383d4-18c9-4eea-acab-6fdd713f5174) | United States | Ashby (sandboxaq) |
 | SandboxAQ | [Machine Learning Scientist - Molecular Force Fields](https://jobs.ashbyhq.com/sandboxaq/2ecf82f8-6bab-48d5-b34a-e1c745b7fc60) | United States | Ashby (sandboxaq) |
 | Google | [Research Scientist, Climate and Energy](https://www.google.com/about/careers/applications/jobs/results/98942829060858566-research-scientist-climate-and-energy) | United States | Google careers search |
 | Google | [Research Scientist, Materials and TLS, Quantum AI](https://www.google.com/about/careers/applications/jobs/results/141493043218784966-research-scientist-materials-and-tls-quantum-ai) | United States | Google careers search |
-| Google DeepMind | [Research Scientist, Deep Learning, DeepMind](https://www.google.com/about/careers/applications/jobs/results/132522703104942790-research-scientist/) | Mountain View, CA, USA | Claude web search: research scientist PhD university graduate 2027 machine lear |
-| Amphiform | [Computational Materials Scientist: Machine-Learned Interatomic Potentials (MD/DFT)](https://amphiform.com/careers/) | Albuquerque, NM (listing; location flexible per employer) | Claude web search: computational chemistry machine learning scientist job PhD |
+| Amphiform | [Computational Materials Scientist: Machine-Learned Interatomic Potentials (MD/DFT)](https://amphiform.com/careers/) | Flexible (US); listed as Albuquerque, NM on a job board | Claude web search: materials informatics machine learning scientist job United  |
+| Freudenberg Home and Cleaning Solutions | [Materials Informatics Scientist](https://workopia.io/jobs/a80ce95c8be4b3262ee7301c1212e824) | Plymouth, MI, US | Claude web search: materials informatics machine learning scientist job United  |
+| Amphiform | [Computational Materials Scientist for Machine-Learned Interatomic Potentials (MD/DFT)](https://jobsearcher.com/jobs/377d0f56e3d74016529f3782/computational-materials-scientist-for-machine-learned-interatomic-potentials-mddft-at-amphiform-in-albuquerque-nm) | Albuquerque, NM | Claude web search: crystal structure prediction machine learning job |
 | Google | [Research Scientist - Quantum Error Correction - Quantum AI](https://www.google.com/about/careers/applications/jobs/results/94903870806729414) | Goleta, CA +3 | speedyapply 2027 AI new-grad list |
 | Google | [Research Scientist - Neutral Atoms - Quantum AI](https://www.google.com/about/careers/applications/jobs/results/98551419027497670) | Boulder, CO | speedyapply 2027 AI new-grad list |
 | TikTok | [Data Scientist Graduate - TikTok Product - 2027 Start - PhD](https://lifeattiktok.com/search/7714180602812221701) | San Jose, CA | speedyapply 2027 AI new-grad list |
 | DoorDash | [Applied Scientist - Experimentation — New Graduate PhD](https://job-boards.greenhouse.io/doordashusa/jobs/8294468) | California, USA +3 | speedyapply 2027 AI new-grad list |
 | TikTok | [Machine Learning Engineer Graduate - E-Commerce Knowledge Graph - 2027 Start](https://lifeattiktok.com/search/7694054165508557109) | Seattle, WA | speedyapply 2027 AI new-grad list |
-| SharkNinja | [Applied AI & Analytics Spring Opportunities - Jan-Jun 2027](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4713793006) | Miami, FL +2 | speedyapply 2027 AI new-grad list |
 | TikTok | [Machine Learning Engineer Graduate - E-Commerce Knowledge Graph](https://lifeattiktok.com/search/7679156878833682693) | San Jose, CA | Simplify new-grad list |
 | TikTok | [Machine Learning Engineer Graduate - E-Commerce User Growth](https://lifeattiktok.com/search/7694353236283935029) | Seattle, WA | Simplify new-grad list |
 | ByteDance | [Research Scientist](https://jobs.bytedance.com/en/position/7698902624389482757/detail) | San Jose, CA | Simplify new-grad list |
@@ -298,6 +297,8 @@ These passed the keyword filters but weren't screened (AI off or the monthly bud
 
 <details><summary>Screened out (300)</summary>
 
+- [SandboxAQ, Computational Chemist - Machine Learned Force Fields, Material Discovery](https://jobs.ashbyhq.com/sandboxaq/b33383d4-18c9-4eea-acab-6fdd713f5174): Estimated $190K–$260K, below your line.
+- [OpenAI, Applied Scientist, Life Sciences - Genomics](https://jobs.ashbyhq.com/openai/92427d56-1621-4662-b71e-c1166f51e5ed): Needs more experience than a new PhD.
 - [Trane Technologies, 2027 Accelerated Development Program - AI & Analytics](https://tranetechnologies.wd12.myworkdayjobs.com/en-US/trane_technologies_careers/job/Davidson-North-Carolina/XMLNAME-2027-Accelerated-Development-Program---AI---Analytics_JR-7594-1): Estimated $125K–$165K, below your line.
 - [Atoms, AI Researcher - New Grad (PhD)](https://job-boards.greenhouse.io/atoms/jobs/8980500002): Estimated $205K–$280K, below your line.
 - [ByteDance, Research Scientist - Machine Learning for Science](https://www.linkedin.com/jobs/view/research-scientist-machine-learning-for-science-at-bytedance-3704587379): Closed: the posting stopped showing as open (checked 2026-12-22).
@@ -496,8 +497,6 @@ These passed the keyword filters but weren't screened (AI off or the monthly bud
 - [TikTok, Machine Learning Engineer Graduate (E-Commerce Recommendation Live) - 2027 Start (PhD)](https://lifeattiktok.com/search/7670283981954746677): Pays about $240K–$340K but the fit is weak (Live-commerce recommendation stack from recall to mixed ranking with generative recommendation, large recommendation models and RL; the cand). Listed so you can override.
 - [Iambic Therapeutics, Machine Learning Scientist - Large Multimodal Models - Post-Training](https://jobs.ashbyhq.com/iambic-therapeutics/50be2fab-54c1-4310-8cec-3fe6123b8a8f/application?embed=true): Open on Iambic's Ashby board (remote, Boston option) and welcomes recent PhDs, but prints no pay; Iambic's sibling ML bands (Machine Learning Scientist - Clinical Prediction $148K-$186K; Discovery ML Research Scientist II/Senior $146K-$204K) imply roughly $180K-$260K total with options, below the line.
 - [Anthropic, Research Engineer, Life Sciences](https://job-boards.greenhouse.io/anthropic/jobs/5265365008): Posted salary $350K-$500K is Anthropic's mid/senior research-engineer band and the req prefers 8+ years of ML experience with demonstrated LLM training; leveled above a new PhD (Anthropic is not on the stretch list).
-- [Lila Sciences, Software Engineer, AI Platform](https://job-boards.greenhouse.io/lilasciences/jobs/4031328009): Platform software-engineering req requiring a minimum of 8 years of commercial Go/Python experience plus MLOps/Kubernetes depth; base $144K-$240K.
-- [Lila Sciences, Scientist II/Senior Scientist, Computational Biophysics](https://job-boards.greenhouse.io/lilasciences/jobs/4340155009): Requires deep hands-on molecular dynamics, MM/GBSA and RBFE/ABFE free-energy experience with protein-ligand modeling; base $140.8K-$217.8K, estimated $190K-$300K total, midpoint below the line.
 
 </details>
 

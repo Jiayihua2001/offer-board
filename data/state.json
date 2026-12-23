@@ -1,11 +1,11 @@
 {
-  "runs": 115,
+  "runs": 116,
   "spend": {
     "2026-10": 4.3578,
     "2026-11": 18.6748,
-    "2026-12": 15.6258
+    "2026-12": 16.0288
   },
-  "discovery_cursor": 16,
+  "discovery_cursor": 5,
   "review": [
     {
       "company": "Schrödinger",
@@ -142,13 +142,6 @@
     },
     {
       "company": "OpenAI",
-      "title": "Applied Scientist, Life Sciences - Genomics",
-      "url": "https://jobs.ashbyhq.com/openai/92427d56-1621-4662-b71e-c1166f51e5ed",
-      "location": "San Francisco",
-      "source": "Ashby (openai)"
-    },
-    {
-      "company": "OpenAI",
       "title": "Applied Scientist, Life Sciences - Medicinal Chemistry",
       "url": "https://jobs.ashbyhq.com/openai/b8e2e1ba-90b6-4d59-a145-69a3f9f6808a",
       "location": "San Francisco",
@@ -254,13 +247,6 @@
     },
     {
       "company": "SandboxAQ",
-      "title": "Computational Chemist - Machine Learned Force Fields, Material Discovery",
-      "url": "https://jobs.ashbyhq.com/sandboxaq/b33383d4-18c9-4eea-acab-6fdd713f5174",
-      "location": "United States",
-      "source": "Ashby (sandboxaq)"
-    },
-    {
-      "company": "SandboxAQ",
       "title": "Machine Learning Scientist - Molecular Force Fields",
       "url": "https://jobs.ashbyhq.com/sandboxaq/2ecf82f8-6bab-48d5-b34a-e1c745b7fc60",
       "location": "United States",
@@ -281,18 +267,25 @@
       "source": "Google careers search"
     },
     {
-      "company": "Google DeepMind",
-      "title": "Research Scientist, Deep Learning, DeepMind",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/132522703104942790-research-scientist/",
-      "location": "Mountain View, CA, USA",
-      "source": "Claude web search: research scientist PhD university graduate 2027 machine lear"
-    },
-    {
       "company": "Amphiform",
       "title": "Computational Materials Scientist: Machine-Learned Interatomic Potentials (MD/DFT)",
       "url": "https://amphiform.com/careers/",
-      "location": "Albuquerque, NM (listing; location flexible per employer)",
-      "source": "Claude web search: computational chemistry machine learning scientist job PhD"
+      "location": "Flexible (US); listed as Albuquerque, NM on a job board",
+      "source": "Claude web search: materials informatics machine learning scientist job United "
+    },
+    {
+      "company": "Freudenberg Home and Cleaning Solutions",
+      "title": "Materials Informatics Scientist",
+      "url": "https://workopia.io/jobs/a80ce95c8be4b3262ee7301c1212e824",
+      "location": "Plymouth, MI, US",
+      "source": "Claude web search: materials informatics machine learning scientist job United "
+    },
+    {
+      "company": "Amphiform",
+      "title": "Computational Materials Scientist for Machine-Learned Interatomic Potentials (MD/DFT)",
+      "url": "https://jobsearcher.com/jobs/377d0f56e3d74016529f3782/computational-materials-scientist-for-machine-learned-interatomic-potentials-mddft-at-amphiform-in-albuquerque-nm",
+      "location": "Albuquerque, NM",
+      "source": "Claude web search: crystal structure prediction machine learning job"
     },
     {
       "company": "Google",
@@ -327,13 +320,6 @@
       "title": "Machine Learning Engineer Graduate - E-Commerce Knowledge Graph - 2027 Start",
       "url": "https://lifeattiktok.com/search/7694054165508557109",
       "location": "Seattle, WA",
-      "source": "speedyapply 2027 AI new-grad list"
-    },
-    {
-      "company": "SharkNinja",
-      "title": "Applied AI & Analytics Spring Opportunities - Jan-Jun 2027",
-      "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4713793006",
-      "location": "Miami, FL +2",
       "source": "speedyapply 2027 AI new-grad list"
     },
     {
@@ -407,5 +393,5 @@
       "source": "Simplify new-grad list"
     }
   ],
-  "last_run": "2026-12-23 06:19 UTC"
+  "last_run": "2026-12-23 19:06 UTC"
 }
