@@ -3973,5 +3973,23 @@
     "decision": "screened",
     "reason": "estimated $205K–$280K, below your line",
     "tkey": "atoms|ai-researcher-new-grad-phd"
+  },
+  "https://builtin.com/job/ai-research-scientist-agentic-systems/4677784": {
+    "date": "2026-12-23",
+    "decision": "screened",
+    "reason": "posting is closed",
+    "tkey": "radical-ai|ai-research-scientist-agentic-systems"
+  },
+  "https://csusystem.wd12.myworkdayjobs.com/en-US/fortcollins_careers/job/Fort-Collins-CO/Research-Scientist-I--II--or-III---Atmospheric-Science---OPEN-POOL_R2026109354": {
+    "date": "2026-12-23",
+    "decision": "screened",
+    "reason": "estimated $65K–$85K, below your line",
+    "tkey": "colorado-state-university|research-scientist-i-ii-or-iii-atmospheric-science-open-pool"
+  },
+  "https://tranetechnologies.wd12.myworkdayjobs.com/en-US/trane_technologies_careers/job/Davidson-North-Carolina/XMLNAME-2027-Accelerated-Development-Program---AI---Analytics_JR-7594-1": {
+    "date": "2026-12-23",
+    "decision": "screened",
+    "reason": "estimated $125K–$165K, below your line",
+    "tkey": "trane-technologies|2027-accelerated-development-program-ai-analytics"
   }
 }
