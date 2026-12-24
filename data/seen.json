@@ -4015,5 +4015,23 @@
     "decision": "screened",
     "reason": "estimated $90K–$120K, below your line",
     "tkey": "national-interstate-insurance|associate-data-scientist-graduate-development-program"
+  },
+  "https://google.com/about/careers/applications/jobs/results/83823330850677446-research-scientist-genai-deepmind": {
+    "date": "2026-12-24",
+    "decision": "screened",
+    "reason": "posting is closed",
+    "tkey": "google-deepmind|research-scientist-genai-deepmind"
+  },
+  "https://gaig.wd1.myworkdayjobs.com/en-US/gaig_external/job/Richfield-OH-USA/Associate-Data-Scientist---2027-Graduate-Development-Program_R10019-1": {
+    "date": "2026-12-24",
+    "decision": "screened",
+    "reason": "estimated $110K–$150K, below your line",
+    "tkey": "great-american-insurance-group|associate-data-scientist-2027-graduate-development-program"
+  },
+  "https://gaig.wd1.myworkdayjobs.com/en-US/national_interstate_external/job/Richfield-OH-USA/Associate-Data-Scientist---2027-Graduate-Development-Program_R10019": {
+    "date": "2026-12-24",
+    "decision": "screened",
+    "reason": "estimated $120K–$160K, below your line",
+    "tkey": "national-interstate-insurance-company|associate-data-scientist-2027-graduate-development-program"
   }
 }
