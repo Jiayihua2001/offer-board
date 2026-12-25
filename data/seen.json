@@ -4045,5 +4045,17 @@
     "decision": "screened",
     "reason": "estimated $200K–$280K, below your line",
     "tkey": "tiktok|research-engineer-graduate-privacy-innovation-lab"
+  },
+  "https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Richfield-OH-USA/Associate-Data-Scientist---2027-Graduate-Development-Program_R10019-1": {
+    "date": "2026-12-25",
+    "decision": "screened",
+    "reason": "estimated $110K–$150K, below your line",
+    "tkey": "great-american-insurance-company|associate-data-scientist-graduate-development-program"
+  },
+  "https://boards.greenhouse.io/embed/job_app?token=8975456002": {
+    "date": "2026-12-25",
+    "decision": "added",
+    "reason": "",
+    "tkey": "databricks|ai-forward-deployed-engineer-new-grad"
   }
 }

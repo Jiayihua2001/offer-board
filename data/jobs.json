@@ -1137,7 +1137,7 @@
     "added": "2026-10-26",
     "first_seen": "2026-10-26",
     "last_checked": "2026-12-25",
-    "last_open": "2026-12-23",
+    "last_open": "2026-12-25",
     "check_failures": 0,
     "stale": false
   },
@@ -2684,5 +2684,33 @@
     "last_open": "2026-12-25",
     "check_failures": 0,
     "stale": false
+  },
+  {
+    "company": "Databricks",
+    "role": "AI Forward Deployed Engineer New Grad",
+    "est": [
+      220,
+      320
+    ],
+    "id": "databricks-ai-forward-deployed-engineer-new-b8ca4d",
+    "track": "llm",
+    "location": "SF; NYC",
+    "base": "Pay not listed in the posting",
+    "fit": 3,
+    "why": "The candidate's Amazon internship work on an LLM router, calibrated quality estimators and LLM-vs-human label diagnosis on 220K production cases, plus RAG agent experience and strong PyTorch/Hugging Face skills, maps well onto building customer-facing GenAI systems. Distributed computing experience from scaling GAtor 2.0 on Slurm/MPI clusters also helps with Databricks' data and ML platform.",
+    "caveat": "The posting is only an application form with no job description, pay range or visa statement (it merely asks about sponsorship need), and forward-deployed roles are customer-facing and consulting-like, so the pay estimate is uncertain and the fit may be less research-oriented than the candidate wants.",
+    "posted": "2026-12-23",
+    "source": "Simplify new-grad list",
+    "url": "https://boards.greenhouse.io/embed/job_app?token=8975456002",
+    "visa": [
+      "yes",
+      "Files H-1B petitions regularly (public Department of Labor data)."
+    ],
+    "ats": null,
+    "added": "2026-12-25",
+    "first_seen": "2026-12-25",
+    "last_checked": "2026-12-25",
+    "last_open": "2026-12-25",
+    "check_failures": 0
   }
 ]
