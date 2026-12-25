@@ -115,7 +115,7 @@ ANTHROPIC_API_KEY=... python -m scripts.update
 
 <!-- BOARD:START -->
 
-**87 open roles** · 7 new this week · 18 above your $300K line · 69 near it · last run 2026-12-24 18:51 UTC · AI spend this month $16.81 of $100
+**87 open roles** · 5 new this week · 18 above your $300K line · 69 near it · last run 2026-12-25 06:24 UTC · AI spend this month $17.20 of $100
 
 Roles the board added in the last 7 days come first; the rest follow by pay tier.
 
@@ -128,8 +128,6 @@ Roles the board added in the last 7 days come first; the rest follow by pay tier
 | Dec 21 | NVIDIA | [Developer Technology Engineer New Grad - AI](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1) | Santa Clara, CA; Redmond, WA; Austin, TX; Durham, NC; Salt Lake City, UT; Boulder, CO | $280K–$400K (+13%) | ●●● | sponsors | 2026-12-18 |
 | Dec 19 | NVIDIA | [Research Scientist - New College Grad 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Research-Scientist---New-College-Grad-2027_JR2028039) | United States (exact site not confirmed) | $240K–$340K (-3%) | ●●● | sponsors |  |
 | Dec 18 | NVIDIA | [Research Scientist, Optics and Photonics - PhD New College Grad 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Optics-and-Photonics---PhD-New-College-Grad-2027_JR2032157-1) | US, CA, Santa Clara | $220K–$330K (-8%) | ●● | sponsors |  |
-| Dec 17 | NVIDIA | [Research Scientist, LLM and Foundation Model - PhD New College Grad 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite) | CA, United States | $220K–$330K (-8%) | ●●●● | sponsors |  |
-| Dec 17 | NVIDIA | [Research Scientist - LLM and Foundation Model](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--LLM-and-Foundation-Model---PhD-New-College-Grad-2027_JR2031505) | Santa Clara, CA; Westford, MA; United States | $220K–$330K (-8%) | ●●●● | sponsors | 2026-12-16 |
 
 ### Above your offer line
 
@@ -185,6 +183,8 @@ Roles the board added in the last 7 days come first; the rest follow by pay tier
 | Achira | [Machine Learning Research Engineer (MLRE) - Research](https://jobs.ashbyhq.com/achira/08b9b6bd-9f8f-4a7d-9fdd-48bb19affe20) | San Francisco, CA | $220K–$330K (-8%) | ●●●● | **ask first** | 2026-04-29 |
 | ByteDance / TikTok (Global Frontier Tech Recruitment Program) | [Research Scientist - Quantum Chemistry - 2027 Start (PhD)](https://www.glassdoor.com/Job/research-scientist-phd-jobs-SRCH_KO0,22.htm) | San Jose, CA | $220K–$330K (-8%) | ●●●● | sponsors |  |
 | TikTok | [Applied AI Research Scientist - Graduate (TikTok Content Ecology) - 2027 Start (PhD)](https://zapply.jobs/jobs/1ed86fa9-7258-417f-894b-5e306b50f216/) | California, US | $220K–$330K (-8%) | ●●●● | sponsors | 2026-12-06 |
+| NVIDIA | [Research Scientist, LLM and Foundation Model - PhD New College Grad 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite) | CA, United States | $220K–$330K (-8%) | ●●●● | sponsors |  |
+| NVIDIA | [Research Scientist - LLM and Foundation Model](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--LLM-and-Foundation-Model---PhD-New-College-Grad-2027_JR2031505) | Santa Clara, CA; Westford, MA; United States | $220K–$330K (-8%) | ●●●● | sponsors | 2026-12-16 |
 | Periodic Labs | [Research Scientist, Scaling RL](https://jobs.ashbyhq.com/periodic-labs/20b122c9-b8ec-4fb0-aaf4-9b45902affe0) | Menlo Park, CA | $260K–$390K (+8%) | ●●● | says it sponsors | 2026-10-01 |
 | TikTok | [Machine Learning Engineer Graduate (E-Commerce Recommendation Foundation)- 2027 Start (PhD)](https://lifeattiktok.com/search/7672879948538284341) | San Jose, CA; Seattle, WA | $250K–$400K (+8%) | ●●● | sponsors | 2026-08-13 |
 | Chai Discovery | [Forward-Deployed Scientist](https://jobs.ashbyhq.com/chaidiscovery/e60e0d79-622d-4251-b056-d380484d9dab) | San Francisco, CA (office) | $250K–$400K (+8%) | ●●● | **ask first** | 2026-03-05 |
@@ -262,11 +262,12 @@ These passed the keyword filters but weren't screened (AI off or the monthly bud
 | SandboxAQ | [Machine Learning Scientist – Generative Molecular Design](https://jobs.ashbyhq.com/sandboxaq/f6d8bdb1-75e5-4abe-94ea-285a7c2aa359) | United States | Ashby (sandboxaq) |
 | SandboxAQ | [Machine Learning Scientist, Generative Molecular Design (Material Discovery)](https://jobs.ashbyhq.com/sandboxaq/8579117b-a05a-4b64-9595-58fb5e83c685) | United States | Ashby (sandboxaq) |
 | SandboxAQ | [Machine Learning Scientist - Molecular Force Fields](https://jobs.ashbyhq.com/sandboxaq/2ecf82f8-6bab-48d5-b34a-e1c745b7fc60) | United States | Ashby (sandboxaq) |
+| NVIDIA | [Deep Learning Software Engineer, Inference and Model Optimization - New College Grad 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928) | 2 Locations | Workday (NVIDIA) |
 | Google | [Research Scientist, Climate and Energy](https://www.google.com/about/careers/applications/jobs/results/98942829060858566-research-scientist-climate-and-energy) | United States | Google careers search |
 | Google | [Research Scientist, Materials and TLS, Quantum AI](https://www.google.com/about/careers/applications/jobs/results/141493043218784966-research-scientist-materials-and-tls-quantum-ai) | United States | Google careers search |
-| Amphiform | [Computational Materials Scientist for Machine-Learned Interatomic Potentials (MD/DFT)](https://freehire.me/jobs/computational-materials-scientist-for-machine-learned-interatomic-potentials-md-dft-in-united-energy-jobline-zr-ds2crl4q) | United, US (listed elsewhere as Albuquerque, NM) | Claude web search: LLM evaluation OR post-training research scientist PhD new g |
-| Amphiform | [Computational Materials Scientist: Machine-Learned Interatomic Potentials (MD/DFT)](https://amphiform.com/careers/) | Albuquerque, NM (location flexible) | Claude web search: materials informatics machine learning scientist job United  |
-| Freudenberg Home and Cleaning Solutions (Chem-Trend) | [Materials Informatics Scientist](https://workopia.io/jobs/a80ce95c8be4b3262ee7301c1212e824) | Plymouth, MI | Claude web search: materials informatics machine learning scientist job United  |
+| ByteDance | [Research Scientist Graduate (AI-Native Database Systems) - 2027 Start (PhD)](https://zapply.jobs/jobs/1012a5f7-2d65-438f-8fe6-2d0eba392696/) | California (US) | Claude web search: "2027 Start (PhD)" research scientist AI for Science ByteDan |
+| Amphiform | [Computational Materials Scientist: Machine-Learned Interatomic Potentials (MD/DFT)](https://amphiform.com/careers/) | Flexible (United States) | Claude web search: LLM applied scientist PhD new grad 2027 United States |
+| Johns Hopkins Applied Physics Laboratory | [2027 PhD Graduate - Artificial Intelligence and Machine Learning (AI/ML) Research Scientist](https://www.indeed.com/q-Research-Application-Scientist-PhD-New-Grad-jobs.html) | Laurel, MD (US) | Claude web search: LLM applied scientist PhD new grad 2027 United States |
 | Google | [Research Scientist - Quantum Error Correction - Quantum AI](https://www.google.com/about/careers/applications/jobs/results/94903870806729414) | Goleta, CA +3 | speedyapply 2027 AI new-grad list |
 | Google | [Research Scientist - Neutral Atoms - Quantum AI](https://www.google.com/about/careers/applications/jobs/results/98551419027497670) | Boulder, CO | speedyapply 2027 AI new-grad list |
 | TikTok | [Data Scientist Graduate - TikTok Product - 2027 Start - PhD](https://lifeattiktok.com/search/7714180602812221701) | San Jose, CA | speedyapply 2027 AI new-grad list |
@@ -281,7 +282,7 @@ These passed the keyword filters but weren't screened (AI off or the monthly bud
 | Flagship Pioneering | [AI Research Scientist](https://boards.greenhouse.io/flagshippioneeringinc/jobs/8968702002) | Cambridge, MA | Simplify new-grad list |
 | ByteDance | [Research Scientist Graduate - AI-Native Database Systems](https://jobs.bytedance.com/en/position/7709968441256888629/detail) | San Jose, CA | Simplify new-grad list |
 | Apple | [AI and Machine Learning Resident - Siri Speech](https://jobs.apple.com/en-us/details/200700430) | Cupertino, CA | Simplify new-grad list |
-| TikTok | [Research Engineer Graduate - Privacy Innovation Lab](https://lifeattiktok.com/search/7720069798315804933) | San Jose, CA | Simplify new-grad list |
+| Great American Insurance Company | [Associate Data Scientist - Graduate Development Program](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Richfield-OH-USA/Associate-Data-Scientist---2027-Graduate-Development-Program_R10019-1) | Richfield, OH | Simplify new-grad list |
 | Databricks | [AI Forward Deployed Engineer New Grad](https://boards.greenhouse.io/embed/job_app?token=8975456002) | SF; NYC | Simplify new-grad list |
 | Cognitiv | [Machine Learning Engineer New Grad - Features](https://job-boards.greenhouse.io/cognitiv/jobs/4567394009) | San Mateo, CA | Simplify new-grad list |
 
@@ -299,6 +300,8 @@ These passed the keyword filters but weren't screened (AI off or the monthly bud
 
 <details><summary>Screened out (300)</summary>
 
+- [TikTok, Research Engineer Graduate - Privacy Innovation Lab](https://lifeattiktok.com/search/7720069798315804933): Estimated $200K–$280K, below your line.
+- [Applied Materials, 2026 New College Grad - Computational Chemist / Materials Scientist (Machine Learning - Reactive MLIPs) - Doctorate Degree](https://indeed.com/q-chemical-engineering-machine-learning-jobs.html): Estimated $165K–$215K, below your line.
 - [National Interstate Insurance Company, Associate Data Scientist - 2027 Graduate Development Program](https://gaig.wd1.myworkdayjobs.com/en-US/national_interstate_external/job/Richfield-OH-USA/Associate-Data-Scientist---2027-Graduate-Development-Program_R10019): Estimated $120K–$160K, below your line.
 - [SandboxAQ, Computational Chemist - Machine Learned Force Fields, Material Discovery](https://jobs.ashbyhq.com/sandboxaq/b33383d4-18c9-4eea-acab-6fdd713f5174): Estimated $190K–$260K, below your line.
 - [OpenAI, Applied Scientist, Life Sciences - Genomics](https://jobs.ashbyhq.com/openai/92427d56-1621-4662-b71e-c1166f51e5ed): Needs more experience than a new PhD.
@@ -497,8 +500,6 @@ These passed the keyword filters but weren't screened (AI off or the monthly bud
 - [TikTok, Machine Learning Engineer Graduate (E-Commerce User Growth) - 2027 Start (PhD)](https://lifeattiktok.com/search/7694351754099804469): Pays about $280K–$400K but the fit is weak (Growth and marketing algorithms (user value modeling, uplift models, operations research, new-user recommendation); the candidate's XGBoost ). Listed so you can override.
 - [TikTok, Machine Learning Engineer Graduate (E-Commerce Knowledge Graph) - 2027 Start (PhD)](https://lifeattiktok.com/search/7676647728043280645): Pays about $280K–$400K but the fit is weak (Product knowledge-graph construction with NLP and multimodal classification (category, brand, SPU, buyer-product links); the candidate's tra). Listed so you can override.
 - [TikTok, Machine Learning Engineer Graduate (E-Commerce Recommendation/Search Alliance) - 2027 Start (PhD)](https://lifeattiktok.com/search/7669909088788138245): Pays about $240K–$340K but the fit is weak (Merchant-creator matching with recommendation and search models plus LLM-powered merchant agents and ML-agents that automate algorithm devel). Listed so you can override.
-- [TikTok, Machine Learning Engineer Graduate (E-Commerce Recommendation Live) - 2027 Start (PhD)](https://lifeattiktok.com/search/7670283981954746677): Pays about $240K–$340K but the fit is weak (Live-commerce recommendation stack from recall to mixed ranking with generative recommendation, large recommendation models and RL; the cand). Listed so you can override.
-- [Iambic Therapeutics, Machine Learning Scientist - Large Multimodal Models - Post-Training](https://jobs.ashbyhq.com/iambic-therapeutics/50be2fab-54c1-4310-8cec-3fe6123b8a8f/application?embed=true): Open on Iambic's Ashby board (remote, Boston option) and welcomes recent PhDs, but prints no pay; Iambic's sibling ML bands (Machine Learning Scientist - Clinical Prediction $148K-$186K; Discovery ML Research Scientist II/Senior $146K-$204K) imply roughly $180K-$260K total with options, below the line.
 
 </details>
 

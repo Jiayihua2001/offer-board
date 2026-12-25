@@ -4033,5 +4033,17 @@
     "decision": "screened",
     "reason": "estimated $120K–$160K, below your line",
     "tkey": "national-interstate-insurance-company|associate-data-scientist-2027-graduate-development-program"
+  },
+  "https://indeed.com/q-chemical-engineering-machine-learning-jobs.html": {
+    "date": "2026-12-25",
+    "decision": "screened",
+    "reason": "estimated $165K–$215K, below your line",
+    "tkey": "applied-materials|2026-new-college-grad-computational-chemist-materials-scientist-machine-learning-reactive-mlips-doctorate-degree"
+  },
+  "https://lifeattiktok.com/search/7720069798315804933": {
+    "date": "2026-12-25",
+    "decision": "screened",
+    "reason": "estimated $200K–$280K, below your line",
+    "tkey": "tiktok|research-engineer-graduate-privacy-innovation-lab"
   }
 }

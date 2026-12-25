@@ -1,11 +1,11 @@
 {
-  "runs": 118,
+  "runs": 119,
   "spend": {
     "2026-10": 4.3578,
     "2026-11": 18.6748,
-    "2026-12": 16.8074
+    "2026-12": 17.2047
   },
-  "discovery_cursor": 4,
+  "discovery_cursor": 14,
   "review": [
     {
       "company": "Schrödinger",
@@ -260,6 +260,13 @@
       "source": "Ashby (sandboxaq)"
     },
     {
+      "company": "NVIDIA",
+      "title": "Deep Learning Software Engineer, Inference and Model Optimization - New College Grad 2027",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928",
+      "location": "2 Locations",
+      "source": "Workday (NVIDIA)"
+    },
+    {
       "company": "Google",
       "title": "Research Scientist, Climate and Energy",
       "url": "https://www.google.com/about/careers/applications/jobs/results/98942829060858566-research-scientist-climate-and-energy",
@@ -274,25 +281,25 @@
       "source": "Google careers search"
     },
     {
-      "company": "Amphiform",
-      "title": "Computational Materials Scientist for Machine-Learned Interatomic Potentials (MD/DFT)",
-      "url": "https://freehire.me/jobs/computational-materials-scientist-for-machine-learned-interatomic-potentials-md-dft-in-united-energy-jobline-zr-ds2crl4q",
-      "location": "United, US (listed elsewhere as Albuquerque, NM)",
-      "source": "Claude web search: LLM evaluation OR post-training research scientist PhD new g"
+      "company": "ByteDance",
+      "title": "Research Scientist Graduate (AI-Native Database Systems) - 2027 Start (PhD)",
+      "url": "https://zapply.jobs/jobs/1012a5f7-2d65-438f-8fe6-2d0eba392696/",
+      "location": "California (US)",
+      "source": "Claude web search: \"2027 Start (PhD)\" research scientist AI for Science ByteDan"
     },
     {
       "company": "Amphiform",
       "title": "Computational Materials Scientist: Machine-Learned Interatomic Potentials (MD/DFT)",
       "url": "https://amphiform.com/careers/",
-      "location": "Albuquerque, NM (location flexible)",
-      "source": "Claude web search: materials informatics machine learning scientist job United "
+      "location": "Flexible (United States)",
+      "source": "Claude web search: LLM applied scientist PhD new grad 2027 United States"
     },
     {
-      "company": "Freudenberg Home and Cleaning Solutions (Chem-Trend)",
-      "title": "Materials Informatics Scientist",
-      "url": "https://workopia.io/jobs/a80ce95c8be4b3262ee7301c1212e824",
-      "location": "Plymouth, MI",
-      "source": "Claude web search: materials informatics machine learning scientist job United "
+      "company": "Johns Hopkins Applied Physics Laboratory",
+      "title": "2027 PhD Graduate - Artificial Intelligence and Machine Learning (AI/ML) Research Scientist",
+      "url": "https://www.indeed.com/q-Research-Application-Scientist-PhD-New-Grad-jobs.html",
+      "location": "Laurel, MD (US)",
+      "source": "Claude web search: LLM applied scientist PhD new grad 2027 United States"
     },
     {
       "company": "Google",
@@ -393,10 +400,10 @@
       "source": "Simplify new-grad list"
     },
     {
-      "company": "TikTok",
-      "title": "Research Engineer Graduate - Privacy Innovation Lab",
-      "url": "https://lifeattiktok.com/search/7720069798315804933",
-      "location": "San Jose, CA",
+      "company": "Great American Insurance Company",
+      "title": "Associate Data Scientist - Graduate Development Program",
+      "url": "https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Richfield-OH-USA/Associate-Data-Scientist---2027-Graduate-Development-Program_R10019-1",
+      "location": "Richfield, OH",
       "source": "Simplify new-grad list"
     },
     {
@@ -414,5 +421,5 @@
       "source": "Simplify new-grad list"
     }
   ],
-  "last_run": "2026-12-24 18:51 UTC"
+  "last_run": "2026-12-25 06:24 UTC"
 }
