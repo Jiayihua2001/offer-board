@@ -115,7 +115,7 @@ ANTHROPIC_API_KEY=... python -m scripts.update
 
 <!-- BOARD:START -->
 
-**88 open roles** · 5 new this week · 18 above your $300K line · 70 near it · last run 2026-12-26 06:11 UTC · AI spend this month $18.00 of $100
+**88 open roles** · 5 new this week · 18 above your $300K line · 70 near it · last run 2026-12-26 17:47 UTC · AI spend this month $18.37 of $100
 
 Roles the board added in the last 7 days come first; the rest follow by pay tier.
 
@@ -265,9 +265,8 @@ These passed the keyword filters but weren't screened (AI off or the monthly bud
 | SandboxAQ | [Machine Learning Scientist - Molecular Force Fields](https://jobs.ashbyhq.com/sandboxaq/2ecf82f8-6bab-48d5-b34a-e1c745b7fc60) | United States | Ashby (sandboxaq) |
 | Google | [Research Scientist, Climate and Energy](https://www.google.com/about/careers/applications/jobs/results/98942829060858566-research-scientist-climate-and-energy) | United States | Google careers search |
 | Google | [Research Scientist, Materials and TLS, Quantum AI](https://www.google.com/about/careers/applications/jobs/results/141493043218784966-research-scientist-materials-and-tls-quantum-ai) | United States | Google careers search |
-| ByteDance | [Research Scientist Graduate (AI-Native Database Systems) - 2027 Start (PhD)](https://zapply.jobs/jobs/1012a5f7-2d65-438f-8fe6-2d0eba392696/) | California (US) | Claude web search: "2027 Start (PhD)" research scientist AI for Science ByteDan |
-| Meta | [Research Scientist (PhD, Bellevue)](https://zapply.jobs/jobs/8d6b0741-f93a-43f9-b650-86fe51a33bb3/) | Bellevue, WA | Claude web search: research scientist PhD university graduate 2027 machine lear |
-| Apple | [Machine Learning Engineer - LLM/Agentic AI (2027 New Grad)](https://www.tealhq.com/job/machine-learning-engineer_7ea1ac13c45b4f3578fd9dc210b060d185243) | United States | Claude web search: agentic AI for science research scientist job United States |
+| Amphiform | [Computational Materials Scientist: Machine-Learned Interatomic Potentials (MD/DFT)](https://amphiform.com/careers/) | Albuquerque, NM per listing aggregator; company page says location flexible | Claude web search: foundation model for materials or chemistry research enginee |
+| Freudenberg Home and Cleaning Solutions (ChemTrend) | [Materials Informatics Scientist](https://workopia.io/jobs/a80ce95c8be4b3262ee7301c1212e824) | Plymouth, MI | Claude web search: materials informatics machine learning scientist job United  |
 | Google | [Research Scientist - Quantum Error Correction - Quantum AI](https://www.google.com/about/careers/applications/jobs/results/94903870806729414) | Goleta, CA +3 | speedyapply 2027 AI new-grad list |
 | Google | [Research Scientist - Neutral Atoms - Quantum AI](https://www.google.com/about/careers/applications/jobs/results/98551419027497670) | Boulder, CO | speedyapply 2027 AI new-grad list |
 | TikTok | [Data Scientist Graduate - TikTok Product - 2027 Start - PhD](https://lifeattiktok.com/search/7714180602812221701) | San Jose, CA | speedyapply 2027 AI new-grad list |
@@ -286,7 +285,6 @@ These passed the keyword filters but weren't screened (AI off or the monthly bud
 | Apple | [AI and Machine Learning Resident - Siri Speech](https://jobs.apple.com/en-us/details/200700430) | Cupertino, CA | Simplify new-grad list |
 | Cognitiv | [Machine Learning Engineer New Grad - Features](https://job-boards.greenhouse.io/cognitiv/jobs/4567394009) | San Mateo, CA | Simplify new-grad list |
 | Lockheed Martin | [Machine Learning Engineer Associate – Early Career - Space](https://lockheedmartin.eightfold.ai/careers/job/996477266627) | Littleton, CO | Simplify new-grad list |
-| Areté Associates | [Scientist – Data Analytics](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ed4b889e-3beb-433a-9b2c-7258324f6a83&jobId=9201096460749_173&requisitionId=9201096460749_173) | Northridge, LA | Simplify new-grad list |
 
 ### Closed recently
 
@@ -300,6 +298,7 @@ These passed the keyword filters but weren't screened (AI off or the monthly bud
 
 <details><summary>Screened out (300)</summary>
 
+- [Areté Associates, Scientist – Data Analytics](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ed4b889e-3beb-433a-9b2c-7258324f6a83&jobId=9201096460749_173&requisitionId=9201096460749_173): Estimated $140K–$185K, below your line.
 - [TikTok, Research Engineer Graduate - Privacy Innovation Lab](https://lifeattiktok.com/search/7720069798315804933): Estimated $200K–$280K, below your line.
 - [Applied Materials, 2026 New College Grad - Computational Chemist / Materials Scientist (Machine Learning - Reactive MLIPs) - Doctorate Degree](https://indeed.com/q-chemical-engineering-machine-learning-jobs.html): Estimated $165K–$215K, below your line.
 - [National Interstate Insurance Company, Associate Data Scientist - 2027 Graduate Development Program](https://gaig.wd1.myworkdayjobs.com/en-US/national_interstate_external/job/Richfield-OH-USA/Associate-Data-Scientist---2027-Graduate-Development-Program_R10019): Estimated $120K–$160K, below your line.
@@ -499,7 +498,6 @@ These passed the keyword filters but weren't screened (AI off or the monthly bud
 - [TikTok, Machine Learning Engineer Graduate (Monetization Technology - Ads Core Global) - 2027 Start (PhD) - Graduate (Global Monetization Product and Technology) - 2027 Start (PhD)](https://lifeattiktok.com/search/7668675484492597557): Pays about $250K–$350K but the fit is weak (Ads Core platform research on ranking, bidding and budget with ML/DL, RL, LLM and scaling laws in ads recommendation; the candidate's transf). Listed so you can override.
 - [TikTok, Machine Learning Engineer Graduate (E-Commerce User Growth) - 2027 Start (PhD)](https://lifeattiktok.com/search/7694351754099804469): Pays about $280K–$400K but the fit is weak (Growth and marketing algorithms (user value modeling, uplift models, operations research, new-user recommendation); the candidate's XGBoost ). Listed so you can override.
 - [TikTok, Machine Learning Engineer Graduate (E-Commerce Knowledge Graph) - 2027 Start (PhD)](https://lifeattiktok.com/search/7676647728043280645): Pays about $280K–$400K but the fit is weak (Product knowledge-graph construction with NLP and multimodal classification (category, brand, SPU, buyer-product links); the candidate's tra). Listed so you can override.
-- [TikTok, Machine Learning Engineer Graduate (E-Commerce Recommendation/Search Alliance) - 2027 Start (PhD)](https://lifeattiktok.com/search/7669909088788138245): Pays about $240K–$340K but the fit is weak (Merchant-creator matching with recommendation and search models plus LLM-powered merchant agents and ML-agents that automate algorithm devel). Listed so you can override.
 
 </details>
 

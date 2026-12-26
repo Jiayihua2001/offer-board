@@ -4057,5 +4057,17 @@
     "decision": "added",
     "reason": "",
     "tkey": "databricks|ai-forward-deployed-engineer-new-grad"
+  },
+  "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ed4b889e-3beb-433a-9b2c-7258324f6a83&jobId=9201096460749_173&requisitionId=9201096460749_173": {
+    "date": "2026-12-26",
+    "decision": "screened",
+    "reason": "estimated $140K–$185K, below your line",
+    "tkey": "aret-associates|scientist-data-analytics"
+  },
+  "https://waynetalent.csod.com/ux/ats/careersite/2/requisition/3621?c=waynetalent": {
+    "date": "2026-12-26",
+    "decision": "screened",
+    "reason": "needs more experience than a new PhD",
+    "tkey": "wayne-state-university|research-assistant-dept-ophthalmology-visual-and-anatomical-sciences"
   }
 }
