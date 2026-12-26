@@ -1,11 +1,11 @@
 {
-  "runs": 120,
+  "runs": 121,
   "spend": {
     "2026-10": 4.3578,
     "2026-11": 18.6748,
-    "2026-12": 17.6086
+    "2026-12": 17.9951
   },
-  "discovery_cursor": 3,
+  "discovery_cursor": 13,
   "review": [
     {
       "company": "Schrödinger",
@@ -274,39 +274,25 @@
       "source": "Google careers search"
     },
     {
-      "company": "Adobe",
-      "title": "2027 University Graduate - Applied Scientist",
-      "url": "https://zapply.jobs/jobs/c5a29c6a-30bc-48a9-a49f-45d681a8b58c/",
-      "location": "Seattle, WA",
-      "source": "Claude web search: Snap OR Adobe OR Netflix research scientist PhD 2027"
+      "company": "ByteDance",
+      "title": "Research Scientist Graduate (AI-Native Database Systems) - 2027 Start (PhD)",
+      "url": "https://zapply.jobs/jobs/1012a5f7-2d65-438f-8fe6-2d0eba392696/",
+      "location": "California (US)",
+      "source": "Claude web search: \"2027 Start (PhD)\" research scientist AI for Science ByteDan"
     },
     {
-      "company": "Amphiform",
-      "title": "Computational Materials Scientist: Machine-Learned Interatomic Potentials (MD/DFT)",
-      "url": "https://amphiform.com/careers/",
-      "location": "Location flexible (US status not stated)",
-      "source": "Claude web search: LLM evaluation OR post-training research scientist PhD new g"
+      "company": "Meta",
+      "title": "Research Scientist (PhD, Bellevue)",
+      "url": "https://zapply.jobs/jobs/8d6b0741-f93a-43f9-b650-86fe51a33bb3/",
+      "location": "Bellevue, WA",
+      "source": "Claude web search: research scientist PhD university graduate 2027 machine lear"
     },
     {
-      "company": "Freudenberg Home and Cleaning Solutions (Chem-Trend)",
-      "title": "Materials Informatics Scientist",
-      "url": "https://workopia.io/jobs/a80ce95c8be4b3262ee7301c1212e824",
-      "location": "Plymouth, MI",
-      "source": "Claude web search: materials informatics machine learning scientist job United "
-    },
-    {
-      "company": "Lila Sciences",
-      "title": "Research Scientist, Photonic Materials Discovery",
-      "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4377093009",
-      "location": "Cambridge, MA",
-      "source": "Claude web search: machine learning interatomic potential research scientist jo"
-    },
-    {
-      "company": "Lila Sciences",
-      "title": "Machine Learning Scientist I/II, Decision Making for Physical Sciences",
-      "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4116470009",
-      "location": "Cambridge, MA",
-      "source": "Claude web search: machine learning interatomic potential research scientist jo"
+      "company": "Apple",
+      "title": "Machine Learning Engineer - LLM/Agentic AI (2027 New Grad)",
+      "url": "https://www.tealhq.com/job/machine-learning-engineer_7ea1ac13c45b4f3578fd9dc210b060d185243",
+      "location": "United States",
+      "source": "Claude web search: agentic AI for science research scientist job United States"
     },
     {
       "company": "Google",
@@ -426,7 +412,21 @@
       "url": "https://job-boards.greenhouse.io/cognitiv/jobs/4567394009",
       "location": "San Mateo, CA",
       "source": "Simplify new-grad list"
+    },
+    {
+      "company": "Lockheed Martin",
+      "title": "Machine Learning Engineer Associate – Early Career - Space",
+      "url": "https://lockheedmartin.eightfold.ai/careers/job/996477266627",
+      "location": "Littleton, CO",
+      "source": "Simplify new-grad list"
+    },
+    {
+      "company": "Areté Associates",
+      "title": "Scientist – Data Analytics",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ed4b889e-3beb-433a-9b2c-7258324f6a83&jobId=9201096460749_173&requisitionId=9201096460749_173",
+      "location": "Northridge, LA",
+      "source": "Simplify new-grad list"
     }
   ],
-  "last_run": "2026-12-25 18:50 UTC"
+  "last_run": "2026-12-26 06:11 UTC"
 }
