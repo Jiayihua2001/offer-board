@@ -115,7 +115,7 @@ ANTHROPIC_API_KEY=... python -m scripts.update
 
 <!-- BOARD:START -->
 
-**88 open roles** · 4 new this week · 18 above your $300K line · 70 near it · last run 2026-12-27 06:02 UTC · AI spend this month $18.76 of $100
+**88 open roles** · 4 new this week · 18 above your $300K line · 70 near it · last run 2026-12-27 18:09 UTC · AI spend this month $19.14 of $100
 
 Roles the board added in the last 7 days come first; the rest follow by pay tier.
 
@@ -265,7 +265,8 @@ These passed the keyword filters but weren't screened (AI off or the monthly bud
 | SandboxAQ | [Machine Learning Scientist - Molecular Force Fields](https://jobs.ashbyhq.com/sandboxaq/2ecf82f8-6bab-48d5-b34a-e1c745b7fc60) | United States | Ashby (sandboxaq) |
 | Google | [Research Scientist, Climate and Energy](https://www.google.com/about/careers/applications/jobs/results/98942829060858566-research-scientist-climate-and-energy) | United States | Google careers search |
 | Google | [Research Scientist, Materials and TLS, Quantum AI](https://www.google.com/about/careers/applications/jobs/results/141493043218784966-research-scientist-materials-and-tls-quantum-ai) | United States | Google careers search |
-| Amphiform | [Computational Materials Scientist: Machine-Learned Interatomic Potentials (MD/DFT)](https://amphiform.com/careers/) | Albuquerque, NM (location listed as flexible) | Claude web search: LLM applied scientist PhD new grad 2027 United States |
+| Amphiform | [Computational Materials Scientist for Machine-Learned Interatomic Potentials (MD/DFT)](https://jobsearcher.com/jobs/377d0f56e3d74016529f3782/computational-materials-scientist-for-machine-learned-interatomic-potentials-mddft-at-amphiform-in-albuquerque-nm) | Albuquerque, NM | Claude web search: materials informatics machine learning scientist job United  |
+| Freudenberg / Chem-Trend | [Materials Informatics Scientist](https://workopia.io/jobs/a80ce95c8be4b3262ee7301c1212e824) | Plymouth, MI | Claude web search: materials informatics machine learning scientist job United  |
 | Google | [Research Scientist - Quantum Error Correction - Quantum AI](https://www.google.com/about/careers/applications/jobs/results/94903870806729414) | Goleta, CA +3 | speedyapply 2027 AI new-grad list |
 | Google | [Research Scientist - Neutral Atoms - Quantum AI](https://www.google.com/about/careers/applications/jobs/results/98551419027497670) | Boulder, CO | speedyapply 2027 AI new-grad list |
 | TikTok | [Data Scientist Graduate - TikTok Product - 2027 Start - PhD](https://lifeattiktok.com/search/7714180602812221701) | San Jose, CA | speedyapply 2027 AI new-grad list |
@@ -273,16 +274,6 @@ These passed the keyword filters but weren't screened (AI off or the monthly bud
 | TikTok | [Machine Learning Engineer Graduate - E-Commerce Knowledge Graph - 2027 Start](https://lifeattiktok.com/search/7694054165508557109) | Seattle, WA | speedyapply 2027 AI new-grad list |
 | Orbis Operations | [Research Engineer - AI - Entry-Level](https://job-boards.greenhouse.io/orbisoperations/jobs/4436220009) | Remote - USA | speedyapply 2027 AI new-grad list |
 | Lockheed Martin | [A/AI Machine Learning Engineering - Early Career](https://lockheedmartin.eightfold.ai/careers/job/996477304747) | Littleton, CO +2 | speedyapply 2027 AI new-grad list |
-| TikTok | [Machine Learning Engineer Graduate - E-Commerce User Growth](https://lifeattiktok.com/search/7694353236283935029) | Seattle, WA | Simplify new-grad list |
-| ByteDance | [Research Scientist](https://jobs.bytedance.com/en/position/7698902624389482757/detail) | San Jose, CA | Simplify new-grad list |
-| BetterHelp | [Data Science Extern](https://job-boards.greenhouse.io/betterhelpcom/jobs/5439919008) | Remote in USA | Simplify new-grad list |
-| Qualcomm | [Machine Learning Compiler Engineer - Machine Learning Engineering](https://qualcomm.eightfold.ai/careers/job/446722177119) | Austin, TX; Raleigh, NC; NYC; San Diego, CA | Simplify new-grad list |
-| X Development | [AI/ML Engineer & Applied Researcher - Early Stage Projects](https://x.company/careers/8959513002?gh_jid=8959513002) | Mountain View, CA | Simplify new-grad list |
-| Flagship Pioneering | [AI Research Scientist](https://boards.greenhouse.io/flagshippioneeringinc/jobs/8968702002) | Cambridge, MA | Simplify new-grad list |
-| ByteDance | [Research Scientist Graduate - AI-Native Database Systems](https://jobs.bytedance.com/en/position/7709968441256888629/detail) | San Jose, CA | Simplify new-grad list |
-| Apple | [AI and Machine Learning Resident - Siri Speech](https://jobs.apple.com/en-us/details/200700430) | Cupertino, CA | Simplify new-grad list |
-| Cognitiv | [Machine Learning Engineer New Grad - Features](https://job-boards.greenhouse.io/cognitiv/jobs/4567394009) | San Mateo, CA | Simplify new-grad list |
-| Lockheed Martin | [Machine Learning Engineer Associate – Early Career - Space](https://lockheedmartin.eightfold.ai/careers/job/996477266627) | Littleton, CO | Simplify new-grad list |
 
 ### Closed recently
 
