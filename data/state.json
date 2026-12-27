@@ -1,11 +1,11 @@
 {
-  "runs": 122,
+  "runs": 123,
   "spend": {
     "2026-10": 4.3578,
     "2026-11": 18.6748,
-    "2026-12": 18.3673
+    "2026-12": 18.7638
   },
-  "discovery_cursor": 2,
+  "discovery_cursor": 12,
   "review": [
     {
       "company": "Schrödinger",
@@ -277,15 +277,8 @@
       "company": "Amphiform",
       "title": "Computational Materials Scientist: Machine-Learned Interatomic Potentials (MD/DFT)",
       "url": "https://amphiform.com/careers/",
-      "location": "Albuquerque, NM per listing aggregator; company page says location flexible",
-      "source": "Claude web search: foundation model for materials or chemistry research enginee"
-    },
-    {
-      "company": "Freudenberg Home and Cleaning Solutions (ChemTrend)",
-      "title": "Materials Informatics Scientist",
-      "url": "https://workopia.io/jobs/a80ce95c8be4b3262ee7301c1212e824",
-      "location": "Plymouth, MI",
-      "source": "Claude web search: materials informatics machine learning scientist job United "
+      "location": "Albuquerque, NM (location listed as flexible)",
+      "source": "Claude web search: LLM applied scientist PhD new grad 2027 United States"
     },
     {
       "company": "Google",
@@ -335,13 +328,6 @@
       "url": "https://lockheedmartin.eightfold.ai/careers/job/996477304747",
       "location": "Littleton, CO +2",
       "source": "speedyapply 2027 AI new-grad list"
-    },
-    {
-      "company": "TikTok",
-      "title": "Machine Learning Engineer Graduate - E-Commerce Knowledge Graph",
-      "url": "https://lifeattiktok.com/search/7679156878833682693",
-      "location": "San Jose, CA",
-      "source": "Simplify new-grad list"
     },
     {
       "company": "TikTok",
@@ -414,5 +400,5 @@
       "source": "Simplify new-grad list"
     }
   ],
-  "last_run": "2026-12-26 17:47 UTC"
+  "last_run": "2026-12-27 06:02 UTC"
 }
