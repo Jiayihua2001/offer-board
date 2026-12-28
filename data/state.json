@@ -1,11 +1,11 @@
 {
-  "runs": 124,
+  "runs": 125,
   "spend": {
     "2026-10": 4.3578,
     "2026-11": 18.6748,
-    "2026-12": 19.1399
+    "2026-12": 19.5376
   },
-  "discovery_cursor": 1,
+  "discovery_cursor": 11,
   "review": [
     {
       "company": "Schrödinger",
@@ -274,18 +274,32 @@
       "source": "Google careers search"
     },
     {
-      "company": "Amphiform",
-      "title": "Computational Materials Scientist for Machine-Learned Interatomic Potentials (MD/DFT)",
-      "url": "https://jobsearcher.com/jobs/377d0f56e3d74016529f3782/computational-materials-scientist-for-machine-learned-interatomic-potentials-mddft-at-amphiform-in-albuquerque-nm",
-      "location": "Albuquerque, NM",
-      "source": "Claude web search: materials informatics machine learning scientist job United "
+      "company": "Lila Sciences",
+      "title": "Research Scientist, Photonic Materials Discovery",
+      "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4377093009",
+      "location": "Cambridge, MA",
+      "source": "Claude web search: machine learning interatomic potential research scientist jo"
     },
     {
-      "company": "Freudenberg / Chem-Trend",
-      "title": "Materials Informatics Scientist",
-      "url": "https://workopia.io/jobs/a80ce95c8be4b3262ee7301c1212e824",
-      "location": "Plymouth, MI",
-      "source": "Claude web search: materials informatics machine learning scientist job United "
+      "company": "Amphiform",
+      "title": "Computational Materials Scientist: Machine-Learned Interatomic Potentials (MD/DFT)",
+      "url": "https://amphiform.com/careers/",
+      "location": "Albuquerque, NM (flexible per careers page)",
+      "source": "Claude web search: crystal structure prediction machine learning job"
+    },
+    {
+      "company": "TikTok",
+      "title": "Machine Learning / Research Scientist Graduate (Monetization Technology - Business Integrity) - 2027 Start (PhD)",
+      "url": "https://zapply.jobs/jobs/f6eb9725-9f0a-4292-9076-8b1144eadbe1/",
+      "location": "California, US",
+      "source": "Claude web search: \"2027 Start\" PhD LLM research scientist TikTok trust and saf"
+    },
+    {
+      "company": "Johns Hopkins Applied Physics Laboratory",
+      "title": "2027 PhD Graduate - Artificial Intelligence and Machine Learning (AI/ML) Research Scientist",
+      "url": "https://jobright.ai/jobs/research-scientist-graduate-(seed---llm)---2026-start-(phd)-jobs-in-united-states",
+      "location": "Laurel, MD",
+      "source": "Claude web search: LLM applied scientist PhD new grad 2027 United States"
     },
     {
       "company": "Google",
@@ -335,7 +349,70 @@
       "url": "https://lockheedmartin.eightfold.ai/careers/job/996477304747",
       "location": "Littleton, CO +2",
       "source": "speedyapply 2027 AI new-grad list"
+    },
+    {
+      "company": "TikTok",
+      "title": "Machine Learning Engineer Graduate - E-Commerce User Growth",
+      "url": "https://lifeattiktok.com/search/7694353236283935029",
+      "location": "Seattle, WA",
+      "source": "Simplify new-grad list"
+    },
+    {
+      "company": "ByteDance",
+      "title": "Research Scientist",
+      "url": "https://jobs.bytedance.com/en/position/7698902624389482757/detail",
+      "location": "San Jose, CA",
+      "source": "Simplify new-grad list"
+    },
+    {
+      "company": "BetterHelp",
+      "title": "Data Science Extern",
+      "url": "https://job-boards.greenhouse.io/betterhelpcom/jobs/5439919008",
+      "location": "Remote in USA",
+      "source": "Simplify new-grad list"
+    },
+    {
+      "company": "Qualcomm",
+      "title": "Machine Learning Compiler Engineer - Machine Learning Engineering",
+      "url": "https://qualcomm.eightfold.ai/careers/job/446722177119",
+      "location": "Austin, TX; Raleigh, NC; NYC; San Diego, CA",
+      "source": "Simplify new-grad list"
+    },
+    {
+      "company": "X Development",
+      "title": "AI/ML Engineer & Applied Researcher - Early Stage Projects",
+      "url": "https://x.company/careers/8959513002?gh_jid=8959513002",
+      "location": "Mountain View, CA",
+      "source": "Simplify new-grad list"
+    },
+    {
+      "company": "Flagship Pioneering",
+      "title": "AI Research Scientist",
+      "url": "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8968702002",
+      "location": "Cambridge, MA",
+      "source": "Simplify new-grad list"
+    },
+    {
+      "company": "ByteDance",
+      "title": "Research Scientist Graduate - AI-Native Database Systems",
+      "url": "https://jobs.bytedance.com/en/position/7709968441256888629/detail",
+      "location": "San Jose, CA",
+      "source": "Simplify new-grad list"
+    },
+    {
+      "company": "Apple",
+      "title": "AI and Machine Learning Resident - Siri Speech",
+      "url": "https://jobs.apple.com/en-us/details/200700430",
+      "location": "Cupertino, CA",
+      "source": "Simplify new-grad list"
+    },
+    {
+      "company": "Cognitiv",
+      "title": "Machine Learning Engineer New Grad - Features",
+      "url": "https://job-boards.greenhouse.io/cognitiv/jobs/4567394009",
+      "location": "San Mateo, CA",
+      "source": "Simplify new-grad list"
     }
   ],
-  "last_run": "2026-12-27 18:09 UTC"
+  "last_run": "2026-12-28 06:57 UTC"
 }

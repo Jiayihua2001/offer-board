@@ -4075,5 +4075,17 @@
     "decision": "screened",
     "reason": "estimated $140K–$185K, below your line",
     "tkey": "welltower|data-scientist-phd-required-onsite-dallas-tx"
+  },
+  "https://jobsearcher.com/jobs/377d0f56e3d74016529f3782/computational-materials-scientist-for-machine-learned-interatomic-potentials-mddft-at-amphiform-in-albuquerque-nm": {
+    "date": "2026-12-28",
+    "decision": "screened",
+    "reason": "posting is closed",
+    "tkey": "amphiform|computational-materials-scientist-for-machine-learned-interatomic-potentials-md-dft"
+  },
+  "https://lockheedmartin.eightfold.ai/careers/job/996477266627": {
+    "date": "2026-12-28",
+    "decision": "screened",
+    "reason": "estimated $110K–$150K, below your line",
+    "tkey": "lockheed-martin|machine-learning-engineer-associate-early-career-space"
   }
 }
