@@ -4087,5 +4087,53 @@
     "decision": "screened",
     "reason": "estimated $110K–$150K, below your line",
     "tkey": "lockheed-martin|machine-learning-engineer-associate-early-career-space"
+  },
+  "https://jobs.ashbyhq.com/openai/a984559b-a1b7-49d3-9610-8f9b84fac656": {
+    "date": "2026-12-28",
+    "decision": "screened",
+    "reason": "needs more experience than a new PhD",
+    "tkey": "openai|applied-scientist-life-sciences"
+  },
+  "https://jobs.generalcatalyst.com/companies/alsym-energy-2/jobs/97124296-computational-scientist": {
+    "date": "2026-12-28",
+    "decision": "screened",
+    "reason": "posting is closed",
+    "tkey": "alsym-energy|computational-ai-materials-scientist"
+  },
+  "https://indeed.com/q-materials-informatics-jobs.html": {
+    "date": "2026-12-28",
+    "decision": "screened",
+    "reason": "estimated $110K–$145K, below your line",
+    "tkey": "chem-trend|materials-informatics-scientist"
+  },
+  "https://pwc.wd3.myworkdayjobs.com/en-US/us_entry_level_careers/job/FL-Miami/Miami---Tax-LLM---Associate---Summer-Fall-2027_5292665EIB-1": {
+    "date": "2026-12-28",
+    "decision": "screened",
+    "reason": "estimated $85K–$115K, below your line",
+    "tkey": "pwc|miami-tax-llm-associate-summer-fall-2027"
+  },
+  "https://pwc.wd3.myworkdayjobs.com/en-US/us_entry_level_careers/job/NY-New-York/New-York---Tax-LLM---Associate---Summer-Fall-2027_5292672EIB-1": {
+    "date": "2026-12-28",
+    "decision": "screened",
+    "reason": "estimated $110K–$140K, below your line",
+    "tkey": "pwc|new-york-tax-llm-associate-summer-fall-2027"
+  },
+  "https://pwc.wd3.myworkdayjobs.com/en-US/us_entry_level_careers/job/PA-Philadelphia/Philadelphia---Tax-LLM---Associate---Summer-Fall-2027_5292675EIB-1": {
+    "date": "2026-12-28",
+    "decision": "screened",
+    "reason": "estimated $100K–$130K, below your line",
+    "tkey": "pwc|philadelphia-tax-llm-associate-summer-fall-2027"
+  },
+  "https://pwc.wd3.myworkdayjobs.com/en-US/us_entry_level_careers/job/CA-San-Francisco/San-Francisco---Tax-LLM---Associate---Summer-Fall-2027_5292689EIB-1": {
+    "date": "2026-12-28",
+    "decision": "screened",
+    "reason": "estimated $120K–$160K, below your line",
+    "tkey": "pwc|san-francisco-tax-llm-associate-summer-fall-2027"
+  },
+  "https://pwc.wd3.myworkdayjobs.com/en-US/us_entry_level_careers/job/DC-Washington/Washington-DC---Tax-LLM---Associate---Summer-Fall-2027_52926104EIB-1": {
+    "date": "2026-12-28",
+    "decision": "screened",
+    "reason": "estimated $95K–$135K, below your line",
+    "tkey": "pwc|washington-dc-tax-llm-associate-summer-fall-2027"
   }
 }
