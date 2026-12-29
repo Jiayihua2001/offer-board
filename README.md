@@ -115,7 +115,7 @@ ANTHROPIC_API_KEY=... python -m scripts.update
 
 <!-- BOARD:START -->
 
-**88 open roles** · 4 new this week · 18 above your $300K line · 70 near it · last run 2026-12-28 22:33 UTC · AI spend this month $19.93 of $100
+**90 open roles** · 5 new this week · 19 above your $300K line · 71 near it · last run 2026-12-29 07:25 UTC · AI spend this month $20.34 of $100
 
 Roles the board added in the last 7 days come first; the rest follow by pay tier.
 
@@ -123,10 +123,11 @@ Roles the board added in the last 7 days come first; the rest follow by pay tier
 
 | Added | Company | Role | Location | Est. year-1 pay (vs offer) | Fit | H-1B | Posted |
 |---|---|---|---|---|---|---|---|
+| Dec 29 | NVIDIA | [AI Research Scientist - New College Grad 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-Research-Scientist---New-College-Grad-2027_JR2032405) | US, CA, Santa Clara | $250K–$380K (+5%) | ●●●● | sponsors |  |
+| Dec 29 | ByteDance | [Research Scientist Graduate (Seed Model-Alignment&Preparedness) - 2027 Start (PhD)](https://jobs.bytedance.com/en/position/7698902624389482757/detail) | San Jose, CA | $300K–$420K (+20%) | ●●● | sponsors | 2026-10-21 |
 | Dec 25 | Databricks | [AI Forward Deployed Engineer New Grad](https://boards.greenhouse.io/embed/job_app?token=8975456002) | SF; NYC | $220K–$320K (-10%) | ●●● | sponsors | 2026-12-23 |
 | Dec 23 | Databricks | [AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027)](https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002) | New York City, New York; San Francisco, California | $220K–$320K (-10%) | ●●●● | sponsors | 2026-12-23 |
 | Dec 22 | Meta | [Research Scientist - Meta Recommendation Systems (PhD)](https://www.metacareers.com/profile/job_details/2389925061779623/) | Menlo Park, CA | $240K–$320K (-7%) | ●●● | sponsors |  |
-| Dec 21 | NVIDIA | [Developer Technology Engineer New Grad - AI](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1) | Santa Clara, CA; Redmond, WA; Austin, TX; Durham, NC; Salt Lake City, UT; Boulder, CO | $280K–$400K (+13%) | ●●● | sponsors | 2026-12-18 |
 
 ### Above your offer line
 
@@ -148,6 +149,7 @@ Roles the board added in the last 7 days come first; the rest follow by pay tier
 | Periodic Labs | [Research Scientist / Research Engineer, Midtraining](https://jobs.a16z.com/jobs/periodic-labs/research-scientist-research-engineer-midtraining--ats-mn783xrp2jmjq4cp3mdjvsjbp98fc7j7) | Menlo Park, CA | $280K–$420K (+17%) | ●●● | says it sponsors | About Sep 30, 2026 |
 | Netflix | [Research Scientist (L4) - New Grad PhD](https://startup.jobs/research-scientist-l4-new-grad-phd-netflix-3781083) not confirmed open lately | Los Gatos, CA, United States | $280K–$420K (+17%) | ●●● | **ask first** |  |
 | TikTok | [AI Infra Engineer Graduate (Recommendation & LLM) 2027 Start (PhD)](https://lifeattiktok.com/search/7672656091025066293) | San Jose, CA | $280K–$400K (+13%) | ●●● | sponsors | 2026-08-12 |
+| NVIDIA | [Developer Technology Engineer New Grad - AI](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1) | Santa Clara, CA; Redmond, WA; Austin, TX; Durham, NC; Salt Lake City, UT; Boulder, CO | $280K–$400K (+13%) | ●●● | sponsors | 2026-12-18 |
 | TikTok | [Machine Learning Engineer Graduate (E-Commerce Content Recommendation - Generative & Large Recommendation Model) - 2027 Start (PhD)](https://lifeattiktok.com/search/7685552742819842357) | San Jose, CA; Seattle, WA | $240K–$420K (+10%) | ●●● | sponsors | 2026-09-16 |
 
 ### Near your offer line
@@ -264,9 +266,13 @@ These passed the keyword filters but weren't screened (AI off or the monthly bud
 | SandboxAQ | [Machine Learning Scientist - Molecular Force Fields](https://jobs.ashbyhq.com/sandboxaq/2ecf82f8-6bab-48d5-b34a-e1c745b7fc60) | United States | Ashby (sandboxaq) |
 | NVIDIA | [Deep Learning Software Engineer, Inference and Model Optimization - New College Grad 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928) | 2 Locations | Workday (NVIDIA) |
 | Google | [Research Scientist, Materials and TLS, Quantum AI](https://www.google.com/about/careers/applications/jobs/results/141493043218784966-research-scientist-materials-and-tls-quantum-ai) | United States | Google careers search |
-| Apple | [AIML Resident - Machine Learning Research](https://jobs.apple.com/en-us/details/200700410-3577/aiml-resident-machine-learning-research) | Not shown in snippet (Apple en-us listing; verify city) | Claude web search: Apple AIML research scientist PhD new grad 2027 |
-| Amphiform | [Computational Materials Scientist: Machine-Learned Interatomic Potentials (MD/DFT)](https://amphiform.com/careers/) | Albuquerque, NM (listing says location flexible) | Claude web search: Microsoft Research AI for Science researcher United States |
-| Adobe | [2027 University Graduate - Research Scientist (Audio & Video AI)](https://zapply.jobs/jobs/8fcf6340-b523-4cae-b776-3bd0808d58e1/) | San Jose, CA | Claude web search: Snap OR Adobe OR Netflix research scientist PhD 2027 |
+| Lila Sciences | [Machine Learning Scientist I/II, Decision Making for Physical Sciences](https://job-boards.greenhouse.io/lilasciences/jobs/4116470009) | Cambridge, MA | Claude web search: crystal structure prediction machine learning job |
+| Lila Sciences | [Research Scientist, Photonic Materials Discovery](https://job-boards.greenhouse.io/lilasciences/jobs/4377093009) | Cambridge, MA | Claude web search: crystal structure prediction machine learning job |
+| Amphiform | [Computational Materials Scientist: Machine-Learned Interatomic Potentials (MD/DFT)](https://amphiform.com/careers/) | Albuquerque, NM (location flexible per careers page) | Claude web search: AI for science research scientist PhD 2027 start United Stat |
+| ByteDance | [Research Scientist Graduate (AI-Native Database Systems) - 2027 Start (PhD)](https://joinbytedance.com/search/7709968441256888629) | California, US | Claude web search: "2027 Start (PhD)" research scientist AI for Science ByteDan |
+| ByteDance | [Research Scientist in Multimodal Interaction and World Model - Seed - Graduates - 2027 Start (PhD)](https://jobright.ai/jobs/info/69fa9fcc18b94b2515bdba5b) | San Jose, CA | Claude web search: "2027 Start (PhD)" research scientist AI for Science ByteDan |
+| Johns Hopkins Applied Physics Laboratory | [2027 PhD Graduate – Artificial Intelligence and Machine Learning (AI/ML) Research Scientist](https://jobright.ai/jobs/research-scientist-graduate-(seed---llm)---2026-start-(phd)-jobs-in-united-states) | Laurel, MD | Claude web search: LLM applied scientist PhD new grad 2027 United States |
+| Lawrence Livermore National Laboratory | [Machine Learning Materials Scientist - Academic Graduate Appointee](https://zapply.jobs/jobs/dfc2444f-3c01-4fc0-a9da-8c83869d3454/) | Livermore, CA | Claude web search: LLM applied scientist PhD new grad 2027 United States |
 | Google | [Research Scientist - Quantum Error Correction - Quantum AI](https://www.google.com/about/careers/applications/jobs/results/94903870806729414) | Goleta, CA +3 | speedyapply 2027 AI new-grad list |
 | Google | [Research Scientist - Neutral Atoms - Quantum AI](https://www.google.com/about/careers/applications/jobs/results/98551419027497670) | Boulder, CO | speedyapply 2027 AI new-grad list |
 | TikTok | [Data Scientist Graduate - TikTok Product - 2027 Start - PhD](https://lifeattiktok.com/search/7714180602812221701) | San Jose, CA | speedyapply 2027 AI new-grad list |
@@ -275,7 +281,6 @@ These passed the keyword filters but weren't screened (AI off or the monthly bud
 | Orbis Operations | [Research Engineer - AI - Entry-Level](https://job-boards.greenhouse.io/orbisoperations/jobs/4436220009) | Remote - USA | speedyapply 2027 AI new-grad list |
 | Lockheed Martin | [A/AI Machine Learning Engineering - Early Career](https://lockheedmartin.eightfold.ai/careers/job/996477304747) | Littleton, CO +2 | speedyapply 2027 AI new-grad list |
 | TikTok | [Machine Learning Engineer Graduate - E-Commerce User Growth](https://lifeattiktok.com/search/7694353236283935029) | Seattle, WA | Simplify new-grad list |
-| ByteDance | [Research Scientist](https://jobs.bytedance.com/en/position/7698902624389482757/detail) | San Jose, CA | Simplify new-grad list |
 | BetterHelp | [Data Science Extern](https://job-boards.greenhouse.io/betterhelpcom/jobs/5439919008) | Remote in USA | Simplify new-grad list |
 | Qualcomm | [Machine Learning Compiler Engineer - Machine Learning Engineering](https://qualcomm.eightfold.ai/careers/job/446722177119) | Austin, TX; Raleigh, NC; NYC; San Diego, CA | Simplify new-grad list |
 | X Development | [AI/ML Engineer & Applied Researcher - Early Stage Projects](https://x.company/careers/8959513002?gh_jid=8959513002) | Mountain View, CA | Simplify new-grad list |
