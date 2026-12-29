@@ -115,7 +115,7 @@ ANTHROPIC_API_KEY=... python -m scripts.update
 
 <!-- BOARD:START -->
 
-**90 open roles** · 5 new this week · 19 above your $300K line · 71 near it · last run 2026-12-29 07:25 UTC · AI spend this month $20.34 of $100
+**90 open roles** · 5 new this week · 19 above your $300K line · 71 near it · last run 2026-12-29 20:03 UTC · AI spend this month $20.73 of $100
 
 Roles the board added in the last 7 days come first; the rest follow by pay tier.
 
@@ -264,21 +264,17 @@ These passed the keyword filters but weren't screened (AI off or the monthly bud
 | SandboxAQ | [Machine Learning Scientist – Generative Molecular Design](https://jobs.ashbyhq.com/sandboxaq/f6d8bdb1-75e5-4abe-94ea-285a7c2aa359) | United States | Ashby (sandboxaq) |
 | SandboxAQ | [Machine Learning Scientist, Generative Molecular Design (Material Discovery)](https://jobs.ashbyhq.com/sandboxaq/8579117b-a05a-4b64-9595-58fb5e83c685) | United States | Ashby (sandboxaq) |
 | SandboxAQ | [Machine Learning Scientist - Molecular Force Fields](https://jobs.ashbyhq.com/sandboxaq/2ecf82f8-6bab-48d5-b34a-e1c745b7fc60) | United States | Ashby (sandboxaq) |
-| NVIDIA | [Deep Learning Software Engineer, Inference and Model Optimization - New College Grad 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928) | 2 Locations | Workday (NVIDIA) |
 | Google | [Research Scientist, Materials and TLS, Quantum AI](https://www.google.com/about/careers/applications/jobs/results/141493043218784966-research-scientist-materials-and-tls-quantum-ai) | United States | Google careers search |
-| Lila Sciences | [Machine Learning Scientist I/II, Decision Making for Physical Sciences](https://job-boards.greenhouse.io/lilasciences/jobs/4116470009) | Cambridge, MA | Claude web search: crystal structure prediction machine learning job |
-| Lila Sciences | [Research Scientist, Photonic Materials Discovery](https://job-boards.greenhouse.io/lilasciences/jobs/4377093009) | Cambridge, MA | Claude web search: crystal structure prediction machine learning job |
-| Amphiform | [Computational Materials Scientist: Machine-Learned Interatomic Potentials (MD/DFT)](https://amphiform.com/careers/) | Albuquerque, NM (location flexible per careers page) | Claude web search: AI for science research scientist PhD 2027 start United Stat |
-| ByteDance | [Research Scientist Graduate (AI-Native Database Systems) - 2027 Start (PhD)](https://joinbytedance.com/search/7709968441256888629) | California, US | Claude web search: "2027 Start (PhD)" research scientist AI for Science ByteDan |
-| ByteDance | [Research Scientist in Multimodal Interaction and World Model - Seed - Graduates - 2027 Start (PhD)](https://jobright.ai/jobs/info/69fa9fcc18b94b2515bdba5b) | San Jose, CA | Claude web search: "2027 Start (PhD)" research scientist AI for Science ByteDan |
-| Johns Hopkins Applied Physics Laboratory | [2027 PhD Graduate – Artificial Intelligence and Machine Learning (AI/ML) Research Scientist](https://jobright.ai/jobs/research-scientist-graduate-(seed---llm)---2026-start-(phd)-jobs-in-united-states) | Laurel, MD | Claude web search: LLM applied scientist PhD new grad 2027 United States |
-| Lawrence Livermore National Laboratory | [Machine Learning Materials Scientist - Academic Graduate Appointee](https://zapply.jobs/jobs/dfc2444f-3c01-4fc0-a9da-8c83869d3454/) | Livermore, CA | Claude web search: LLM applied scientist PhD new grad 2027 United States |
+| Apple | [AIML Resident - Machine Learning Research](https://jobs.anitab.org/companies/apple/jobs/103295951-aiml-resident-machine-learning-research) | United States (Apple residency; listing also shows Cupertino, San Francisco, Pittsburgh) | Claude web search: Apple AIML research scientist PhD new grad 2027 |
+| Energy Jobline (employer undisclosed) | [Computational Materials Scientist for Machine-Learned Interatomic Potentials (MD/DFT)](https://freehire.me/jobs/computational-materials-scientist-for-machine-learned-interatomic-potentials-md-dft-in-united-energy-jobline-zr-ds2crl4q) | United States (listed as 'United, US') | Claude web search: Apple AIML research scientist PhD new grad 2027 |
+| Amphiform | [Computational Materials Scientist: Machine-Learned Interatomic Potentials (MD/DFT)](https://amphiform.com/careers/) | Flexible | Claude web search: foundation model for materials or chemistry research enginee |
+| Freudenberg Home and Cleaning Solutions (Chem-Trend) | [Materials Informatics Scientist](https://workopia.io/jobs/a80ce95c8be4b3262ee7301c1212e824) | Plymouth, MI | Claude web search: materials informatics machine learning scientist job United  |
+| Lawrence Livermore National Laboratory | [Machine Learning Materials Scientist - Academic Graduate Appointee](https://github.com/zapplyjobs/New-Grad-Jobs-2027) | Livermore, CA | Claude web search: Meta FAIR chemistry OR AI for science research job |
 | Google | [Research Scientist - Quantum Error Correction - Quantum AI](https://www.google.com/about/careers/applications/jobs/results/94903870806729414) | Goleta, CA +3 | speedyapply 2027 AI new-grad list |
 | Google | [Research Scientist - Neutral Atoms - Quantum AI](https://www.google.com/about/careers/applications/jobs/results/98551419027497670) | Boulder, CO | speedyapply 2027 AI new-grad list |
 | TikTok | [Data Scientist Graduate - TikTok Product - 2027 Start - PhD](https://lifeattiktok.com/search/7714180602812221701) | San Jose, CA | speedyapply 2027 AI new-grad list |
 | DoorDash | [Applied Scientist - Experimentation — New Graduate PhD](https://job-boards.greenhouse.io/doordashusa/jobs/8294468) | California, USA +3 | speedyapply 2027 AI new-grad list |
 | TikTok | [Machine Learning Engineer Graduate - E-Commerce Knowledge Graph - 2027 Start](https://lifeattiktok.com/search/7694054165508557109) | Seattle, WA | speedyapply 2027 AI new-grad list |
-| Orbis Operations | [Research Engineer - AI - Entry-Level](https://job-boards.greenhouse.io/orbisoperations/jobs/4436220009) | Remote - USA | speedyapply 2027 AI new-grad list |
 | Lockheed Martin | [A/AI Machine Learning Engineering - Early Career](https://lockheedmartin.eightfold.ai/careers/job/996477304747) | Littleton, CO +2 | speedyapply 2027 AI new-grad list |
 | TikTok | [Machine Learning Engineer Graduate - E-Commerce User Growth](https://lifeattiktok.com/search/7694353236283935029) | Seattle, WA | Simplify new-grad list |
 | BetterHelp | [Data Science Extern](https://job-boards.greenhouse.io/betterhelpcom/jobs/5439919008) | Remote in USA | Simplify new-grad list |

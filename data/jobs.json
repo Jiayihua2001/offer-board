@@ -2746,7 +2746,8 @@
     "first_seen": "2026-12-29",
     "last_checked": "2026-12-29",
     "last_open": "2026-12-29",
-    "check_failures": 0
+    "check_failures": 0,
+    "stale": false
   },
   {
     "company": "ByteDance",
@@ -2774,6 +2775,7 @@
     "first_seen": "2026-12-29",
     "last_checked": "2026-12-29",
     "last_open": "2026-12-29",
-    "check_failures": 0
+    "check_failures": 0,
+    "stale": false
   }
 ]
