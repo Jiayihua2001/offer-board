@@ -1,11 +1,11 @@
 {
-  "runs": 128,
+  "runs": 129,
   "spend": {
     "2026-10": 4.3578,
     "2026-11": 18.6748,
-    "2026-12": 20.735
+    "2026-12": 21.1168
   },
-  "discovery_cursor": 20,
+  "discovery_cursor": 9,
   "review": [
     {
       "company": "Schrödinger",
@@ -260,39 +260,18 @@
       "source": "Google careers search"
     },
     {
-      "company": "Apple",
-      "title": "AIML Resident - Machine Learning Research",
-      "url": "https://jobs.anitab.org/companies/apple/jobs/103295951-aiml-resident-machine-learning-research",
-      "location": "United States (Apple residency; listing also shows Cupertino, San Francisco, Pittsburgh)",
-      "source": "Claude web search: Apple AIML research scientist PhD new grad 2027"
-    },
-    {
-      "company": "Energy Jobline (employer undisclosed)",
-      "title": "Computational Materials Scientist for Machine-Learned Interatomic Potentials (MD/DFT)",
-      "url": "https://freehire.me/jobs/computational-materials-scientist-for-machine-learned-interatomic-potentials-md-dft-in-united-energy-jobline-zr-ds2crl4q",
-      "location": "United States (listed as 'United, US')",
-      "source": "Claude web search: Apple AIML research scientist PhD new grad 2027"
-    },
-    {
       "company": "Amphiform",
       "title": "Computational Materials Scientist: Machine-Learned Interatomic Potentials (MD/DFT)",
       "url": "https://amphiform.com/careers/",
-      "location": "Flexible",
-      "source": "Claude web search: foundation model for materials or chemistry research enginee"
+      "location": "Flexible (Albuquerque, NM listed by a third-party board)",
+      "source": "Claude web search: machine learning interatomic potential research scientist jo"
     },
     {
-      "company": "Freudenberg Home and Cleaning Solutions (Chem-Trend)",
-      "title": "Materials Informatics Scientist",
-      "url": "https://workopia.io/jobs/a80ce95c8be4b3262ee7301c1212e824",
-      "location": "Plymouth, MI",
-      "source": "Claude web search: materials informatics machine learning scientist job United "
-    },
-    {
-      "company": "Lawrence Livermore National Laboratory",
-      "title": "Machine Learning Materials Scientist - Academic Graduate Appointee",
-      "url": "https://github.com/zapplyjobs/New-Grad-Jobs-2027",
-      "location": "Livermore, CA",
-      "source": "Claude web search: Meta FAIR chemistry OR AI for science research job"
+      "company": "Lila Sciences",
+      "title": "Research Scientist, Photonic Materials Discovery",
+      "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4377093009",
+      "location": "Cambridge, MA",
+      "source": "Claude web search: AI for science research scientist PhD 2027 start United Stat"
     },
     {
       "company": "Google",
@@ -330,6 +309,13 @@
       "source": "speedyapply 2027 AI new-grad list"
     },
     {
+      "company": "Lawrence Livermore National Laboratory",
+      "title": "Machine Learning Materials Scientist - Academic Graduate Appointee",
+      "url": "https://jobs.smartrecruiters.com/LLNL/3743990017639836-machine-learning-materials-scientist-academic-graduate-appointee?oga=true",
+      "location": "Livermore, CA",
+      "source": "speedyapply 2027 AI new-grad list"
+    },
+    {
       "company": "Lockheed Martin",
       "title": "A/AI Machine Learning Engineering - Early Career",
       "url": "https://lockheedmartin.eightfold.ai/careers/job/996477304747",
@@ -348,13 +334,6 @@
       "title": "Data Science Extern",
       "url": "https://job-boards.greenhouse.io/betterhelpcom/jobs/5439919008",
       "location": "Remote in USA",
-      "source": "Simplify new-grad list"
-    },
-    {
-      "company": "Qualcomm",
-      "title": "Machine Learning Compiler Engineer - Machine Learning Engineering",
-      "url": "https://qualcomm.eightfold.ai/careers/job/446722177119",
-      "location": "Austin, TX; Raleigh, NC; NYC; San Diego, CA",
       "source": "Simplify new-grad list"
     },
     {
@@ -393,5 +372,5 @@
       "source": "Simplify new-grad list"
     }
   ],
-  "last_run": "2026-12-29 20:03 UTC"
+  "last_run": "2026-12-30 06:48 UTC"
 }

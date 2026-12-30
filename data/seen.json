@@ -4147,5 +4147,17 @@
     "decision": "added",
     "reason": "",
     "tkey": "bytedance|research-scientist"
+  },
+  "https://qualcomm.eightfold.ai/careers/job/446722177119": {
+    "date": "2026-12-30",
+    "decision": "screened",
+    "reason": "needs more experience than a new PhD",
+    "tkey": "qualcomm|machine-learning-compiler-engineer-machine-learning-engineering"
+  },
+  "https://job-boards.greenhouse.io/spacexglobal/jobs/8946343002": {
+    "date": "2026-12-30",
+    "decision": "screened",
+    "reason": "says it won’t sponsor visas",
+    "tkey": "spacex|ai-tutor-humanities"
   }
 }
