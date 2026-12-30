@@ -4159,5 +4159,29 @@
     "decision": "screened",
     "reason": "says it won’t sponsor visas",
     "tkey": "spacex|ai-tutor-humanities"
+  },
+  "https://indeed.com/q-phd-computational-materials-science-jobs.html": {
+    "date": "2026-12-30",
+    "decision": "screened",
+    "reason": "estimated $140K–$175K, below your line",
+    "tkey": "general-motors|entry-level-researcher-computational-materials-science-continuum-scales-and-materials-discovery"
+  },
+  "https://psu.wd1.myworkdayjobs.com/en-US/psu_staff/job/Penn-State-University-Park/Research-Assistant-Positions---LLMs-and-AI-for-Data-Analysis--Spring-2027-_REQ_0000084012-1": {
+    "date": "2026-12-30",
+    "decision": "screened",
+    "reason": "needs more experience than a new PhD",
+    "tkey": "penn-state|research-assistant-positions-llms-and-ai-for-data-analysis-spring-2027"
+  },
+  "https://jobs.bytedance.com/en/position/7709968441256888629/detail": {
+    "date": "2026-12-30",
+    "decision": "added",
+    "reason": "",
+    "tkey": "bytedance|research-scientist-graduate-ai-native-database-systems"
+  },
+  "https://ats.rippling.com/loop/jobs/a093ba53-8fd1-4b30-b44b-624e3c285e16": {
+    "date": "2026-12-30",
+    "decision": "screened",
+    "reason": "estimated $150K–$200K, below your line",
+    "tkey": "loop|ai-software-engineer-new-grad"
   }
 }

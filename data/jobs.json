@@ -2450,7 +2450,7 @@
     "added": "2026-12-16",
     "first_seen": "2026-12-16",
     "last_checked": "2026-12-30",
-    "last_open": "2026-12-25",
+    "last_open": "2026-12-30",
     "check_failures": 0,
     "stale": false
   },
@@ -2777,5 +2777,33 @@
     "last_open": "2026-12-30",
     "check_failures": 0,
     "stale": false
+  },
+  {
+    "company": "ByteDance",
+    "role": "Research Scientist Graduate (AI-Native Database Systems) - 2027 Start (PhD)",
+    "est": [
+      250,
+      380
+    ],
+    "id": "bytedance-research-scientist-graduate-ai-n-d84f01",
+    "track": "llm",
+    "location": "San Jose, CA",
+    "base": "Base salary range $162,000 - $316,800 annually (plus possible discretionary bonus and RSUs)",
+    "fit": 2,
+    "why": "The candidate's RAG recommendation agent, LLM routing work at Amazon, and distributed Slurm/MPI experience touch the LLM/RAG infrastructure themes. However, the role centers on database internals (storage engines, vector indexes, learned indexes) in C++/Rust/Go, which the candidate's Python/PyTorch and materials-ML background does not cover.",
+    "caveat": "The posting does not mention visa sponsorship, and the role requires deep database systems and C++/Rust/Go expertise with SIGMOD/VLDB-type publications preferred, so the candidate would be a weak match; the pay estimate is also uncertain given the very wide base range.",
+    "posted": "2026-12-11",
+    "source": "Simplify new-grad list",
+    "url": "https://jobs.bytedance.com/en/position/7709968441256888629/detail",
+    "visa": [
+      "yes",
+      "Files H-1B petitions regularly (public Department of Labor data)."
+    ],
+    "ats": null,
+    "added": "2026-12-30",
+    "first_seen": "2026-12-30",
+    "last_checked": "2026-12-30",
+    "last_open": "2026-12-30",
+    "check_failures": 0
   }
 ]

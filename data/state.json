@@ -1,11 +1,11 @@
 {
-  "runs": 129,
+  "runs": 130,
   "spend": {
     "2026-10": 4.3578,
     "2026-11": 18.6748,
-    "2026-12": 21.1168
+    "2026-12": 21.5224
   },
-  "discovery_cursor": 9,
+  "discovery_cursor": 19,
   "review": [
     {
       "company": "Schrödinger",
@@ -260,18 +260,25 @@
       "source": "Google careers search"
     },
     {
+      "company": "Lawrence Livermore National Laboratory",
+      "title": "Machine Learning Materials Scientist - Academic Graduate Appointee",
+      "url": "https://github.com/zapplyjobs/New-Grad-Jobs-2027",
+      "location": "Livermore, CA",
+      "source": "Claude web search: Microsoft Research AI for Science researcher United States"
+    },
+    {
       "company": "Amphiform",
       "title": "Computational Materials Scientist: Machine-Learned Interatomic Potentials (MD/DFT)",
       "url": "https://amphiform.com/careers/",
-      "location": "Flexible (Albuquerque, NM listed by a third-party board)",
-      "source": "Claude web search: machine learning interatomic potential research scientist jo"
+      "location": "Albuquerque, NM (location flexible)",
+      "source": "Claude web search: materials informatics machine learning scientist job United "
     },
     {
-      "company": "Lila Sciences",
-      "title": "Research Scientist, Photonic Materials Discovery",
-      "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4377093009",
-      "location": "Cambridge, MA",
-      "source": "Claude web search: AI for science research scientist PhD 2027 start United Stat"
+      "company": "Freudenberg Home and Cleaning Solutions",
+      "title": "Materials Informatics Scientist",
+      "url": "https://workopia.io/jobs/a80ce95c8be4b3262ee7301c1212e824",
+      "location": "Plymouth, MI",
+      "source": "Claude web search: materials informatics machine learning scientist job United "
     },
     {
       "company": "Google",
@@ -306,13 +313,6 @@
       "title": "Machine Learning Engineer Graduate - E-Commerce Knowledge Graph - 2027 Start",
       "url": "https://lifeattiktok.com/search/7694054165508557109",
       "location": "Seattle, WA",
-      "source": "speedyapply 2027 AI new-grad list"
-    },
-    {
-      "company": "Lawrence Livermore National Laboratory",
-      "title": "Machine Learning Materials Scientist - Academic Graduate Appointee",
-      "url": "https://jobs.smartrecruiters.com/LLNL/3743990017639836-machine-learning-materials-scientist-academic-graduate-appointee?oga=true",
-      "location": "Livermore, CA",
       "source": "speedyapply 2027 AI new-grad list"
     },
     {
@@ -351,13 +351,6 @@
       "source": "Simplify new-grad list"
     },
     {
-      "company": "ByteDance",
-      "title": "Research Scientist Graduate - AI-Native Database Systems",
-      "url": "https://jobs.bytedance.com/en/position/7709968441256888629/detail",
-      "location": "San Jose, CA",
-      "source": "Simplify new-grad list"
-    },
-    {
       "company": "Apple",
       "title": "AI and Machine Learning Resident - Siri Speech",
       "url": "https://jobs.apple.com/en-us/details/200700430",
@@ -372,5 +365,5 @@
       "source": "Simplify new-grad list"
     }
   ],
-  "last_run": "2026-12-30 06:48 UTC"
+  "last_run": "2026-12-30 19:36 UTC"
 }

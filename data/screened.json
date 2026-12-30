@@ -1,5 +1,17 @@
 [
   {
+    "name": "Loop, AI Software Engineer New Grad",
+    "reason": "Estimated $150K–$200K, below your line.",
+    "url": "https://ats.rippling.com/loop/jobs/a093ba53-8fd1-4b30-b44b-624e3c285e16",
+    "date": "2026-12-30"
+  },
+  {
+    "name": "General Motors, Entry-Level Researcher - Computational Materials Science: Continuum Scales and Materials Discovery",
+    "reason": "Estimated $140K–$175K, below your line.",
+    "url": "https://www.indeed.com/q-phd-computational-materials-science-jobs.html",
+    "date": "2026-12-30"
+  },
+  {
     "name": "PwC, San Francisco - Tax LLM - Associate - Summer/Fall 2027",
     "reason": "Estimated $120K–$160K, below your line.",
     "url": "https://pwc.wd3.myworkdayjobs.com/en-US/us_entry_level_careers/job/CA-San-Francisco/San-Francisco---Tax-LLM---Associate---Summer-Fall-2027_5292689EIB-1",
@@ -1786,17 +1798,5 @@
     "url": "https://jobs.bytedance.com/en/position/7671030761623177477/detail",
     "date": "2026-10-26",
     "reason": "Labelled '2026 Start' with onboarding required by the end of 2026, before the May 2027 graduation; posted base $254,400-$480,000 (est. $330K-$620K total) clears the line but the focus is image/video/3D generation (fit 3), so only a 2027 Start sibling would be worth a slot."
-  },
-  {
-    "name": "ByteDance, Research Scientist Graduate (Seed Model - LLM) - 2026 Start (PhD)",
-    "url": "https://jobs.bytedance.com/en/position/7671033602288912645/detail",
-    "date": "2026-10-26",
-    "reason": "Labelled '2026 Start' and requires committing to an onboarding date by the end of 2026, before the May 2027 graduation; posted base $254,400-$480,000 (est. $330K-$620K total) would clear the line, so watch for a 2027 Start sibling of this Seed LLM req."
-  },
-  {
-    "name": "Solace, Associate Data Scientist - College Grad 2027",
-    "reason": "Estimated $150K–$210K, below your line.",
-    "url": "https://jobs.ashbyhq.com/solace/77ca492c-4142-4931-beeb-e85d9d0ac443",
-    "date": "2026-10-26"
   }
 ]
