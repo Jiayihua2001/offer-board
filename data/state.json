@@ -1,11 +1,11 @@
 {
-  "runs": 131,
+  "runs": 132,
   "spend": {
     "2026-10": 4.3578,
     "2026-11": 18.6748,
-    "2026-12": 21.899
+    "2026-12": 22.2771
   },
-  "discovery_cursor": 8,
+  "discovery_cursor": 18,
   "review": [
     {
       "company": "Schrödinger",
@@ -260,25 +260,11 @@
       "source": "Google careers search"
     },
     {
-      "company": "Amphiform",
-      "title": "Computational Materials Scientist: Machine-Learned Interatomic Potentials (MD/DFT)",
-      "url": "https://amphiform.com/careers/",
-      "location": "Albuquerque, NM (flexible)",
-      "source": "Claude web search: AI for materials discovery research scientist new grad PhD 2"
-    },
-    {
-      "company": "Lawrence Livermore National Laboratory",
-      "title": "Machine Learning Materials Scientist - Academic Graduate Appointee",
-      "url": "https://zapply.jobs/jobs/dfc2444f-3c01-4fc0-a9da-8c83869d3454/",
-      "location": "Livermore, CA",
-      "source": "Claude web search: machine learning interatomic potential research scientist jo"
-    },
-    {
-      "company": "Johns Hopkins Applied Physics Laboratory",
-      "title": "2027 PhD Graduate – Artificial Intelligence and Machine Learning (AI/ML) Research Scientist",
-      "url": "https://jobright.ai/jobs/research-scientist-graduate-(seed---llm)---2026-start-(phd)-jobs-in-united-states",
-      "location": "Laurel, MD",
-      "source": "Claude web search: LLM applied scientist PhD new grad 2027 United States"
+      "company": "Apple",
+      "title": "Machine Learning Engineer - LLM/Agentic AI (2027 New Grad)",
+      "url": "https://jobs.apple.com/en-us/details/200702747-0351/machine-learning-engineer-llm-agentic-ai-2027-new-grad",
+      "location": "Not stated in listing snippet (Apple, US-based residency)",
+      "source": "Claude web search: Apple AIML research scientist PhD new grad 2027"
     },
     {
       "company": "Google",
@@ -313,6 +299,20 @@
       "title": "Machine Learning Engineer Graduate - E-Commerce Knowledge Graph - 2027 Start",
       "url": "https://lifeattiktok.com/search/7694054165508557109",
       "location": "Seattle, WA",
+      "source": "speedyapply 2027 AI new-grad list"
+    },
+    {
+      "company": "Lawrence Livermore National Laboratory",
+      "title": "Machine Learning Materials Scientist - Academic Graduate Appointee",
+      "url": "https://jobs.smartrecruiters.com/LLNL/3743990017667516-machine-learning-materials-scientist-academic-graduate-appointee?oga=true",
+      "location": "Livermore, CA",
+      "source": "speedyapply 2027 AI new-grad list"
+    },
+    {
+      "company": "Onyx Games",
+      "title": "Data Science Associate",
+      "url": "https://job-boards.greenhouse.io/onyxodds/jobs/4409822009",
+      "location": "New York City, NY",
       "source": "speedyapply 2027 AI new-grad list"
     },
     {
@@ -365,5 +365,5 @@
       "source": "Simplify new-grad list"
     }
   ],
-  "last_run": "2026-12-31 06:43 UTC"
+  "last_run": "2026-12-31 19:57 UTC"
 }

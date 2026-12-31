@@ -4189,5 +4189,35 @@
     "decision": "screened",
     "reason": "estimated $130K–$170K, below your line",
     "tkey": "lockheed-martin|a-ai-machine-learning-engineering-early-career"
+  },
+  "https://amphiform.com/careers": {
+    "date": "2026-12-31",
+    "decision": "screened",
+    "reason": "estimated $175K–$240K, below your line",
+    "tkey": "amphiform|computational-materials-scientist-machine-learned-interatomic-potentials-md-dft"
+  },
+  "https://jobs.ashbyhq.com/goaly/22f06817-02e4-4e0a-b824-9ac9f6f47265": {
+    "date": "2026-12-31",
+    "decision": "screened",
+    "reason": "estimated $200K–$280K, below your line",
+    "tkey": "goaly|ai-infra-engineer-early-career"
+  },
+  "https://jobs.ashbyhq.com/scout-ai/ad3dd69f-f568-4a7c-abbf-280424bc63ed": {
+    "date": "2026-12-31",
+    "decision": "screened",
+    "reason": "estimated $170K–$260K, below your line",
+    "tkey": "scout-ai|ai-engineer-new-grad-2027"
+  },
+  "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/2005040": {
+    "date": "2026-12-31",
+    "decision": "screened",
+    "reason": "estimated $95K–$125K, below your line",
+    "tkey": "curia-global|research-scientist-i-medicinal-chemistry"
+  },
+  "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Boston-Massachusetts/Associate-Data-Scientist_JR26110981-2": {
+    "date": "2026-12-31",
+    "decision": "screened",
+    "reason": "estimated $115K–$150K, below your line",
+    "tkey": "manulife-financial|associate-data-scientist"
   }
 }

@@ -115,7 +115,7 @@ ANTHROPIC_API_KEY=... python -m scripts.update
 
 <!-- BOARD:START -->
 
-**91 open roles** · 4 new this week · 19 above your $300K line · 72 near it · last run 2026-12-31 06:43 UTC · AI spend this month $21.90 of $100
+**91 open roles** · 4 new this week · 19 above your $300K line · 72 near it · last run 2026-12-31 19:57 UTC · AI spend this month $22.28 of $100
 
 Roles the board added in the last 7 days come first; the rest follow by pay tier.
 
@@ -266,14 +266,14 @@ These passed the keyword filters but weren't screened (AI off or the monthly bud
 | SandboxAQ | [Machine Learning Scientist, Generative Molecular Design (Material Discovery)](https://jobs.ashbyhq.com/sandboxaq/8579117b-a05a-4b64-9595-58fb5e83c685) | United States | Ashby (sandboxaq) |
 | SandboxAQ | [Machine Learning Scientist - Molecular Force Fields](https://jobs.ashbyhq.com/sandboxaq/2ecf82f8-6bab-48d5-b34a-e1c745b7fc60) | United States | Ashby (sandboxaq) |
 | Google | [Research Scientist, Materials and TLS, Quantum AI](https://www.google.com/about/careers/applications/jobs/results/141493043218784966-research-scientist-materials-and-tls-quantum-ai) | United States | Google careers search |
-| Amphiform | [Computational Materials Scientist: Machine-Learned Interatomic Potentials (MD/DFT)](https://amphiform.com/careers/) | Albuquerque, NM (flexible) | Claude web search: AI for materials discovery research scientist new grad PhD 2 |
-| Lawrence Livermore National Laboratory | [Machine Learning Materials Scientist - Academic Graduate Appointee](https://zapply.jobs/jobs/dfc2444f-3c01-4fc0-a9da-8c83869d3454/) | Livermore, CA | Claude web search: machine learning interatomic potential research scientist jo |
-| Johns Hopkins Applied Physics Laboratory | [2027 PhD Graduate – Artificial Intelligence and Machine Learning (AI/ML) Research Scientist](https://jobright.ai/jobs/research-scientist-graduate-(seed---llm)---2026-start-(phd)-jobs-in-united-states) | Laurel, MD | Claude web search: LLM applied scientist PhD new grad 2027 United States |
+| Apple | [Machine Learning Engineer - LLM/Agentic AI (2027 New Grad)](https://jobs.apple.com/en-us/details/200702747-0351/machine-learning-engineer-llm-agentic-ai-2027-new-grad) | Not stated in listing snippet (Apple, US-based residency) | Claude web search: Apple AIML research scientist PhD new grad 2027 |
 | Google | [Research Scientist - Quantum Error Correction - Quantum AI](https://www.google.com/about/careers/applications/jobs/results/94903870806729414) | Goleta, CA +3 | speedyapply 2027 AI new-grad list |
 | Google | [Research Scientist - Neutral Atoms - Quantum AI](https://www.google.com/about/careers/applications/jobs/results/98551419027497670) | Boulder, CO | speedyapply 2027 AI new-grad list |
 | TikTok | [Data Scientist Graduate - TikTok Product - 2027 Start - PhD](https://lifeattiktok.com/search/7714180602812221701) | San Jose, CA | speedyapply 2027 AI new-grad list |
 | DoorDash | [Applied Scientist - Experimentation — New Graduate PhD](https://job-boards.greenhouse.io/doordashusa/jobs/8294468) | California, USA +3 | speedyapply 2027 AI new-grad list |
 | TikTok | [Machine Learning Engineer Graduate - E-Commerce Knowledge Graph - 2027 Start](https://lifeattiktok.com/search/7694054165508557109) | Seattle, WA | speedyapply 2027 AI new-grad list |
+| Lawrence Livermore National Laboratory | [Machine Learning Materials Scientist - Academic Graduate Appointee](https://jobs.smartrecruiters.com/LLNL/3743990017667516-machine-learning-materials-scientist-academic-graduate-appointee?oga=true) | Livermore, CA | speedyapply 2027 AI new-grad list |
+| Onyx Games | [Data Science Associate](https://job-boards.greenhouse.io/onyxodds/jobs/4409822009) | New York City, NY | speedyapply 2027 AI new-grad list |
 | TikTok | [Machine Learning Engineer Graduate - E-Commerce User Growth](https://lifeattiktok.com/search/7694353236283935029) | Seattle, WA | Simplify new-grad list |
 | BetterHelp | [Data Science Extern](https://job-boards.greenhouse.io/betterhelpcom/jobs/5439919008) | Remote in USA | Simplify new-grad list |
 | X Development | [AI/ML Engineer & Applied Researcher - Early Stage Projects](https://x.company/careers/8959513002?gh_jid=8959513002) | Mountain View, CA | Simplify new-grad list |
@@ -291,6 +291,10 @@ These passed the keyword filters but weren't screened (AI off or the monthly bud
 
 <details><summary>Screened out (300)</summary>
 
+- [Manulife Financial, Associate Data Scientist](https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Boston-Massachusetts/Associate-Data-Scientist_JR26110981-2): Estimated $115K–$150K, below your line.
+- [Scout AI, AI Engineer - New Grad - 2027](https://jobs.ashbyhq.com/scout-ai/ad3dd69f-f568-4a7c-abbf-280424bc63ed): Estimated $170K–$260K, below your line.
+- [Goaly, AI Infra Engineer -- Early Career](https://jobs.ashbyhq.com/goaly/22f06817-02e4-4e0a-b824-9ac9f6f47265): Estimated $200K–$280K, below your line.
+- [Amphiform, Computational Materials Scientist: Machine-Learned Interatomic Potentials (MD/DFT)](https://amphiform.com/careers/): Estimated $175K–$240K, below your line.
 - [Lockheed Martin, A/AI Machine Learning Engineering - Early Career](https://lockheedmartin.eightfold.ai/careers/job/996477304747): Estimated $130K–$170K, below your line.
 - [Loop, AI Software Engineer New Grad](https://ats.rippling.com/loop/jobs/a093ba53-8fd1-4b30-b44b-624e3c285e16): Estimated $150K–$200K, below your line.
 - [General Motors, Entry-Level Researcher - Computational Materials Science: Continuum Scales and Materials Discovery](https://www.indeed.com/q-phd-computational-materials-science-jobs.html): Estimated $140K–$175K, below your line.
@@ -487,10 +491,6 @@ These passed the keyword filters but weren't screened (AI off or the monthly bud
 - [TikTok, Machine Learning Engineer Graduate (TikTok-Data-Search-Visual Search) - 2027 Start (PhD)](https://lifeattiktok.com/search/7667346535273007413): PhD req, posted base $162K-$316.8K (est ~$260K-$360K total), but the posting states that the Company does not provide sponsorship or any immigration-related benefits.
 - [TikTok, (General Hire) Machine Learning Scientist Graduate (TikTok Recommendation) - 2027 Start (PhD)](https://lifeattiktok.com/search/7663389363824773381): Pays about $285K–$420K but the fit is weak (PhD-only general-hire scientist req for the core recommendation-algorithm org, asking for applied-ML research plus PyTorch; the candidate's ). Listed so you can override.
 - [TikTok, Machine Learning Engineer Graduate (E-Commerce User Growth) - 2027 Start (PhD)](https://lifeattiktok.com/search/7694346612567214389): Pays about $250K–$345K but the fit is weak (PhD req on user-value modeling, uplift/LTV estimation and sequence modeling for TikTok Shop growth; the candidate's calibrated XGBoost and t). Listed so you can override.
-- [TikTok, Machine Learning Engineer Graduate (E-Commerce Knowledge Graph) - 2027 Start (PhD)](https://lifeattiktok.com/search/7676650760662157621): Pays about $250K–$345K but the fit is weak (PhD req for product knowledge-graph construction via text classification, matching and multimodal understanding; the candidate's transformer). Listed so you can override.
-- [TikTok, Machine Learning Engineer Graduate (E-Commerce Recommendation/Search Alliance) - 2027 Start (PhD)](https://lifeattiktok.com/search/7669908897587824949): Pays about $285K–$420K but the fit is weak (PhD-level applied ML on merchant-creator recommendation and search plus LLM-driven merchant agents; quals ask for a PhD in CS, Engineering o). Listed so you can override.
-- [TikTok, Machine Learning Engineer Graduate (Commercial AI-CRM and Transaction) - 2027 Start](https://lifeattiktok.com/search/7669702699627661573): LLM-agent and post-training content, but a Master's-level req; posted base $128K-$256K, estimated $210K-$290K total with a ~$250K midpoint, just below the line.
-- [TikTok, Machine Learning Engineer Graduate (Conversational AI) - 2027 Start](https://lifeattiktok.com/search/7670686314588801333): Same self-evolving LLM-agent team as the Research Scientist req, but a Bachelor's/Master's-level req with posted base $128K-$316.8K; a PhD should spend one of the two allowed applications on the Research Scientist Graduate (Conversational AI) PhD req (A143674) instead.
 
 </details>
 
