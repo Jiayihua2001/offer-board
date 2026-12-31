@@ -1,11 +1,11 @@
 {
-  "runs": 130,
+  "runs": 131,
   "spend": {
     "2026-10": 4.3578,
     "2026-11": 18.6748,
-    "2026-12": 21.5224
+    "2026-12": 21.899
   },
-  "discovery_cursor": 19,
+  "discovery_cursor": 8,
   "review": [
     {
       "company": "Schrödinger",
@@ -260,25 +260,25 @@
       "source": "Google careers search"
     },
     {
-      "company": "Lawrence Livermore National Laboratory",
-      "title": "Machine Learning Materials Scientist - Academic Graduate Appointee",
-      "url": "https://github.com/zapplyjobs/New-Grad-Jobs-2027",
-      "location": "Livermore, CA",
-      "source": "Claude web search: Microsoft Research AI for Science researcher United States"
-    },
-    {
       "company": "Amphiform",
       "title": "Computational Materials Scientist: Machine-Learned Interatomic Potentials (MD/DFT)",
       "url": "https://amphiform.com/careers/",
-      "location": "Albuquerque, NM (location flexible)",
-      "source": "Claude web search: materials informatics machine learning scientist job United "
+      "location": "Albuquerque, NM (flexible)",
+      "source": "Claude web search: AI for materials discovery research scientist new grad PhD 2"
     },
     {
-      "company": "Freudenberg Home and Cleaning Solutions",
-      "title": "Materials Informatics Scientist",
-      "url": "https://workopia.io/jobs/a80ce95c8be4b3262ee7301c1212e824",
-      "location": "Plymouth, MI",
-      "source": "Claude web search: materials informatics machine learning scientist job United "
+      "company": "Lawrence Livermore National Laboratory",
+      "title": "Machine Learning Materials Scientist - Academic Graduate Appointee",
+      "url": "https://zapply.jobs/jobs/dfc2444f-3c01-4fc0-a9da-8c83869d3454/",
+      "location": "Livermore, CA",
+      "source": "Claude web search: machine learning interatomic potential research scientist jo"
+    },
+    {
+      "company": "Johns Hopkins Applied Physics Laboratory",
+      "title": "2027 PhD Graduate – Artificial Intelligence and Machine Learning (AI/ML) Research Scientist",
+      "url": "https://jobright.ai/jobs/research-scientist-graduate-(seed---llm)---2026-start-(phd)-jobs-in-united-states",
+      "location": "Laurel, MD",
+      "source": "Claude web search: LLM applied scientist PhD new grad 2027 United States"
     },
     {
       "company": "Google",
@@ -313,13 +313,6 @@
       "title": "Machine Learning Engineer Graduate - E-Commerce Knowledge Graph - 2027 Start",
       "url": "https://lifeattiktok.com/search/7694054165508557109",
       "location": "Seattle, WA",
-      "source": "speedyapply 2027 AI new-grad list"
-    },
-    {
-      "company": "Lockheed Martin",
-      "title": "A/AI Machine Learning Engineering - Early Career",
-      "url": "https://lockheedmartin.eightfold.ai/careers/job/996477304747",
-      "location": "Littleton, CO +2",
       "source": "speedyapply 2027 AI new-grad list"
     },
     {
@@ -363,7 +356,14 @@
       "url": "https://job-boards.greenhouse.io/cognitiv/jobs/4567394009",
       "location": "San Mateo, CA",
       "source": "Simplify new-grad list"
+    },
+    {
+      "company": "Idaho National Laboratory",
+      "title": "Early Career Researcher - Radiation-Hardened Resilient Instrumentation and Control for Space Nuclear Power",
+      "url": "https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2551",
+      "location": "Idaho Falls, ID",
+      "source": "Simplify new-grad list"
     }
   ],
-  "last_run": "2026-12-30 19:36 UTC"
+  "last_run": "2026-12-31 06:43 UTC"
 }

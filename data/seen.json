@@ -4183,5 +4183,11 @@
     "decision": "screened",
     "reason": "estimated $150K–$200K, below your line",
     "tkey": "loop|ai-software-engineer-new-grad"
+  },
+  "https://lockheedmartin.eightfold.ai/careers/job/996477304747": {
+    "date": "2026-12-31",
+    "decision": "screened",
+    "reason": "estimated $130K–$170K, below your line",
+    "tkey": "lockheed-martin|a-ai-machine-learning-engineering-early-career"
   }
 }

@@ -1,5 +1,11 @@
 [
   {
+    "name": "Lockheed Martin, A/AI Machine Learning Engineering - Early Career",
+    "reason": "Estimated $130K–$170K, below your line.",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477304747",
+    "date": "2026-12-31"
+  },
+  {
     "name": "Loop, AI Software Engineer New Grad",
     "reason": "Estimated $150K–$200K, below your line.",
     "url": "https://ats.rippling.com/loop/jobs/a093ba53-8fd1-4b30-b44b-624e3c285e16",
@@ -1792,11 +1798,5 @@
     "url": "https://jobs.bytedance.com/en/position/7671026650366183685/detail",
     "date": "2026-10-26",
     "reason": "Labelled '2026 Start' with onboarding required by the end of 2026, before the May 2027 graduation; posted base $254,400-$480,000 (est. $330K-$620K total) clears the line, and the req wants multimodal/RL/vision-language publications (fit 3)."
-  },
-  {
-    "name": "ByteDance, Research Scientist Graduate (Seed Model - Vision - Generative AI) - 2026 Start (PhD)",
-    "url": "https://jobs.bytedance.com/en/position/7671030761623177477/detail",
-    "date": "2026-10-26",
-    "reason": "Labelled '2026 Start' with onboarding required by the end of 2026, before the May 2027 graduation; posted base $254,400-$480,000 (est. $330K-$620K total) clears the line but the focus is image/video/3D generation (fit 3), so only a 2027 Start sibling would be worth a slot."
   }
 ]
