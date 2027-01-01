@@ -4219,5 +4219,17 @@
     "decision": "screened",
     "reason": "estimated $115K–$150K, below your line",
     "tkey": "manulife-financial|associate-data-scientist"
+  },
+  "https://topgenaijobs.com/jobs/research-scientist-technologies-of-data-at-bytedance-in-seattle-mc5ct5": {
+    "date": "2027-01-01",
+    "decision": "added",
+    "reason": "",
+    "tkey": "bytedance-tiktok-usds-joint-venture|research-scientist-technologies-of-data-management-llm-and-ai-agents-2027-start-phd"
+  },
+  "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25587": {
+    "date": "2027-01-01",
+    "decision": "screened",
+    "reason": "estimated $150K–$200K, below your line",
+    "tkey": "fortinet|early-careers-applied-ai-engineer"
   }
 }

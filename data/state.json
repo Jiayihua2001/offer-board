@@ -1,11 +1,12 @@
 {
-  "runs": 132,
+  "runs": 133,
   "spend": {
     "2026-10": 4.3578,
     "2026-11": 18.6748,
-    "2026-12": 22.2771
+    "2026-12": 22.2771,
+    "2027-01": 0.3905
   },
-  "discovery_cursor": 18,
+  "discovery_cursor": 7,
   "review": [
     {
       "company": "Schrödinger",
@@ -260,11 +261,11 @@
       "source": "Google careers search"
     },
     {
-      "company": "Apple",
-      "title": "Machine Learning Engineer - LLM/Agentic AI (2027 New Grad)",
-      "url": "https://jobs.apple.com/en-us/details/200702747-0351/machine-learning-engineer-llm-agentic-ai-2027-new-grad",
-      "location": "Not stated in listing snippet (Apple, US-based residency)",
-      "source": "Claude web search: Apple AIML research scientist PhD new grad 2027"
+      "company": "ByteDance",
+      "title": "AI Research Scientist Graduate, Large Language Model (Applied Machine Learning) - PhD",
+      "url": "https://simplify.jobs/p/45769836-e806-4670-9bf1-b4dff00dc1c5/AI-Research-Scientist-Graduate",
+      "location": "San Jose, CA, USA",
+      "source": "Claude web search: \"2027 Start\" PhD LLM research scientist TikTok trust and saf"
     },
     {
       "company": "Google",
@@ -365,5 +366,5 @@
       "source": "Simplify new-grad list"
     }
   ],
-  "last_run": "2026-12-31 19:57 UTC"
+  "last_run": "2027-01-01 07:12 UTC"
 }

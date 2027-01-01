@@ -115,7 +115,7 @@ ANTHROPIC_API_KEY=... python -m scripts.update
 
 <!-- BOARD:START -->
 
-**91 open roles** · 4 new this week · 19 above your $300K line · 72 near it · last run 2026-12-31 19:57 UTC · AI spend this month $22.28 of $100
+**92 open roles** · 5 new this week · 19 above your $300K line · 73 near it · last run 2027-01-01 07:12 UTC · AI spend this month $0.39 of $100
 
 Roles the board added in the last 7 days come first; the rest follow by pay tier.
 
@@ -123,6 +123,7 @@ Roles the board added in the last 7 days come first; the rest follow by pay tier
 
 | Added | Company | Role | Location | Est. year-1 pay (vs offer) | Fit | H-1B | Posted |
 |---|---|---|---|---|---|---|---|
+| Jan 1 | ByteDance (TikTok USDS Joint Venture) | [Research Scientist - Technologies of Data Management, LLM and AI Agents - 2027 Start (PhD)](https://www.topgenaijobs.com/jobs/research-scientist-technologies-of-data-at-bytedance-in-seattle-mc5ct5) | Seattle, WA | $260K–$340K (0%) | ●●●● | sponsors |  |
 | Dec 30 | ByteDance | [Research Scientist Graduate (AI-Native Database Systems) - 2027 Start (PhD)](https://jobs.bytedance.com/en/position/7709968441256888629/detail) | San Jose, CA | $250K–$380K (+5%) | ●● | sponsors | 2026-12-11 |
 | Dec 29 | NVIDIA | [AI Research Scientist - New College Grad 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-Research-Scientist---New-College-Grad-2027_JR2032405) | US, CA, Santa Clara | $250K–$380K (+5%) | ●●●● | sponsors |  |
 | Dec 29 | ByteDance | [Research Scientist Graduate (Seed Model-Alignment&Preparedness) - 2027 Start (PhD)](https://jobs.bytedance.com/en/position/7698902624389482757/detail) | San Jose, CA | $300K–$420K (+20%) | ●●● | sponsors | 2026-10-21 |
@@ -266,7 +267,7 @@ These passed the keyword filters but weren't screened (AI off or the monthly bud
 | SandboxAQ | [Machine Learning Scientist, Generative Molecular Design (Material Discovery)](https://jobs.ashbyhq.com/sandboxaq/8579117b-a05a-4b64-9595-58fb5e83c685) | United States | Ashby (sandboxaq) |
 | SandboxAQ | [Machine Learning Scientist - Molecular Force Fields](https://jobs.ashbyhq.com/sandboxaq/2ecf82f8-6bab-48d5-b34a-e1c745b7fc60) | United States | Ashby (sandboxaq) |
 | Google | [Research Scientist, Materials and TLS, Quantum AI](https://www.google.com/about/careers/applications/jobs/results/141493043218784966-research-scientist-materials-and-tls-quantum-ai) | United States | Google careers search |
-| Apple | [Machine Learning Engineer - LLM/Agentic AI (2027 New Grad)](https://jobs.apple.com/en-us/details/200702747-0351/machine-learning-engineer-llm-agentic-ai-2027-new-grad) | Not stated in listing snippet (Apple, US-based residency) | Claude web search: Apple AIML research scientist PhD new grad 2027 |
+| ByteDance | [AI Research Scientist Graduate, Large Language Model (Applied Machine Learning) - PhD](https://simplify.jobs/p/45769836-e806-4670-9bf1-b4dff00dc1c5/AI-Research-Scientist-Graduate) | San Jose, CA, USA | Claude web search: "2027 Start" PhD LLM research scientist TikTok trust and saf |
 | Google | [Research Scientist - Quantum Error Correction - Quantum AI](https://www.google.com/about/careers/applications/jobs/results/94903870806729414) | Goleta, CA +3 | speedyapply 2027 AI new-grad list |
 | Google | [Research Scientist - Neutral Atoms - Quantum AI](https://www.google.com/about/careers/applications/jobs/results/98551419027497670) | Boulder, CO | speedyapply 2027 AI new-grad list |
 | TikTok | [Data Scientist Graduate - TikTok Product - 2027 Start - PhD](https://lifeattiktok.com/search/7714180602812221701) | San Jose, CA | speedyapply 2027 AI new-grad list |
@@ -287,10 +288,10 @@ These passed the keyword filters but weren't screened (AI off or the monthly bud
 - ByteDance, Research Scientist - Machine Learning for Science (2026-12-22)
 - Character.AI, Research Engineer, AI Safety & Alignment (2026-12-19)
 - Character.AI, Research Engineer, Post-Training (All Industry Levels) (2026-12-19)
-- TikTok, Machine Learning Engineer Graduate (E-Commerce Supply Chain & Logistics - LLM/Agent) - 2027 Start (PhD) (2026-12-17)
 
 <details><summary>Screened out (300)</summary>
 
+- [Fortinet, Early Careers: Applied AI Engineer](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25587): Estimated $150K–$200K, below your line.
 - [Manulife Financial, Associate Data Scientist](https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Boston-Massachusetts/Associate-Data-Scientist_JR26110981-2): Estimated $115K–$150K, below your line.
 - [Scout AI, AI Engineer - New Grad - 2027](https://jobs.ashbyhq.com/scout-ai/ad3dd69f-f568-4a7c-abbf-280424bc63ed): Estimated $170K–$260K, below your line.
 - [Goaly, AI Infra Engineer -- Early Career](https://jobs.ashbyhq.com/goaly/22f06817-02e4-4e0a-b824-9ac9f6f47265): Estimated $200K–$280K, below your line.
@@ -490,7 +491,6 @@ These passed the keyword filters but weren't screened (AI off or the monthly bud
 - [TikTok, Machine Learning Engineer Graduate (TikTok-Data-Search-Basic Ranking) - 2027 Start (PhD)](https://lifeattiktok.com/search/7667344111675246901): PhD req, posted base $162K-$316.8K (est ~$260K-$360K total), but the posting states that the Company does not provide sponsorship or any immigration-related benefits.
 - [TikTok, Machine Learning Engineer Graduate (TikTok-Data-Search-Visual Search) - 2027 Start (PhD)](https://lifeattiktok.com/search/7667346535273007413): PhD req, posted base $162K-$316.8K (est ~$260K-$360K total), but the posting states that the Company does not provide sponsorship or any immigration-related benefits.
 - [TikTok, (General Hire) Machine Learning Scientist Graduate (TikTok Recommendation) - 2027 Start (PhD)](https://lifeattiktok.com/search/7663389363824773381): Pays about $285K–$420K but the fit is weak (PhD-only general-hire scientist req for the core recommendation-algorithm org, asking for applied-ML research plus PyTorch; the candidate's ). Listed so you can override.
-- [TikTok, Machine Learning Engineer Graduate (E-Commerce User Growth) - 2027 Start (PhD)](https://lifeattiktok.com/search/7694346612567214389): Pays about $250K–$345K but the fit is weak (PhD req on user-value modeling, uplift/LTV estimation and sequence modeling for TikTok Shop growth; the candidate's calibrated XGBoost and t). Listed so you can override.
 
 </details>
 
