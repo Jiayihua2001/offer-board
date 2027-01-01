@@ -4231,5 +4231,29 @@
     "decision": "screened",
     "reason": "estimated $150K–$200K, below your line",
     "tkey": "fortinet|early-careers-applied-ai-engineer"
+  },
+  "https://job-boards.greenhouse.io/lilasciences/jobs/4548721009": {
+    "date": "2027-01-01",
+    "decision": "screened",
+    "reason": "estimated $115K–$165K, below your line",
+    "tkey": "lila-sciences|scientist-i-translational-biology"
+  },
+  "https://jobs.apple.com/en-us/details/200702747-0351/machine-learning-engineer-llm-agentic-ai-2027-new-grad": {
+    "date": "2027-01-01",
+    "decision": "screened",
+    "reason": "estimated $200K–$280K, below your line",
+    "tkey": "apple|machine-learning-engineer-llm-agentic-ai-2027-new-grad"
+  },
+  "https://jobs.redhawk-tech.com/apply/E2isXl5Fee/Entry-Level-AI-Engineer": {
+    "date": "2027-01-01",
+    "decision": "screened",
+    "reason": "estimated $120K–$170K, below your line",
+    "tkey": "red-hawk-technologies|entry-level-ai-engineer"
+  },
+  "https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2551": {
+    "date": "2027-01-01",
+    "decision": "screened",
+    "reason": "requires US citizenship, a green card or a clearance",
+    "tkey": "idaho-national-laboratory|early-career-researcher-radiation-hardened-resilient-instrumentation-and-control-for-space-nuclear-power"
   }
 }

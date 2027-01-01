@@ -1,5 +1,17 @@
 [
   {
+    "name": "Red Hawk Technologies, Entry Level AI Engineer",
+    "reason": "Estimated $120K–$170K, below your line.",
+    "url": "https://jobs.redhawk-tech.com/apply/E2isXl5Fee/Entry-Level-AI-Engineer",
+    "date": "2027-01-01"
+  },
+  {
+    "name": "Apple, Machine Learning Engineer - LLM/Agentic AI (2027 New Grad)",
+    "reason": "Estimated $200K–$280K, below your line.",
+    "url": "https://jobs.apple.com/en-us/details/200702747-0351/machine-learning-engineer-llm-agentic-ai-2027-new-grad",
+    "date": "2027-01-01"
+  },
+  {
     "name": "Fortinet, Early Careers: Applied AI Engineer",
     "reason": "Estimated $150K–$200K, below your line.",
     "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25587",
@@ -1786,17 +1798,5 @@
     "url": "https://jobs.bytedance.com/en/position/7672392998192154885/detail",
     "date": "2026-10-26",
     "reason": "PhD researcher req (Seattle) with posted base $153,900-$300,960 (est. $200K-$390K total) clears the line, but the minimum qualifications require computer-vision and visual-generation or video-understanding experience (fit 2)."
-  },
-  {
-    "name": "ByteDance, Visual Generation & Multimodal Evaluation Researcher Graduate (AML-Ark-US) - 2027 Start (PhD)",
-    "url": "https://jobs.bytedance.com/en/position/7671103763276663045/detail",
-    "date": "2026-10-26",
-    "reason": "PhD researcher req with posted base $162,000-$316,800 (est. $210K-$410K total) clears the line, but the minimum qualifications require computer-vision and visual-generation or video-understanding experience (fit 2); the Agent Evaluation sibling is the better match."
-  },
-  {
-    "name": "ByteDance, Research Scientist Graduate (Data-Intelligent Creation-Vision and Graphics-Global GenAI) - 2027 Start (PhD)",
-    "url": "https://jobs.bytedance.com/en/position/7668208806895831349/detail",
-    "date": "2026-10-26",
-    "reason": "PhD research scientist req with posted base $162,000-$316,800 (est. $210K-$410K total) clears the line, but it is an image/video/3D generation computer-vision req that prefers CVPR/SIGGRAPH publications (fit 2)."
   }
 ]

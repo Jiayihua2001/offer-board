@@ -1137,7 +1137,7 @@
     "added": "2026-10-26",
     "first_seen": "2026-10-26",
     "last_checked": "2027-01-01",
-    "last_open": "2026-12-25",
+    "last_open": "2027-01-01",
     "check_failures": 0,
     "stale": false
   },
@@ -2584,7 +2584,7 @@
     "added": "2026-12-19",
     "first_seen": "2026-12-19",
     "last_checked": "2027-01-01",
-    "last_open": "2026-12-25",
+    "last_open": "2027-01-01",
     "check_failures": 0,
     "stale": false
   },
@@ -2619,7 +2619,7 @@
     "added": "2026-12-21",
     "first_seen": "2026-12-21",
     "last_checked": "2027-01-01",
-    "last_open": "2026-12-25",
+    "last_open": "2027-01-01",
     "check_failures": 0,
     "stale": false
   },
@@ -2745,7 +2745,7 @@
     "added": "2026-12-29",
     "first_seen": "2026-12-29",
     "last_checked": "2027-01-01",
-    "last_open": "2026-12-29",
+    "last_open": "2027-01-01",
     "check_failures": 0,
     "stale": false
   },
@@ -2833,6 +2833,7 @@
     "first_seen": "2027-01-01",
     "last_checked": "2027-01-01",
     "last_open": "2027-01-01",
-    "check_failures": 0
+    "check_failures": 0,
+    "stale": false
   }
 ]
