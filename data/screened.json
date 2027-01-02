@@ -1,5 +1,11 @@
 [
   {
+    "name": "Lawrence Livermore National Laboratory, Machine Learning Materials Scientist - Academic Graduate Appointee",
+    "reason": "Needs more experience than a new PhD.",
+    "url": "https://jobs.smartrecruiters.com/LLNL/3743990017667516-machine-learning-materials-scientist-academic-graduate-appointee?oga=true",
+    "date": "2027-01-02"
+  },
+  {
     "name": "Red Hawk Technologies, Entry Level AI Engineer",
     "reason": "Estimated $120K–$170K, below your line.",
     "url": "https://jobs.redhawk-tech.com/apply/E2isXl5Fee/Entry-Level-AI-Engineer",
@@ -1792,11 +1798,5 @@
     "url": "https://jobs.bytedance.com/en/position/7667645514462480645/detail",
     "date": "2026-10-26",
     "reason": "Global Frontier Tech PhD req with posted base $218,400-$387,600 (est. $285K-$500K total) is above the line, but ByteBrain is AI-for-infrastructure (AIOps, operations research, datacenter scheduling, storage and vector retrieval) and wants a CS PhD with multiple top-venue AI/OR/systems publications (fit 2)."
-  },
-  {
-    "name": "ByteDance, Visual Generation & Multimodal Evaluation Researcher Graduate (AML-Ark-US) - 2027 Start (PhD)",
-    "url": "https://jobs.bytedance.com/en/position/7672392998192154885/detail",
-    "date": "2026-10-26",
-    "reason": "PhD researcher req (Seattle) with posted base $153,900-$300,960 (est. $200K-$390K total) clears the line, but the minimum qualifications require computer-vision and visual-generation or video-understanding experience (fit 2)."
   }
 ]

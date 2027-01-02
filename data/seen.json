@@ -4255,5 +4255,17 @@
     "decision": "screened",
     "reason": "requires US citizenship, a green card or a clearance",
     "tkey": "idaho-national-laboratory|early-career-researcher-radiation-hardened-resilient-instrumentation-and-control-for-space-nuclear-power"
+  },
+  "https://jobs.smartrecruiters.com/LLNL/3743990017667516-machine-learning-materials-scientist-academic-graduate-appointee?oga=true": {
+    "date": "2027-01-02",
+    "decision": "screened",
+    "reason": "needs more experience than a new PhD",
+    "tkey": "lawrence-livermore-national-laboratory|machine-learning-materials-scientist-academic-graduate-appointee"
+  },
+  "https://ataengineering.applytojob.com/apply/RIFjcVHlCy/Applied-Data-Science-And-Analysis-Engineer": {
+    "date": "2027-01-02",
+    "decision": "screened",
+    "reason": "requires US citizenship, a green card or a clearance",
+    "tkey": "ata-engineering|applied-data-science-and-analysis-engineer"
   }
 }
